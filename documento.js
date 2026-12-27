@@ -19,8 +19,37 @@ function generarSlug(texto) {
     .replace(/(^-|-$)/g, "");
 }
 
+function formatearMatematica(expr) {
+  let s = expr.trim();
+  // Resolver \text{...} y \mathbf{...} permitiendo anidamiento simple
+  for (let pass = 0; pass < 4; pass++) {
+    s = s.replace(/\\text\{([^{}]*)\}/g, "$1");
+    s = s.replace(/\\mathbf\{([^{}]*)\}/g, "<strong>$1</strong>");
+  }
+  s = s
+    .replace(/\\xrightarrow\{([^{}]*)\}/g, ' <span class="math-arrow-label"><small>$1</small><span>→</span></span> ')
+    .replace(/\\longrightarrow/g, " → ")
+    .replace(/\\rightarrow/g, " → ")
+    .replace(/\\times/g, " × ")
+    .replace(/\\div/g, " ÷ ")
+    .replace(/\\approx/g, " ≈ ")
+    .replace(/\\quad/g, "&emsp;")
+    .replace(/\^\{([^{}]+)\}/g, "<sup>$1</sup>")
+    .replace(/\^([0-9a-zA-Z]+)/g, "<sup>$1</sup>")
+    .replace(/_\{([^{}]+)\}/g, "<sub>$1</sub>")
+    .replace(/\s{2,}/g, " ")
+    .trim();
+  return s;
+}
+
 function formatoEnLinea(texto) {
-  let t = escapar(texto.replace(/ {2}$/, "\u0000"))
+  let t = escapar(texto.replace(/ {2}$/, "\u0000"));
+
+  // Fórmulas matemáticas inline y en bloque dentro de texto
+  t = t.replace(/\$\$([^$]+)\$\$/g, (_, expr) => `<span class="math-inline">${formatearMatematica(expr)}</span>`);
+  t = t.replace(/\$([^$\n]+)\$/g, (_, expr) => `<span class="math-inline">${formatearMatematica(expr)}</span>`);
+
+  t = t
     .replace(/`([^`]+)`/g, "<code>$1</code>")
     .replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>")
     .replace(/\*([^*]+)\*/g, "<em>$1</em>")
@@ -64,6 +93,14 @@ function renderMarkdown(markdown) {
     // Regla horizontal
     if (/^\s*---+\s*$/.test(linea)) {
       html.push("<hr>");
+      i++;
+      continue;
+    }
+
+    // Bloque matemático ($$...$$)
+    const mathBlockMatch = linea.match(/^\s*\$\$(.+)\$\$\s*$/);
+    if (mathBlockMatch) {
+      html.push(`<div class="math-block">${formatearMatematica(escapar(mathBlockMatch[1]))}</div>`);
       i++;
       continue;
     }

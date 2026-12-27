@@ -2438,3 +2438,39 @@ body {
     animation: none;
   }
 }
+
+
+/* FÓRMULAS MATEMÁTICAS EN VISOR DE DOCUMENTOS */
+.math-block {
+  margin: 16px 0;
+  padding: 14px 18px;
+  text-align: center;
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--text-main);
+  background: var(--bg-card-alt);
+  border: 1px solid var(--border-color);
+  border-left: 4px solid var(--primary);
+  border-radius: var(--radius-sm);
+  overflow-x: auto;
+}
+
+.math-inline {
+  font-weight: 600;
+  color: var(--text-main);
+}
+
+.math-arrow-label {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  vertical-align: middle;
+  line-height: 1.1;
+  margin: 0 4px;
+}
+
+.math-arrow-label small {
+  font-size: 0.72em;
+  color: var(--primary);
+  font-weight: 700;
+}
