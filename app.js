@@ -68,12 +68,12 @@ document.addEventListener("DOMContentLoaded", () => {
     26: { hash: "#cuestionario-multimedia", label: "Autoevaluación Multimedia" },
     27: { hash: "#cuestionario-multimedia", label: "Autoevaluación Multimedia" },
     28: { hash: "#cuestionario-multimedia", label: "Autoevaluación Multimedia" },
-    29: { hash: "#storyboard", label: "Armá un storyboard" },
-    30: { hash: "#cuestionario-multimedia", label: "Autoevaluación Multimedia" },
-    31: { hash: "#contrasenas", label: "Práctica de contraseñas" },
+    29: { hash: "#planos-camara", label: "Estudio de planos y ángulos" },
+    30: { hash: "#storyboard", label: "Armá un storyboard" },
+    31: { hash: "#permisos-apps", label: "Auditor de permisos de apps" },
     32: { hash: "#estafas", label: "Identificá una estafa" },
-    33: { hash: "#cuestionario-ciudadania", label: "Autoevaluación Ciudadanía" },
-    34: { hash: "#cuestionario-ciudadania", label: "Autoevaluación Ciudadanía" }
+    33: { hash: "#constructor-cc", label: "Constructor Creative Commons" },
+    34: { hash: "#entrenador-ia", label: "Entrenador de prompts e IA" }
   };
 
   // Progreso local de clases completadas

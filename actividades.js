@@ -1274,4 +1274,341 @@
   setupQuiz(mediaQuestions, "nticx-actividades-modulo5-quiz-v1", "-medios", "pregunta-medios");
   setupQuiz(multimediaQuestions, "nticx-actividades-modulo6-quiz-v1", "-multimedia", "pregunta-multimedia");
   setupQuiz(citizenshipQuestions, "nticx-actividades-modulo7-quiz-v1", "-ciudadania", "pregunta-ciudadania");
+
+  // =========================================================================
+  // 1. ESTUDIO INTERACTIVO DE PLANOS Y ÁNGULOS DE CÁMARA (MÓDULO 6 · CLASE 29)
+  // =========================================================================
+  const camViewfinder = byId("camera-viewfinder");
+  const camExplain = byId("camera-explanation");
+  const camChallengeBtn = byId("camera-challenge-btn");
+  const camChallengeStatus = byId("camera-challenge-status");
+  if (camViewfinder) {
+    const shotInfo = {
+      gpg: { name: "Gran Plano General (GPG)", zoom: 0.48, cy: 135, desc: "Ubica el escenario amplio; la persona se ve pequeña en el paisaje." },
+      pg: { name: "Plano General (PG)", zoom: 0.78, cy: 132, desc: "Muestra el cuerpo entero de pies a cabeza y su acción en el entorno." },
+      pm: { name: "Plano Medio (PM)", zoom: 1.32, cy: 108, desc: "Corta a la altura de la cintura; ideal para diálogos, entrevistas y noticieros." },
+      pp: { name: "Primer Plano (PP)", zoom: 2.15, cy: 84, desc: "Encuadra rostro y hombros; transmite cercanía e intensidad emocional." },
+      pd: { name: "Plano Detalle (PD)", zoom: 3.1, cy: 122, desc: "Aísla un objeto diminuto (como la mano con el celular) para enfatizar una pista clave." }
+    };
+    const angleInfo = {
+      normal: { name: "Ángulo Normal", tilt: 0, horizon: 155, desc: "Cámara a la altura de los ojos: transmite igualdad, naturalidad y objetividad." },
+      picado: { name: "Ángulo Picado", tilt: 14, horizon: 95, desc: "Cámara desde arriba hacia abajo: achica al personaje y sugiere vulnerabilidad o soledad." },
+      contrapicado: { name: "Ángulo Contrapicado", tilt: -14, horizon: 205, desc: "Cámara desde abajo hacia arriba: agranda al personaje y transmite poder o heroísmo." }
+    };
+    const camChallenges = [
+      { shot: "pp", angle: "picado", prompt: "🎯 Reto: transmití tristeza o vulnerabilidad en el rostro de un estudiante." },
+      { shot: "pg", angle: "contrapicado", prompt: "🎯 Reto: mostrá de cuerpo entero a un protagonista con sensación de fuerza y protagonismo." },
+      { shot: "pm", angle: "normal", prompt: "🎯 Reto: encuadrá una entrevista escolar equilibrada y natural." },
+      { shot: "pd", angle: "normal", prompt: "🎯 Reto: enfocá únicamente el objeto que sostiene en la mano con mirada objetiva." }
+    ];
+    let currentShot = "gpg";
+    let currentAngle = "normal";
+    let activeCamChallenge = null;
+
+    function renderCamera() {
+      const s = shotInfo[currentShot];
+      const a = angleInfo[currentAngle];
+      const scale = s.zoom;
+      const offsetY = (130 - s.cy) * scale + a.tilt * 1.4;
+      const personScale = a.tilt > 0 ? 0.88 : a.tilt < 0 ? 1.12 : 1;
+
+      camViewfinder.innerHTML = `
+        <svg viewBox="0 0 600 260" aria-hidden="true">
+          <defs>
+            <linearGradient id="cam-sky" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#1e3a8a"/><stop offset="100%" stop-color="#38bdf8"/>
+            </linearGradient>
+          </defs>
+          <rect width="600" height="260" fill="url(#cam-sky)"/>
+          <rect y="${a.horizon}" width="600" height="${260 - a.horizon}" fill="#1e293b"/>
+          <g transform="translate(300,130) scale(${scale * personScale}) translate(-300,${-130 + offsetY / scale})">
+            <!-- Fondo escolar -->
+            <rect x="80" y="75" width="110" height="80" rx="4" fill="#334155" opacity="0.7"/>
+            <rect x="415" y="90" width="95" height="65" rx="4" fill="#334155" opacity="0.7"/>
+            <!-- Personaje -->
+            <circle cx="300" cy="82" r="18" fill="#fde68a"/>
+            <circle cx="294" cy="79" r="2.2" fill="#0f172a"/><circle cx="306" cy="79" r="2.2" fill="#0f172a"/>
+            <path d="M294 89 Q300 94 306 89" fill="none" stroke="#0f172a" stroke-width="2" stroke-linecap="round"/>
+            <rect x="282" y="102" width="36" height="44" rx="10" fill="#2563eb"/>
+            <line x1="282" y1="112" x2="264" y2="132" stroke="#2563eb" stroke-width="7" stroke-linecap="round"/>
+            <line x1="318" y1="112" x2="334" y2="124" stroke="#2563eb" stroke-width="7" stroke-linecap="round"/>
+            <!-- Celular en mano (para Plano Detalle) -->
+            <rect x="330" y="114" width="14" height="22" rx="3" fill="#0f172a" stroke="#38bdf8" stroke-width="1.5"/>
+            <line x1="292" y1="146" x2="288" y2="188" stroke="#0f172a" stroke-width="8" stroke-linecap="round"/>
+            <line x1="308" y1="146" x2="312" y2="188" stroke="#0f172a" stroke-width="8" stroke-linecap="round"/>
+          </g>
+          <!-- Cuadrícula de tercios y HUD de cámara -->
+          <line x1="200" y1="0" x2="200" y2="260" stroke="#ffffff" stroke-opacity="0.22" stroke-dasharray="4 4"/>
+          <line x1="400" y1="0" x2="400" y2="260" stroke="#ffffff" stroke-opacity="0.22" stroke-dasharray="4 4"/>
+          <line x1="0" y1="86" x2="600" y2="86" stroke="#ffffff" stroke-opacity="0.22" stroke-dasharray="4 4"/>
+          <line x1="0" y1="173" x2="600" y2="173" stroke="#ffffff" stroke-opacity="0.22" stroke-dasharray="4 4"/>
+          <circle cx="28" cy="24" r="6" fill="#ef4444"/><text x="42" y="29" fill="#ffffff" font-size="12" font-weight="800">REC · ${currentShot.toUpperCase()} · ${currentAngle.toUpperCase()}</text>
+          <text x="580" y="244" fill="#e2e8f0" font-size="11" font-weight="700" text-anchor="end">16:9 · 24 fps</text>
+        </svg>
+      `;
+      camExplain.textContent = `${s.name}: ${s.desc} ${a.name}: ${a.desc}`;
+      if (activeCamChallenge && camChallengeStatus) {
+        if (currentShot === activeCamChallenge.shot && currentAngle === activeCamChallenge.angle) {
+          camChallengeStatus.textContent = `🎉 ¡Excelente dirección! Elegiste ${s.name} + ${a.name}. Probá otro reto.`;
+          camChallengeStatus.classList.add("is-success-callout");
+        } else {
+          camChallengeStatus.textContent = activeCamChallenge.prompt;
+          camChallengeStatus.classList.remove("is-success-callout");
+        }
+      }
+    }
+
+    document.querySelectorAll("#shot-buttons [data-shot]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        currentShot = btn.dataset.shot;
+        document.querySelectorAll("#shot-buttons [data-shot]").forEach(b => {
+          b.classList.toggle("active", b === btn);
+          b.setAttribute("aria-pressed", String(b === btn));
+        });
+        renderCamera();
+      });
+    });
+    document.querySelectorAll("#angle-buttons [data-angle]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        currentAngle = btn.dataset.angle;
+        document.querySelectorAll("#angle-buttons [data-angle]").forEach(b => {
+          b.classList.toggle("active", b === btn);
+          b.setAttribute("aria-pressed", String(b === btn));
+        });
+        renderCamera();
+      });
+    });
+    if (camChallengeBtn) {
+      camChallengeBtn.addEventListener("click", () => {
+        activeCamChallenge = camChallenges[Math.floor(Math.random() * camChallenges.length)];
+        renderCamera();
+      });
+    }
+    renderCamera();
+  }
+
+  // =========================================================================
+  // 2. AUDITOR DE PERMISOS DE APPS (MÓDULO 7 · CLASE 31)
+  // =========================================================================
+  const permSelect = byId("perm-app-select");
+  const permToggles = byId("perm-toggles");
+  if (permSelect && permToggles) {
+    const appsCatalog = {
+      linterna: {
+        desc: "Solo necesita encender el flash trasero de la cámara. Todo lo demás es innecesario o invasivo.",
+        needed: ["camara"],
+        perms: [
+          ["camara", "📷 Cámara / Flash"],
+          ["microfono", "🎙️ Micrófono en segundo plano"],
+          ["contactos", "👥 Agenda de contactos"],
+          ["gps", "📍 Ubicación GPS 24 hs"],
+          ["sms", "💬 Lectura de SMS"]
+        ]
+      },
+      juego: {
+        desc: "Un juego retro para jugar sin conexión solo necesita guardar tus partidas en el almacenamiento local.",
+        needed: ["almacenamiento"],
+        perms: [
+          ["almacenamiento", "💾 Guardar partidas locales"],
+          ["microfono", "🎙️ Micrófono"],
+          ["contactos", "👥 Agenda de contactos"],
+          ["gps", "📍 Ubicación GPS precisa"],
+          ["camara", "📷 Cámara"]
+        ]
+      },
+      mapa: {
+        desc: "Una app de mapas y colectivos necesita tu ubicación solo mientras la usás y opcionalmente guardar mapas offline.",
+        needed: ["gps", "almacenamiento"],
+        perms: [
+          ["gps", "📍 Ubicación mientras usás la app"],
+          ["almacenamiento", "💾 Guardar mapas offline"],
+          ["contactos", "👥 Agenda de contactos"],
+          ["microfono", "🎙️ Micrófono en segundo plano"],
+          ["sms", "💬 Lectura de SMS"]
+        ]
+      }
+    };
+    let enabledPerms = new Set();
+
+    function updatePermMeter() {
+      const app = appsCatalog[permSelect.value];
+      const abusive = [...enabledPerms].filter(p => !app.needed.includes(p)).length;
+      const maxAbusive = app.perms.length - app.needed.length;
+      const privacyPct = Math.max(0, Math.round(((maxAbusive - abusive) / maxAbusive) * 100));
+      const fill = byId("perm-score-fill");
+      const label = byId("perm-score-label");
+      if (label) label.textContent = `${privacyPct}% de privacidad`;
+      if (fill) {
+        fill.style.width = `${privacyPct}%`;
+        fill.dataset.state = privacyPct === 100 ? "ok" : privacyPct >= 50 ? "warn" : "down";
+      }
+    }
+
+    function renderPermApp() {
+      const app = appsCatalog[permSelect.value];
+      byId("perm-app-desc").textContent = app.desc;
+      enabledPerms = new Set(app.perms.map(([id]) => id)); // empieza con todo activado (como muchas apps)
+      permToggles.innerHTML = app.perms.map(([id, label]) => `
+        <button type="button" class="perm-toggle-btn" data-perm="${id}" aria-pressed="true">
+          <span>${label}</span>
+          <strong class="perm-pill">Permitido</strong>
+        </button>
+      `).join("");
+      permToggles.querySelectorAll(".perm-toggle-btn").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const id = btn.dataset.perm;
+          if (enabledPerms.has(id)) enabledPerms.delete(id);
+          else enabledPerms.add(id);
+          const on = enabledPerms.has(id);
+          btn.setAttribute("aria-pressed", String(on));
+          btn.querySelector(".perm-pill").textContent = on ? "Permitido" : "Bloqueado";
+          byId("perm-result").textContent = "";
+          updatePermMeter();
+        });
+      });
+      byId("perm-result").textContent = "Desactivá los permisos abusivos y tocá «Auditar decisión».";
+      updatePermMeter();
+    }
+
+    permSelect.addEventListener("change", renderPermApp);
+    byId("perm-audit-btn").addEventListener("click", () => {
+      const app = appsCatalog[permSelect.value];
+      const missingNeeded = app.needed.filter(p => !enabledPerms.has(p));
+      const abusive = [...enabledPerms].filter(p => !app.needed.includes(p));
+      const res = byId("perm-result");
+      if (!missingNeeded.length && !abusive.length) {
+        res.textContent = "🎉 ¡Auditoría perfecta! Dejaste solo los permisos indispensables para que la app funcione sin regalar tu huella pasiva.";
+        res.classList.add("is-success-callout");
+      } else {
+        res.classList.remove("is-success-callout");
+        const parts = [];
+        if (abusive.length) parts.push(`Quedan ${abusive.length} permiso(s) innecesario(s) activos que exponen tu privacidad.`);
+        if (missingNeeded.length) parts.push("Bloqueaste un permiso básico necesario para que la app cumpla su función principal.");
+        res.textContent = `⚠️ Revisá tu configuración: ${parts.join(" ")}`;
+      }
+    });
+    renderPermApp();
+  }
+
+  // =========================================================================
+  // 3. CONSTRUCTOR DE LICENCIAS CREATIVE COMMONS (MÓDULO 7 · CLASE 33)
+  // =========================================================================
+  const ccNc = byId("cc-nc");
+  const ccNd = byId("cc-nd");
+  const ccSa = byId("cc-sa");
+  if (ccNc && ccNd && ccSa) {
+    function updateCC() {
+      const nc = ccNc.getAttribute("aria-pressed") === "true";
+      const nd = ccNd.getAttribute("aria-pressed") === "true";
+      const sa = ccSa.getAttribute("aria-pressed") === "true";
+      const parts = ["BY"];
+      if (nc) parts.push("NC");
+      if (nd) parts.push("ND");
+      if (sa) parts.push("SA");
+      const code = `CC ${parts.join("-")} 4.0`;
+      byId("cc-code-pill").textContent = code;
+      const summary = [
+        "Siempre deben citar tu autoría",
+        nc ? "no pueden usarla con fines comerciales" : "se permite uso comercial",
+        nd ? "no pueden modificarla ni remezclarla" : sa ? "pueden adaptarla si comparten con la misma licencia" : "pueden adaptarla y remezclarla libremente"
+      ].join("; ");
+      byId("cc-summary").textContent = `${summary}.`;
+      byId("cc-rules-list").innerHTML = `
+        <span class="pwd-chip is-met">✓ Compartir y copiar</span>
+        <span class="pwd-chip is-met">✓ Citar autor (BY)</span>
+        <span class="pwd-chip${nc ? "" : " is-met"}">${nc ? "✗ Sin fines comerciales (NC)" : "✓ Uso comercial permitido"}</span>
+        <span class="pwd-chip${nd ? "" : " is-met"}">${nd ? "✗ Sin obras derivadas (ND)" : sa ? "↺ Derivadas con igual licencia (SA)" : "✓ Remezclas permitidas"}</span>
+      `;
+      byId("cc-tasl-example").textContent = `Ejemplo de cita TASL: «Mi Fanzine Escolar», por Estudiantes 4° 1° EES N° 33, publicado en Plataforma NTICx, bajo licencia ${code}.`;
+    }
+
+    [ccNc, ccNd, ccSa].forEach(btn => {
+      btn.addEventListener("click", () => {
+        const next = btn.getAttribute("aria-pressed") !== "true";
+        btn.setAttribute("aria-pressed", String(next));
+        // ND y SA son mutuamente excluyentes en Creative Commons
+        if (btn === ccNd && next) ccSa.setAttribute("aria-pressed", "false");
+        if (btn === ccSa && next) ccNd.setAttribute("aria-pressed", "false");
+        updateCC();
+      });
+    });
+    updateCC();
+  }
+
+  // =========================================================================
+  // 4. ENTRENADOR DE PROMPTS CRÍTICOS Y ALUCINACIONES (MÓDULO 7 · CLASE 34)
+  // =========================================================================
+  const iaSelect = byId("ia-case-select");
+  if (iaSelect) {
+    const iaScenarios = [
+      {
+        prompts: [
+          { text: "Haceme el trabajo práctico completo de TCP/IP de 2 hojas para entregar mañana.", ok: false, fb: "Delegar toda la tarea no desarrolla tu comprensión ni te permite detectar errores." },
+          { text: "Soy estudiante de 4° año. Explicame con una analogía cotidiana qué pasa si se pierde un paquete TCP/IP y haceme 3 preguntas para comprobar si entendí.", ok: true, fb: "✅ ¡Excelente prompt crítico! Da contexto, pide explicación comprensible y te invita a pensar activamente." }
+        ],
+        claims: [
+          { text: "El protocolo TCP divide los datos en paquetes numerados y solicita reenvío si alguno se pierde.", hallucination: false, fb: "Esta afirmación es correcta y coincide con el Módulo 2." },
+          { text: "El protocolo TCP/IP fue inventado en 1998 por la empresa Microsoft exclusivamente para teléfonos celulares.", hallucination: true, fb: "✅ ¡Alucinación detectada! TCP/IP surgió en los años 70–80 (Cerf y Kahn / ARPANET), mucho antes de los smartphones y no fue creado por Microsoft." },
+          { text: "Los routers encaminan los paquetes hacia la dirección IP de destino.", hallucination: false, fb: "Esta afirmación es correcta." }
+        ]
+      },
+      {
+        prompts: [
+          { text: "Escribime un resumen de leyes de Internet sin citar nada.", ok: false, fb: "Pedir información legal sin especificar país ni fuentes aumenta el riesgo de mezclar leyes de otros países." },
+          { text: "Estoy estudiando ciudadanía digital en Argentina. Compará brevemente la Ley 25.326 y la Ley 26.388 e indicame en qué organismo oficial puedo verificar el texto vigente.", ok: true, fb: "✅ ¡Muy buen prompt! Precisa el país (Argentina), las leyes concretas y pide dónde verificar en fuentes oficiales." }
+        ],
+        claims: [
+          { text: "La Ley 25.326 protege los datos personales en Argentina y reconoce derechos de acceso y rectificación.", hallucination: false, fb: "Correcto: es la ley de Habeas Data vigente." },
+          { text: "La Ley 26.388 incorporó delitos informáticos como el acceso ilegítimo y el daño informático al Código Penal.", hallucination: false, fb: "Correcto." },
+          { text: "En Argentina la Ley 99.412 prohíbe usar contraseñas de más de 8 letras en escuelas secundarias.", hallucination: true, fb: "✅ ¡Alucinación detectada! Ese número de ley y esa prohibición son totalmente inventados por la IA." }
+        ]
+      },
+      {
+        prompts: [
+          { text: "Copiame 5 párrafos sobre el BNDG para pegar en mi carpeta.", ok: false, fb: "Copiar sin contrastar ni redactar con tus palabras impide aprender y puede incluir datos falsos." },
+          { text: "Ayudame a revisar este borrador propio sobre el Banco Nacional de Datos Genéticos (Argentina): señalá si falta claridad y qué datos históricos debo verificar en fuentes oficiales.", ok: true, fb: "✅ ¡Excelente! Usás la IA como editora de tu propio borrador y te reservás la verificación histórica." }
+        ],
+        claims: [
+          { text: "El Banco Nacional de Datos Genéticos (BNDG) fue creado por ley en 1987 a impulso de las Abuelas de Plaza de Mayo.", hallucination: false, fb: "Correcto: Ley 23.511 de 1987." },
+          { text: "El BNDG funciona desde 1952 en una estación espacial europea dedicada a archivar fotografías antiguas.", hallucination: true, fb: "✅ ¡Alucinación detectada! Es un dato completamente absurdo e inventado; el BNDG es una institución científica pública argentina creada en 1987." },
+          { text: "Permite cruzar perfiles genéticos para restituir el derecho a la identidad.", hallucination: false, fb: "Correcto." }
+        ]
+      }
+    ];
+
+    function renderIaScenario() {
+      const sc = iaScenarios[Number(iaSelect.value)];
+      const pBox = byId("ia-prompt-options");
+      const hBox = byId("ia-hallucination-options");
+      byId("ia-prompt-feedback").textContent = "";
+      byId("ia-hallucination-feedback").textContent = "";
+
+      pBox.innerHTML = sc.prompts.map((p, i) => `
+        <label><input type="radio" name="ia-prompt-choice" value="${i}"> ${p.text}</label>
+      `).join("");
+      pBox.querySelectorAll("input").forEach(inp => {
+        inp.addEventListener("change", () => {
+          const item = sc.prompts[Number(inp.value)];
+          const fb = byId("ia-prompt-feedback");
+          fb.textContent = item.fb;
+          fb.classList.toggle("is-success-callout", item.ok);
+        });
+      });
+
+      hBox.innerHTML = sc.claims.map((c, i) => `
+        <label><input type="radio" name="ia-hall-choice" value="${i}"> «${c.text}»</label>
+      `).join("");
+      hBox.querySelectorAll("input").forEach(inp => {
+        inp.addEventListener("change", () => {
+          const item = sc.claims[Number(inp.value)];
+          const fb = byId("ia-hallucination-feedback");
+          fb.textContent = item.fb;
+          fb.classList.toggle("is-success-callout", item.hallucination);
+        });
+      });
+    }
+
+    iaSelect.addEventListener("change", renderIaScenario);
+    renderIaScenario();
+  }
 })();

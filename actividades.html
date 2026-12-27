@@ -575,9 +575,41 @@
     </header>
     <a class="back-to-modules" href="#elegir-modulo">↑ Elegir otro módulo</a>
     <nav class="activity-jump" aria-label="Actividades del módulo 6">
+      <a href="#planos-camara">🎥 Estudio de planos y ángulos</a>
       <a href="#storyboard">Armá un storyboard</a>
       <a href="#cuestionario-multimedia">Cuestionario del módulo 6</a>
     </nav>
+
+    <section class="activity-card" id="planos-camara" aria-labelledby="planos-camara-title">
+      <h2 id="planos-camara-title">🎥 Estudio de planos y ángulos de cámara</h2>
+      <p>Cambiá el plano cinematográfico y el ángulo de cámara para ver en vivo cómo transforma el encuadre y la emoción transmitida. <a href="documento.html?archivo=04_Cuadernillo_Actividades%2F3_Trimestre%2FFicha_29_Lenguaje_Audiovisual_Planos_y_Story.md">Ficha 29</a></p>
+      <div class="camera-controls-grid">
+        <div>
+          <span class="camera-group-label">1. Elegí el plano</span>
+          <div class="camera-btn-group" id="shot-buttons">
+            <button type="button" class="cam-chip active" data-shot="gpg" aria-pressed="true">GPG · Gran General</button>
+            <button type="button" class="cam-chip" data-shot="pg" aria-pressed="false">PG · General</button>
+            <button type="button" class="cam-chip" data-shot="pm" aria-pressed="false">PM · Medio</button>
+            <button type="button" class="cam-chip" data-shot="pp" aria-pressed="false">PP · Primer Plano</button>
+            <button type="button" class="cam-chip" data-shot="pd" aria-pressed="false">PD · Detalle</button>
+          </div>
+        </div>
+        <div>
+          <span class="camera-group-label">2. Elegí el ángulo</span>
+          <div class="camera-btn-group" id="angle-buttons">
+            <button type="button" class="cam-chip active" data-angle="normal" aria-pressed="true">Normal (altura ojos)</button>
+            <button type="button" class="cam-chip" data-angle="picado" aria-pressed="false">Picado (desde arriba)</button>
+            <button type="button" class="cam-chip" data-angle="contrapicado" aria-pressed="false">Contrapicado (desde abajo)</button>
+          </div>
+        </div>
+      </div>
+      <div id="camera-viewfinder" class="camera-viewfinder" role="img" aria-label="Visor interactivo de planos y ángulos"></div>
+      <p id="camera-explanation" class="activity-result" role="status" aria-live="polite"></p>
+      <div class="activity-controls">
+        <button type="button" id="camera-challenge-btn" class="btn-detail activity-button">🎯 Desafío de dirección</button>
+      </div>
+      <p id="camera-challenge-status" class="activity-result" role="status" aria-live="polite"></p>
+    </section>
     <section class="activity-card" id="storyboard" aria-labelledby="storyboard-title">
       <h2 id="storyboard-title">🎬 Armá un storyboard</h2>
       <p>Ordená las viñetas para contar una historia sobre el cuidado de la biblioteca. Arrastrá el asa de cada viñeta con el mouse o usá los botones para moverla con teclado o pantalla táctil. Las ilustraciones son una guía y no cambian al editar el texto.</p>
@@ -611,7 +643,10 @@
     <a class="back-to-modules" href="#elegir-modulo">↑ Elegir otro módulo</a>
     <nav class="activity-jump" aria-label="Actividades del módulo 7">
       <a href="#contrasenas">Práctica de contraseñas</a>
+      <a href="#permisos-apps">📱 Auditor de permisos de apps</a>
       <a href="#estafas">Identificá una estafa</a>
+      <a href="#constructor-cc">⚖️ Constructor Creative Commons</a>
+      <a href="#entrenador-ia">🤖 Entrenador de prompts e IA</a>
       <a href="#cuestionario-ciudadania">Cuestionario del módulo 7</a>
     </nav>
     <section class="activity-card" id="contrasenas" aria-labelledby="contrasenas-title">
@@ -629,6 +664,32 @@
       </div>
       <div id="password-result" class="activity-result" role="status" aria-live="polite">Escribí un ejemplo ficticio para revisar sus características.</div>
       <p class="activity-hint">Cumplir estas características no garantiza seguridad ni detecta contraseñas conocidas o filtradas. En tus cuentas usá frases largas y únicas, un gestor de contraseñas y verificación en dos pasos cuando sea posible.</p>
+    </section>
+
+    <section class="activity-card" id="permisos-apps" aria-labelledby="permisos-apps-title">
+      <h2 id="permisos-apps-title">📱 Auditor de permisos de apps</h2>
+      <p>Simulá la instalación de una app ficticia y decidí qué permisos autorizar o rechazar para proteger tu huella digital pasiva. <a href="documento.html?archivo=04_Cuadernillo_Actividades%2F3_Trimestre%2FFicha_31_Huella_Digital_Privacidad_y_Soberan.md">Ficha 31</a></p>
+      <div class="activity-form">
+        <label for="perm-app-select">Elegí una app ficticia para auditar</label>
+        <select id="perm-app-select">
+          <option value="linterna">🔦 Linterna Flash Gratis</option>
+          <option value="juego">🎮 Juego Retro Offline</option>
+          <option value="mapa">🗺️ Mapa Urbano de Colectivos</option>
+        </select>
+      </div>
+      <p id="perm-app-desc" class="activity-hint"></p>
+      <div class="perm-toggles" id="perm-toggles"></div>
+      <div class="topology-health-bar">
+        <div class="topology-health-top">
+          <span>Nivel de privacidad configurado</span>
+          <strong id="perm-score-label">100%</strong>
+        </div>
+        <div class="topology-health-track"><div id="perm-score-fill" class="topology-health-fill" style="width:100%"></div></div>
+      </div>
+      <div class="activity-controls">
+        <button type="button" id="perm-audit-btn" class="btn-detail activity-button">🔎 Auditar decisión</button>
+      </div>
+      <p id="perm-result" class="activity-result" role="status" aria-live="polite"></p>
     </section>
 
     <section class="activity-card" id="estafas" aria-labelledby="estafas-title">
@@ -650,6 +711,46 @@
         <button class="btn-detail activity-button" type="submit">Revisar decisión</button>
       </form>
       <p id="scam-result" class="activity-result" role="status" aria-live="polite"></p>
+    </section>
+
+    <section class="activity-card" id="constructor-cc" aria-labelledby="constructor-cc-title">
+      <h2 id="constructor-cc-title">⚖️ Constructor de licencias Creative Commons</h2>
+      <p>Activá o desactivá las cláusulas para diseñar tu propia licencia libre y descubrir qué puede hacer otra persona con tu obra. <a href="documento.html?archivo=04_Cuadernillo_Actividades%2F3_Trimestre%2FFicha_33_Propiedad_Intelectual_y_Licencias_C.md">Ficha 33</a></p>
+      <div class="cc-toggles-grid">
+        <button type="button" class="cc-toggle is-locked" disabled aria-pressed="true"><strong>BY</strong><span>Atribución (obligatoria)</span></button>
+        <button type="button" class="cc-toggle" id="cc-nc" data-cc="NC" aria-pressed="true"><strong>NC</strong><span>No Comercial</span></button>
+        <button type="button" class="cc-toggle" id="cc-nd" data-cc="ND" aria-pressed="false"><strong>ND</strong><span>Sin Obras Derivadas</span></button>
+        <button type="button" class="cc-toggle" id="cc-sa" data-cc="SA" aria-pressed="true"><strong>SA</strong><span>Compartir Igual</span></button>
+      </div>
+      <div class="cc-badge-preview">
+        <span class="cc-code-pill" id="cc-code-pill">CC BY-NC-SA 4.0</span>
+        <p id="cc-summary"></p>
+        <div id="cc-rules-list" class="pwd-chips"></div>
+      </div>
+      <p id="cc-tasl-example" class="activity-result" role="status" aria-live="polite"></p>
+    </section>
+
+    <section class="activity-card" id="entrenador-ia" aria-labelledby="entrenador-ia-title">
+      <h2 id="entrenador-ia-title">🤖 Entrenador de prompts críticos y detector de alucinaciones</h2>
+      <p>Elegí cómo formular un pedido responsable a una Inteligencia Artificial y luego detectá qué dato inventado (alucinación) se coló en la respuesta. <a href="documento.html?archivo=04_Cuadernillo_Actividades%2F3_Trimestre%2FFicha_34_Inteligencia_Artificial_Algoritmos_.md">Ficha 34</a></p>
+      <div class="activity-form">
+        <label for="ia-case-select">Elegí un escenario escolar</label>
+        <select id="ia-case-select">
+          <option value="0">Escenario 1: Estudiar protocolo TCP/IP</option>
+          <option value="1">Escenario 2: Consultar leyes argentinas digitales</option>
+          <option value="2">Escenario 3: Investigar sobre el Banco Nacional de Datos Genéticos</option>
+        </select>
+      </div>
+      <fieldset class="brand-options" style="margin-top:14px;">
+        <legend>Paso 1 · ¿Cuál es el mejor prompt crítico (sin delegar tu aprendizaje)?</legend>
+        <div id="ia-prompt-options"></div>
+      </fieldset>
+      <p id="ia-prompt-feedback" class="activity-result" role="status" aria-live="polite"></p>
+      <fieldset class="brand-options" style="margin-top:14px;">
+        <legend>Paso 2 · Detectá la alucinación (dato inventado) en esta respuesta simulada de IA</legend>
+        <div id="ia-hallucination-options"></div>
+      </fieldset>
+      <p id="ia-hallucination-feedback" class="activity-result" role="status" aria-live="polite"></p>
     </section>
 
     <section class="activity-card" id="cuestionario-ciudadania" aria-labelledby="quiz-ciudadania-title">
