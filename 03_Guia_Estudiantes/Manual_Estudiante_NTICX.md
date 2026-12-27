@@ -151,320 +151,603 @@ El hardware es el cuerpo físico; el **software** es el conjunto de programas, i
 
 # MÓDULO 2: Alfabetización en Redes Digitales de Información
 
-## 2.1. ¿Qué es una Red Informática?
-Una red es un conjunto de computadoras y dispositivos conectados entre sí mediante cables o señales inalámbricas con un fin principal: **compartir recursos, datos y servicios** (como una impresora, archivos, acceso a Internet o bases de datos).
+## 2.1. ¿Qué es una Red Informática y por qué existe?
+Una **red informática** es un conjunto de computadoras y dispositivos (llamados **nodos**) interconectados entre sí mediante cables o señales inalámbricas con el objetivo de **compartir recursos, datos y servicios** (como una impresora, archivos escolares, servidores de videojuegos o acceso a Internet).
 
-### Medios de Transmisión:
-1. **Medios Guiados (con cable):**
-   * *Cable UTP (Par trenzado):* El cable de red clásico de las salas de computación. Usa conectores RJ-45. Económico y rápido para distancias de hasta 100 metros.
-   * *Fibra Óptica:* Hilos de vidrio o plástico purísimo por donde viajan **pulsos de luz**. Inmune a interferencias eléctricas, permite velocidades altísimas y distancias de cientos de kilómetros (por debajo del océano cruzan cables submarinos que conectan los continentes).
-2. **Medios No Guiados (inalámbricos):**
-   * *Wi-Fi:* Ondas de radiofrecuencia para redes locales domésticas o escolares.
-   * *Bluetooth:* Señal de corto alcance (hasta 10 metros) para conectar auriculares, teclados o celulares.
-   * *Red Celular (4G / 5G):* Antenas terrestres distribuidas en celdas geográficas.
-   * *Satélite:* Conexiones para zonas rurales o aisladas donde no llegan cables.
+Antes de las redes, si en una oficina con 15 computadoras hacía falta imprimir un trabajo, había que copiar el archivo en un disquete o pendrive y caminar hasta la única PC con impresora. Las redes resolvieron eso permitiendo la comunicación instantánea, el trabajo colaborativo y el respaldo centralizado de la información.
+
+### Medios de Transmisión: ¿Por dónde viajan los datos?
+Para que dos dispositivos se comuniquen necesitan un canal físico. Los dividimos en **medios guiados** (cables) y **medios no guiados** (ondas electromagnéticas por el aire):
+
+| Medio | Tipo | Qué transporta | Alcance / Velocidad | Ventajas y límites reales |
+| :--- | :---: | :--- | :--- | :--- |
+| **Cable UTP (Par trenzado)** | Guiado | Pulsos eléctricos | Hasta 100 m / 100 Mbps a 10 Gbps | Económico y flexible; usa conectores **RJ-45**. Es el estándar en aulas y oficinas. |
+| **Cable Coaxial** | Guiado | Pulsos eléctricos | Varios cientos de metros | Más blindado contra interferencias; muy usado en TV por cable e Internet domiciliario. |
+| **Fibra Óptica** | Guiado | **Pulsos de luz** | Cientos de km / Gbps a Tbps | Inmune a interferencias eléctricas y ultrarrápida. Conecta ciudades y continentes bajo el mar. |
+| **Wi-Fi** | No guiado | Ondas de radio | 10 a 50 m en interiores | Cómodo y sin cables, pero paredes gruesas o muchos dispositivos reducen la señal. |
+| **Bluetooth** | No guiado | Ondas de radio | Hasta 10 m | Bajo consumo eléctrico; ideal para auriculares, parlantes y transferencia corta. |
+| **Red Celular (4G / 5G)** | No guiado | Ondas de radio | Cobertura por antenas (celdas) | Permite movilidad en toda la ciudad; depende de la saturación de la antena y el plan de datos. |
+| **Satélite** | No guiado | Microondas | Cobertura global / zonas rurales | Llega donde no hay cables, aunque suele tener mayor latencia (demora de ida y vuelta). |
 
 ---
 
 ## 2.2. Clasificación de Redes por su Alcance Geográfico
-* **PAN (Personal Area Network):** Red de área personal en un radio de pocos metros (Tu celular conectado a tu reloj inteligente y tus auriculares inalámbricos).
-* **LAN (Local Area Network):** Red de área local (La sala de computación de la EES N° 33, tu casa o una oficina).
-* **MAN (Metropolitan Area Network):** Red de área metropolitana que cubre una ciudad entera (El sistema de cámaras de seguridad del municipio de José C. Paz).
-* **WAN (Wide Area Network):** Red de área amplia que abarca países y continentes. **Internet es la WAN más grande del planeta.**
+Según el territorio físico que abarcan, las redes se clasifican en cuatro grandes escalas:
+
+1. **PAN (Personal Area Network — Red de Área Personal):** Cubre pocos metros alrededor de una persona. *Ejemplo:* tu celular conectado por Bluetooth a unos auriculares y a un reloj inteligente.
+2. **LAN (Local Area Network — Red de Área Local):** Conecta equipos dentro de un mismo edificio, casa o escuela. *Ejemplo:* las netbooks de la sala de computación de la EES N° 33 conectadas al router escolar.
+3. **MAN (Metropolitan Area Network — Red de Área Metropolitana):** Interconecta varias LAN dentro de una misma ciudad o partido. *Ejemplo:* la red de fibra que une sedes municipales, hospitales y cámaras de monitoreo en José C. Paz.
+4. **WAN (Wide Area Network — Red de Área Amplia):** Abarca provincias, países y continentes enteros. **Internet es la red WAN más grande del planeta.**
 
 ---
 
-## 2.3. Topologías de Red: La Forma en que se Conectan los Nodos
-La **topología** es la disposición física o lógica en que se organizan las computadoras (nodos):
-* **Topología en Bus:** Todas las máquinas se conectan a un único cable central común. *Problema:* Si el cable troncal se corta en algún punto, toda la red queda incomunicada.
-* **Topología en Anillo:** Cada máquina está conectada a la siguiente formando un círculo cerrado. La información viaja en un solo sentido.
-* **Topología en Estrella:** Todas las computadoras se conectan individualmente a un dispositivo central (un *Switch* o *Router*). Es la topología más usada en la actualidad. *Ventaja:* Si un cable de una máquina se rompe, solo esa máquina queda desconectada; el resto sigue funcionando normalmente.
-* **Topología en Malla:** Todos los nodos están interconectados con varios caminos alternativos. Es la estructura de Internet: si una ruta falla, los datos viajan por otro camino.
+## 2.3. Topologías de Red: El Mapa de Conexiones
+La **topología** describe la forma en que están conectados los nodos de una red (físicamente por cables o lógicamente por cómo circula el tráfico):
+
+```
+  BUS:        [PC1]───[PC2]───[PC3]───[PC4]   (Si se corta el cable central, cae toda la red)
+
+  ANILLO:     [PC1]───[PC2]
+                │       │                     (Circulación cerrada; un corte interrumpe el ciclo)
+              [PC4]───[PC3]
+
+  ESTRELLA:        [PC1]
+                     │
+              [PC4]─[SWITCH]─[PC2]            (La más usada hoy: si cae un cable, el resto sigue)
+                     │
+                   [PC3]
+
+  MALLA:      [N1]───[N2]
+               │ ╲ ╱ │                        (Múltiples rutas alternativas: base de Internet)
+              [N4]───[N3]
+```
+
+| Topología | Ventaja principal | Punto débil (falla crítica) | Uso típico |
+| :--- | :--- | :--- | :--- |
+| **Bus** | Usa poco cable y es barata de instalar. | Si se corta el cable troncal, se desconecta toda la red. | Redes antiguas y simples. |
+| **Anillo** | Ordenado; cada nodo regenera la señal. | Un corte o nodo apagado detiene la circulación (salvo doble anillo). | Algunas redes industriales o metropolitanas. |
+| **Estrella** | Fácil de detectar fallas; si se corta un cable solo cae esa PC. | Si se rompe o apaga el *Switch/Router* central, nadie se comunica. | Hogares, escuelas, oficinas. |
+| **Malla** | Altísima tolerancia a fallas: si una ruta cae, busca otro camino. | Mayor costo y complejidad de cableado/configuración. | Troncales de Internet y redes críticas. |
+
+> [!NOTE]
+> **Redes y Convivencia Escolar:** En un grupo de WhatsApp escolar, cada compañero o compañera es un **nodo** de la red. Cuando se agrede, se ridiculiza o se excluye a alguien en el grupo, se "rompe el enlace" de convivencia. Construir acuerdos grupales protege la red humana igual que un buen protocolo protege una red técnica.
 
 ---
 
-## 2.4. Modelos de Comunicación: Cliente-Servidor vs. Peer-to-Peer (P2P)
-* **Cliente-Servidor:** Hay una máquina central potente llamada **Servidor** que almacena datos y provee servicios (páginas web, correos, bases de datos), y múltiples máquinas llamadas **Clientes** (tu celular, tu netbook) que le hacen peticiones. Si el servidor se apaga o se satura, ningún cliente puede acceder.
-* **P2P (Peer-to-Peer / Entre Pares):** No hay un jefe central. Todas las computadoras conectadas actúan simultáneamente como clientes y servidores, compartiendo partes de archivos entre sí (Ejemplo: redes de descarga BitTorrent, redes de criptomonedas).
+## 2.4. Modelos de Red y Desmitificación de "La Nube" (*Cloud Computing*)
+No todas las redes reparten el trabajo de la misma manera:
+
+* **Modelo Cliente-Servidor (Centralizado):** Un equipo potente llamado **Servidor** almacena la información y responde pedidos 24/7 (ej. un servidor web, el correo electrónico o una plataforma de streaming). Los **Clientes** (tu celular, tu netbook) envían solicitudes y muestran la respuesta. *Límite:* si el servidor se satura o se cae, ningún cliente puede trabajar.
+* **Modelo Peer-to-Peer / P2P (Distribuido entre pares):** No existe un único servidor jefe. Cada computadora conectada funciona al mismo tiempo como cliente (descarga) y como servidor (comparte partes de archivos con otros). *Ejemplos:* redes BitTorrent, sistemas descentralizados de intercambio de archivos.
+
+### ¿Dónde está realmente "La Nube"?
+Cuando guardás una foto en Google Drive, subís un video a TikTok o editás un documento compartido, ese archivo **no flota en el cielo**: se guarda físicamente en **centros de datos (*data centers*)**, edificios gigantescos llenos de miles de servidores refrigerados las 24 horas que consumen enormes cantidades de electricidad y agua.
+
+> [!TIP]
+> **Dato local (Provincia de Buenos Aires):** Casi todo el tráfico de Internet que conecta a la Argentina con el resto del mundo entra y sale por **cables submarinos de fibra óptica** que amarran en la localidad bonaerense de **Las Toninas**. Cada vez que mandás un mensaje o buscás algo, tus datos viajan físicamente por fibra hasta esos puntos de intercambio.
 
 ---
 
-## 2.5. ¿Cómo funciona Internet? Protocolo TCP/IP
-Internet no es magia: es una inmensa red de redes de computadoras que hablan el mismo idioma gracias a una familia de reglas llamada **TCP/IP**:
-* **Dirección IP (Internet Protocol):** Es el "número de documento" único e irrepetible que tiene cada dispositivo conectado a la red para poder ser localizado (Ejemplo: `192.168.1.1` o `200.45.12.80`).
-* **Conmutación de Paquetes:** Cuando enviás una foto o un video, el archivo no viaja entero en un solo bloque. El protocolo **TCP** lo desarma en miles de pedacitos diminutos llamados **paquetes**. Cada paquete lleva la IP de origen, la IP de destino y un número de orden.
-* **Routers (Enrutadores):** Son las computadoras especializadas que reciben paquetes en el camino y deciden por qué cable o antena enviarlos para que lleguen más rápido a destino. Al llegar, el protocolo TCP del receptor verifica que no falte ninguno y los reordena exactamente como estaban.
+## 2.5. ¿Cómo viaja un mensaje en Internet? Protocolo TCP/IP y DNS
+Internet funciona gracias a un conjunto de reglas comunes llamado **TCP/IP** que permite que computadoras de distintas marcas y sistemas operativos se entiendan entre sí:
+
+1. **Dirección IP (Internet Protocol):** Es el número identificador de cada dispositivo en la red (por ejemplo, una **IP privada** dentro de tu casa como `192.168.1.15`, y una **IP pública** asignada por tu proveedor de Internet para salir al mundo).
+2. **DNS (Sistema de Nombres de Dominio):** Como a los humanos nos cuesta recordar números como `142.250.79.14`, el DNS actúa como una agenda telefónica gigante que traduce nombres legibles (`abc.gob.ar`) a direcciones IP numéricas.
+3. **Conmutación de Paquetes (Protocolo TCP):** Un archivo o mensaje largo nunca viaja entero en un solo bloque porque saturaría las líneas. El protocolo **TCP** lo divide en pequeños **paquetes** numerados. Cada paquete lleva:
+   * **IP de origen** (quién envía),
+   * **IP de destino** (a quién va),
+   * **Número de secuencia** (ej. `Paquete 2 de 4`),
+   * **Fragmento de datos**.
+4. **Enrutamiento (Routers):** En el camino, distintos **routers** leen la IP de destino y envían cada paquete por la ruta menos congestionada. Por eso, dos paquetes del mismo mensaje pueden viajar por caminos distintos y llegar desordenados.
+5. **Reensamblado y Confiabilidad:** Al llegar a destino, TCP ordena los paquetes (`1, 2, 3, 4`). Si nota que el paquete `2` se perdió en el camino, **pide automáticamente su reenvío** antes de mostrar el mensaje completo.
+
+---
+
+## 2.6. Mitos Frecuentes y Guía de Repaso del Módulo 2
+
+### Mitos que conviene desarmar
+* *"El Wi-Fi es Internet":* **Falso.** Wi-Fi es solo el medio inalámbrico local (LAN). Podés tener señal Wi-Fi al máximo y no tener salida a Internet (WAN) si se cortó el enlace de tu proveedor.
+* *"En la nube los archivos no ocupan espacio ni gastan energía":* **Falso.** Ocupan discos reales en servidores remotos y tienen una huella ambiental concreta.
+
+### Preguntas de repaso para estudiar
+1. ¿Qué diferencia práctica existe entre un cable UTP y la fibra óptica? ¿Por qué la fibra se usa en cables submarinos?
+2. Da un ejemplo propio y cotidiano de una red PAN, una LAN, una MAN y una WAN.
+3. Si en una sala escolar con 20 computadoras se corta el cable de la PC N° 7 y el resto sigue funcionando, ¿qué topología tiene la sala?
+4. Explicá con tus palabras por qué "la nube son computadoras de otra persona".
+5. ¿Qué pasaría en Internet si un paquete de datos se perdiera y no existiera el protocolo TCP?
+6. ¿Qué función cumple el **DNS** cuando escribís una dirección web en el navegador?
 
 ---
 
 # MÓDULO 3: Alfabetización en Manejo de la Información
 
-## 3.1. ¿Internet es lo mismo que la Web?
-¡No! Son cosas muy diferentes:
-* **Internet** es la infraestructura física mundial: la red de cables submarinos, satélites, routers y computadoras conectadas.
-* **World Wide Web (WWW)** es un servicio que funciona *arriba* de Internet. Fue inventada en 1989 por el físico británico **Tim Berners-Lee** como una gigantesca telaraña de páginas y documentos multimedia vinculados entre sí mediante **hipertexto**.
+## 3.1. De ARPANET a la World Wide Web: Internet no es la Web
+Aunque en la vida cotidiana usemos las dos palabras como sinónimos, **Internet** y la **Web** no son lo mismo:
 
-### Los Tres Pilares de la Web:
-1. **HTML (HyperText Markup Language):** El lenguaje de etiquetas con el que se escribe la estructura de las páginas web.
-2. **HTTP / HTTPS (HyperText Transfer Protocol):** El protocolo de comunicación seguro para pedir y recibir páginas web.
-3. **URL (Uniform Resource Locator):** La dirección web exacta de un recurso (ejemplo: `https://www.abc.gob.ar/secundaria/nticx.html`).
+* **Internet** es la red física global (cables submarinos, fibra óptica, routers, antenas y servidores) que nació a fines de los años 60 a partir de **ARPANET**, un proyecto estadounidense pensado para conectar universidades y centros de investigación.
+* **World Wide Web (WWW)** es uno de los servicios que funcionan *sobre* Internet (otros servicios son el correo electrónico, la mensajería instantánea o las videollamadas). Fue inventada en **1989** por **Tim Berners-Lee** en el CERN (Suiza) para compartir documentos científicos conectados entre sí mediante **hipertexto** (textos con enlaces o *hipervínculos* que permiten saltar de un tema a otro de manera no lineal).
+
+### Los Tres Pilares Técnicos de la Web
+1. **URL (Uniform Resource Locator):** Es la dirección única de cada recurso en la Web.
+```
+  https://   www.abc.gob.ar   /secundaria/nticx.html
+  ────────   ──────────────   ──────────────────────
+  Protocolo   Dominio (.gob     Ruta y archivo específico
+  seguro      = gobierno, .ar   dentro del servidor
+              = Argentina)
+```
+2. **HTTP / HTTPS (HyperText Transfer Protocol):** Es el protocolo que usa tu navegador para pedir una página a un servidor y recibirla. La **"S"** final de **HTTPS** indica que la comunicación viaja **cifrada** (segura contra escuchas en el camino).
+3. **HTML (HyperText Markup Language):** Es el lenguaje de etiquetas que define la estructura de cualquier página web. Ejemplo mínimo que podés escribir en un Bloc de notas y abrir en cualquier navegador:
+
+```html
+<!doctype html>
+<html lang="es">
+  <body>
+    <h1>Mi primera página en NTICx</h1>
+    <p>El hipertexto permite enlazar documentos en red.</p>
+    <a href="https://www.abc.gob.ar">Ir al portal educativo</a>
+  </body>
+</html>
+```
 
 ---
 
-## 3.2. Búsquedas Críticas y Operadores Booleanos
-En Internet existe el fenómeno de la **infoxicación** (intoxicación por exceso de información y desinformación). Para buscar como un profesional y no perder horas revisando resultados inútiles, usamos la **lógica booleana**:
+## 3.2. Infoxicación, Búsquedas Avanzadas y Operadores Booleanos
+Hoy el problema principal al investigar ya no es la falta de información, sino la **infoxicación**: una sobrecarga masiva de datos, copias repetidas, publicidad encubierta y noticias falsas que nos impide encontrar fuentes confiables.
 
-| Operador / Símbolo | Función | Ejemplo de Búsqueda |
-| :---: | :--- | :--- |
-| **Comillas `" "`** | Busca la **frase exacta**, en ese orden estricto de palabras. | `"Ley Mica Ortega"` |
-| **`AND` o espacio** | Exige que **ambos** términos aparezcan en la página. | `redes informáticas AND topología` |
-| **`OR`** | Acepta páginas que contengan **cualquiera** de las opciones. | `hardware OR software` |
-| **Signo menos `-`** | **Excluye** palabras que no querés que aparezcan. | `jaguar -auto` *(busca el animal, no la marca)* |
-| **`site:`** | Limita la búsqueda a un dominio específico o país. | `ESI site:.edu.ar` *(solo sitios educativos argentinos)* |
-| **`filetype:`** | Busca únicamente archivos de un formato determinado. | `Constitucion Nacional filetype:pdf` |
+Para filtrar millones de resultados en segundos, los buscadores utilizan la **lógica booleana** (creada por el matemático George Boole):
+
+| Operador / Comando | Qué hace en el buscador | Ejemplo práctico | Resultado esperado |
+| :---: | :--- | :--- | :--- |
+| **`" "`** (Comillas) | Busca la **frase exacta**, palabra por palabra. | `"Ley Mica Ortega"` | Evita páginas que mencionen "ley" y "Ortega" por separado. |
+| **`AND`** (o espacio) | Exige que aparezcan **todos** los términos. | `Von Neumann AND memoria RAM` | Solo resultados que contengan ambos conceptos. |
+| **`OR`** | Acepta **cualquiera** de las opciones (amplía búsqueda). | `software libre OR código abierto` | Incluye páginas que usen uno u otro término. |
+| **`-`** (Menos / NOT) | **Excluye** palabras no deseadas. | `jaguar -auto -concesionaria` | Busca el animal y elimina resultados de autos. |
+| **`site:`** | Limita la búsqueda a un sitio o tipo de dominio. | `grooming site:.gob.ar` | Solo información oficial del Estado argentino. |
+| **`filetype:`** | Filtra por formato de archivo específico. | `diseño curricular NTICx filetype:pdf` | Devuelve únicamente documentos PDF descargables. |
+
+### Los 5 Criterios de Oro para Validar una Fuente Web
+Antes de copiar o citar información para un trabajo escolar, revisá estos cinco puntos:
+1. **Autoría:** ¿Quién firma el texto? ¿Es una institución educativa, organismo oficial, especialista o un autor anónimo?
+2. **Dominio y origen:** Las extensiones orientan sobre el tipo de sitio: `.gob.ar` (gobierno), `.edu.ar` (educación/universidades), `.org` (organizaciones), `.com` (comercial).
+3. **Actualización:** ¿Tiene fecha de publicación? En tecnología, leyes o ciencia, un artículo de 2011 puede estar completamente desactualizado.
+4. **Respaldo y fuentes:** ¿Cita datos verificables, leyes, investigaciones o enlaces a fuentes primarias?
+5. **Contraste cruzado:** Nunca te quedes con el primer resultado patrocinado. Contrastá la información en al menos **dos fuentes independientes**.
 
 ---
 
-## 3.3. La Evolución de la Web: De la Web 1.0 a la Web 4.0
-* **Web 1.0 (La Web Estática / Lectura):** Años 90. Sitios web creados por unos pocos expertos. Los usuarios comunes solo podían leer la pantalla de forma pasiva, sin comentar ni publicar nada.
-* **Web 2.0 (La Web Social / Participativa):** Años 2000 en adelante. Nacen los blogs, foros, Wikipedia, YouTube y redes sociales. El usuario se convierte en **prosumidor** (a la vez consumidor y productor activo de contenidos).
-* **Web 3.0 (La Web Semántica):** Los datos se etiquetan con metadatos para que las máquinas entiendan el significado de las palabras, permitiendo cruces de información inteligentes e interoperables.
-* **Web 4.0 (La Web Ubicua y Predictiva / IA):** La era actual. Asistentes virtuales, algoritmos de aprendizaje profundo (*Deep Learning*), modelos de lenguaje que generan texto e imágenes a partir de indicaciones (*prompts*) y dispositivos interconectados en el "Internet de las Cosas" (IoT).
+## 3.3. Evolución Histórica de la Web: De la Web 1.0 a la Web 4.0
+La Web cambió profundamente desde 1990 hasta hoy, transformando el papel que cumplimos como usuarios:
+
+| Etapa | Años aprox. | Rol del usuario | Características clave | Ejemplos |
+| :--- | :---: | :--- | :--- | :--- |
+| **Web 1.0** *(Estática / Lectura)* | 1990 – 2000 | **Consumidor pasivo** (solo lee) | Páginas fijas hechas por expertos (*webmasters*), sin comentarios ni interacción. | Portales informativos iniciales, páginas personales estáticas. |
+| **Web 2.0** *(Social / Participativa)* | 2004 – actualidad | **Prosumidor** (consume y produce) | Cualquiera publica, comenta, edita y comparte en comunidad. | Wikipedia, YouTube, blogs, Instagram, TikTok, Google Docs. |
+| **Web 3.0** *(Semántica / Conectada)* | 2010 en adelante | Usuario con datos estructurados | Metadatos e interoperabilidad: las máquinas interpretan significados y relacionan bases de datos. | Mapas con tráfico en vivo, búsquedas semánticas, datos abiertos. |
+| **Web 4.0** *(Ubicua / Predictiva / IA)* | Actualidad | Usuario asistido por algoritmos | Inteligencia Artificial generativa, asistentes por voz, predicción de conductas e Internet de las Cosas (IoT). | ChatGPT, Gemini, recomendaciones algorítmicas, casas conectadas. |
+
+> [!IMPORTANT]
+> **Debate crítico de aula:** En la Web 2.0 y 4.0 usamos casi todas las redes sociales "gratis". Pero mantener servidores y programadores cuesta miles de millones de dólares. Si vos no pagás por el servicio, **¿cuál es el producto que las plataformas venden?** Tu atención, tu tiempo en pantalla y tus datos de comportamiento para publicidad segmentada.
+
+---
+
+## 3.4. Cibercultura, Sociedad Red e Inteligencia Colectiva
+La expansión de Internet creó una nueva cultura digital llamada **cibercultura**, con nuevas formas de aprender, organizarse y producir saberes:
+
+* **Sociedad Red (Manuel Castells):** Vivimos en una sociedad donde la economía, la política, la educación y los vínculos cotidianos se organizan en redes digitales globales. Estar desconectado hoy implica una forma de exclusión llamada **brecha digital**.
+* **Inteligencia Colectiva (Pierre Lévy):** Nadie lo sabe todo, pero todos sabemos algo. Cuando miles de personas colaboran en red bajo reglas claras, pueden construir obras gigantescas que ningún individuo solo podría lograr (por ejemplo, **Wikipedia**, el software libre como **GNU/Linux** o los mapas abiertos de **OpenStreetMap**).
+* **Escritura Colaborativa:** Herramientas como documentos compartidos y wikis permiten que varias personas redacten juntas dejando un **historial de cambios**, comentarios y citas de fuentes, fomentando la co-autoría respetuosa.
+
+---
+
+## 3.5. Mitos Frecuentes y Guía de Repaso del Módulo 3
+
+### Mitos que conviene desarmar
+* *"El primer resultado de Google es siempre el más verdadero":* **Falso.** Muchas veces los primeros resultados son anuncios pagos ("Patrocinado") o sitios optimizados para conseguir clics, no para informar con rigor.
+* *"Wikipedia no sirve para nada":* **Falso.** Es un excelente punto de partida para entender un tema y **consultar las fuentes bibliográficas citadas al pie**, aunque nunca debe ser la única fuente ni copiarse sin verificar.
+
+### Preguntas de repaso para estudiar
+1. Explicá la diferencia entre **Internet** y la **World Wide Web**.
+2. Desarmá la URL `https://www.argentina.gob.ar/educacion/becas` indicando protocolo, dominio y ruta.
+3. Escribí una búsqueda booleana que encuentre documentos PDF oficiales sobre *derechos del estudiante* en Argentina sin incluir resultados de Wikipedia.
+4. ¿Qué significa ser **prosumidor** y en qué etapa de la Web surgió este rol?
+5. ¿Qué relación existe entre **inteligencia colectiva** y el funcionamiento de una wiki con historial de cambios?
 
 ---
 
 # MÓDULO 4: Alfabetización en Manejo de Componentes de Imagen Visual
 
-## 4.1. La Imagen como Mensaje: Semiótica y Signos
-Vivimos en una cultura hipervisual. Las imágenes no son una copia inocente de la realidad: son construcciones intencionadas con propósitos comunicativos, comerciales o políticos.
+## 4.1. La Imagen como Mensaje: Semiótica y Signos Visuales
+Cada día vemos cientos de imágenes en pantallas, carteles callejeros, envases y redes sociales. Aunque parezcan "naturales", **ninguna imagen es inocente**: alguien eligió qué mostrar, qué dejar fuera del encuadre, qué iluminación usar, qué colores destacar y qué emoción provocar.
 
-El filósofo **Charles Sanders Peirce** clasificó los signos visuales en tres categorías fundamentales:
-1. **Índice o Indicio:** Mantiene una relación física de causa-efecto natural con lo que representa (Ejemplo: una columna de humo indica fuego; una huella en el barro indica que alguien pisó allí).
-2. **Ícono:** Se parece físicamente a lo que representa (Ejemplo: el dibujo de una tijera para la herramienta de recortar; la foto de tu cara en tu documento).
-3. **Símbolo:** No tiene parecido físico con la realidad; su significado es un acuerdo cultural arbitrario que aprendimos socialmente (Ejemplo: los colores de una bandera patria, la paloma de la paz, la cruz verde de las farmacias).
+La **semiótica** es la disciplina que estudia los signos y cómo construimos significados. El filósofo **Charles Sanders Peirce** clasificó los signos en tres grandes categorías:
+
+| Tipo de signo | Relación con lo que representa | Ejemplos cotidianos y digitales |
+| :--- | :--- | :--- |
+| **Índice (o Indicio)** | Relación física real de **causa-efecto** o proximidad. | Humo (fuego), huella en el barro (alguien caminó), ícono de batería roja parpadeando por falta de carga real. |
+| **Ícono** | Relación de **semejanza visual** (se parece al objeto real). | Dibujo de una lupa (buscar), silueta de impresora, fotografía de perfil, plano de la escuela. |
+| **Símbolo** | Relación **convencional / cultural** (no se parece físicamente; lo aprendemos en sociedad). | Bandera argentina, señal de prohibido estacionar, signo `@`, corazón como símbolo de "Me gusta", paloma de la paz. |
+
+> [!TIP]
+> **Diseño de interfaces (*Flat Design*):** En los años 90, los íconos de computadora imitaban objetos reales con volumen y sombras (un disquete 3D para "Guardar"). Hoy predomina el **diseño plano (*flat design*)**: formas simples, líneas limpias y alto contraste que se leen rápido en pantallas pequeñas de celulares.
 
 ---
 
-## 4.2. Los Dos Niveles de Lectura: Denotación y Connotación
-Para analizar cualquier fotografía o aviso publicitario debemos aprender a separar dos capas:
-* **Nivel Denotativo (Lo objetivo / Lo que se ve):** Es la descripción literal de los elementos físicos presentes en la imagen sin emitir juicios de valor (Ejemplo: *"En la imagen hay un auto gris estacionado en la cima de una montaña rocosa iluminado por el sol del amanecer"*).
-* **Nivel Connotativo (Lo subjetivo / Lo que sugiere):** Son los significados culturales, emocionales e ideológicos que la imagen despierta en quien la mira (Ejemplo: *"El auto en la montaña connota aventura, libertad, conquista de la naturaleza, poder adquisitivo y éxito personal"*).
+## 4.2. Niveles de Lectura Visual: Denotación y Connotación
+Para leer críticamente una fotografía, un meme o una publicidad, el semiólogo Roland Barthes propuso distinguir dos niveles de lectura:
+
+* **Nivel Denotativo (Lo objetivo / literal):** Es el inventario descriptivo de lo que aparece físicamente en la imagen, sin opinar ni interpretar. Dos personas distintas deberían coincidir en casi todo lo denotativo.
+* **Nivel Connotativo (Lo subjetivo / cultural / ideológico):** Son las ideas, valores, prejuicios, emociones y mandatos que la imagen sugiere según nuestra cultura y experiencia.
+
+### Ejemplo Paso a Paso: "Autopsia de una Publicidad"
+Imaginemos una publicidad de zapatillas deportivas donde una joven salta sobre una terraza al atardecer con la frase *"No te detengas"*:
+
+| Nivel Denotativo (Descripción objetiva) | Nivel Connotativo (Significados sugeridos) |
+| :--- | :--- |
+| • Una mujer joven en el aire, vestida con ropa deportiva y zapatillas blancas.<br>• Fondo de edificios iluminados con luz cálida de atardecer.<br>• Toma en ángulo contrapicado (desde abajo hacia arriba).<br>• Tipografía blanca en mayúsculas en el centro. | • **Libertad, energía y superación personal** (el salto y la altura).<br>• **Poder y protagonismo** (el ángulo contrapicado agranda la figura).<br>• **Mensaje implícito:** comprar ese producto te vuelve imparable y exitoso/a.<br>• **Lo que oculta:** el costo real del producto y las condiciones de fabricación. |
+
+### El Poder del Epígrafe (Texto de Anclaje)
+Una misma fotografía puede cambiar completamente de significado según el texto que la acompaña. Si a una foto de una plaza llena de gente le ponemos *"Multitud celebra el festival barrial"* o *"Caos y desborde en el centro"*, el texto **ancla** la interpretación del espectador.
 
 ---
 
-## 4.3. Identidad Visual: ¿Logotipo, Isotipo o Isologo?
-En el diseño gráfico existen cuatro términos técnicos precisos para clasificar cómo se identifica una institución, marca o proyecto:
+## 4.3. Identidad Visual: Logotipo, Isotipo, Imagotipo e Isologo
+En la vida diaria solemos llamar "logo" a cualquier marca, pero en diseño gráfico existen cuatro categorías técnicas precisas:
 
 ```
 ┌─────────────────┬──────────────────────────────────────────┬──────────────────────┐
 │ TIPO            │ DEFINICIÓN TÉCNICA                       │ EJEMPLO RECONOCIDO   │
 ├─────────────────┼──────────────────────────────────────────┼──────────────────────┤
 │ 1. LOGOTIPO     │ Construido exclusivamente con texto o    │ Google, Coca-Cola,   │
-│                 │ tipografía legible.                      │ SONY, Disney         │
+│                 │ tipografía legible (sin dibujo aparte).  │ SONY, Disney, Visa   │
 ├─────────────────┼──────────────────────────────────────────┼──────────────────────┤
-│ 2. ISOTIPO      │ Es únicamente el dibujo o símbolo visual │ La manzana mordida   │
-│                 │ sin ninguna letra ni palabra.            │ de Apple, pipa Nike  │
+│ 2. ISOTIPO      │ Es únicamente el dibujo o símbolo visual │ Manzana de Apple,    │
+│                 │ sin ninguna letra ni palabra.            │ pipa Nike, Shell     │
 ├─────────────────┼──────────────────────────────────────────┼──────────────────────┤
 │ 3. IMAGOTIPO    │ Texto y símbolo conviven juntos pero     │ Adidas, Lacoste,     │
-│                 │ separados (pueden funcionar por separado)│ Spotify              │
+│                 │ separados (pueden funcionar por separado)│ Spotify, Puma        │
 ├─────────────────┼──────────────────────────────────────────┼──────────────────────┤
 │ 4. ISOLOGO      │ Texto y símbolo gráfico están fusionados │ Burger King, Ford,   │
-│                 │ e integrados; no se pueden separar.      │ Starbucks, BMW       │
+│                 │ e integrados; no se pueden separar.      │ Starbucks, BMW, YPF  │
 └─────────────────┴──────────────────────────────────────────┴──────────────────────┘
 ```
+
+### 4 Reglas Prácticas para Diseñar tu Propia Marca Escolar
+1. **Simplicidad:** Si tiene demasiados detalles diminutos, al achicarlo como foto de perfil se vuelve borroso.
+2. **Legibilidad:** Elegí una tipografía clara que pueda leerse a distancia.
+3. **Contraste y accesibilidad:** Un texto claro sobre fondo claro (o rojo sobre verde) dificulta la lectura, especialmente para personas con baja visión o daltonismo.
+4. **Versatilidad:** Una buena marca debe funcionar tanto a color como en **blanco y negro** (por ejemplo, para fotocopias o sellos).
 
 ---
 
 ## 4.4. Retórica Publicitaria y Psicología del Color
-La publicidad utiliza figuras retóricas para convencernos de comprar productos o adoptar ideas:
-* **Metáfora Visual:** Sustituye un objeto por otro con el que comparte una cualidad (Ejemplo: una pila que tiene forma de fruta fresca para indicar que es ecológica).
-* **Hipérbole Visual:** Exagera desmesuradamente el tamaño, la fuerza o los efectos de algo (Ejemplo: un hombre sopla una vela y desintegra la pared de su casa).
+La publicidad no solo informa que existe un producto: intenta **persuadirnos** apelando a figuras retóricas visuales y al impacto emocional del color.
 
-### El Color como Disparador Emocional:
-* **Rojo:** Energía, peligro, urgencia, apetito (muy usado en cadenas de comida rápida y alertas).
-* **Azul:** Confianza, seguridad, calma, profesionalismo (predominante en bancos, hospitales y redes sociales como Facebook o LinkedIn).
-* **Amarillo:** Alegría, optimismo, llamada de atención.
-* **Verde:** Naturaleza, salud, ecología, dinero.
-* **Negro:** Elegancia, lujo, sobriedad y exclusividad.
+### Principales Figuras Retóricas Visuales
+* **Metáfora Visual:** Sustituye un objeto por otro para trasladarle sus cualidades (*Ej.: un auto transformándose en guepardo para sugerir velocidad; una batería con forma de fruta fresca para sugerir energía natural*).
+* **Hipérbole Visual:** Exageración extrema e imposible para llamar la atención (*Ej.: alguien mastica un chicle de menta y congela toda la ciudad*).
+* **Metonimia:** Muestra una parte o un efecto para representar el todo (*Ej.: mostrar una gota de agua fría en un vaso en lugar de mostrar la fábrica de la bebida*).
+* **Personificación:** Otorga gestos o conductas humanas a objetos o animales (*Ej.: un celular sonriendo o un detergente con músculos*).
+
+### Psicología y Usos Culturales del Color
+
+| Color | Asociaciones frecuentes | Sectores donde predomina | Cuidado / Matiz cultural |
+| :--- | :--- | :--- | :--- |
+| **Rojo** | Urgencia, energía, pasión, apetito, alerta | Comida rápida, ofertas, señales de peligro | En exceso puede resultar agresivo o agotador. |
+| **Azul** | Confianza, calma, seguridad, tecnología | Bancos, salud, redes sociales, instituciones | Es el color más elegido para transmitir seriedad. |
+| **Amarillo** | Optimismo, luz, atención, advertencia | Promociones, tránsito, marcas juveniles | Texto amarillo sobre fondo blanco casi no se lee. |
+| **Verde** | Naturaleza, salud, ecología, permiso | Productos orgánicos, farmacias, reciclaje | Cuidado con el *greenwashing* (fingir ser ecológico solo por usar verde). |
+| **Negro** | Elegancia, lujo, sobriedad, poder | Moda, tecnología premium, perfumería | Combinado con blanco ofrece el máximo contraste de lectura. |
+
+---
+
+## 4.5. Mitos Frecuentes y Guía de Repaso del Módulo 4
+
+### Mitos que conviene desarmar
+* *"Una fotografía siempre dice la verdad porque la sacó una cámara":* **Falso.** El recorte, el ángulo, el momento elegido, los filtros y el epígrafe construyen un punto de vista. Hoy además existen imágenes generadas por IA.
+* *"Un color significa exactamente lo mismo en todo el mundo":* **Falso.** Las asociaciones son culturales (por ejemplo, en Occidente el luto se asocia al negro, mientras que en varios países de Asia se asocia al blanco).
+
+### Preguntas de repaso para estudiar
+1. Clasificá según Peirce (Índice, Ícono o Símbolo): a) el ícono de un sobre para abrir correo, b) el humo saliendo de una casa, c) el escudo de la EES N° 33.
+2. Explicá la diferencia entre **denotación** y **connotación** usando el ejemplo de una foto que hayas visto hoy en redes.
+3. ¿En qué se diferencia un **imagotipo** de un **isologo**? Da un ejemplo de cada uno.
+4. ¿Por qué las cadenas de comida rápida suelen usar rojo y amarillo, mientras que los bancos prefieren el azul?
+5. Inventá un ejemplo de **metáfora visual** y otro de **hipérbole visual** para una campaña escolar contra el derroche de agua.
 
 ---
 
 # MÓDULO 5: Alfabetización en Medios Digitales de Comunicación y Colaboración
 
-## 5.1. El Proceso de Comunicación: El Modelo de Shannon y Weaver
-En 1948, Claude Shannon y Warren Weaver propusieron el modelo clásico de telecomunicaciones, que hoy sigue vigente en las redes digitales:
+## 5.1. El Proceso de Comunicación: De Shannon y Weaver a las Redes
+En 1948, los ingenieros **Claude Shannon y Warren Weaver** crearon el modelo matemático clásico de la comunicación para explicar cómo viajaban señales por líneas telefónicas:
 
 $$\text{Emisor} \longrightarrow \text{Transmisor (Codificación)} \xrightarrow{\text{Canal con RUIDOS}} \text{Receptor (Decodificación)} \longrightarrow \text{Destino}$$
 
-* **Canal:** El medio físico por donde viaja la señal (cable, aire, fibra óptica).
-* **Ruidos:** Cualquier interferencia que distorsiona el mensaje. En el mundo digital distinguimos:
-  * *Ruidos Técnicos:* Falta de señal, corte de Wi-Fi, audio saturado o cámara congelada.
-  * *Ruidos Semánticos:* Malentendidos por falta de entonación o contexto (la típica pelea en WhatsApp porque un mensaje en mayúsculas sonó agresivo).
+En la televisión o la radio tradicional, este esquema era mayormente **unidireccional** (uno habla, millones escuchan). En las redes digitales actuales, en cambio, la comunicación es **multidireccional e interactiva**: los receptores responden, comparten, remezclan y se convierten en emisores al instante.
+
+### Los Ruidos en la Comunicación Digital
+Llamamos **ruido** a cualquier interferencia que distorsiona o impide comprender un mensaje:
+
+| Tipo de ruido | Definición | Ejemplos cotidianos en redes | Cómo reducirlo |
+| :--- | :--- | :--- | :--- |
+| **Ruido Técnico** | Falla física o tecnológica del canal o dispositivo. | Se corta el Wi-Fi, audio robótico en una videollamada, imagen pixelada, micrófono saturado. | Acercarse al router, usar cable, silenciar micrófonos cuando no se habla. |
+| **Ruido Semántico** | Malentendido en el significado, tono o contexto del mensaje. | Escribir TODO EN MAYÚSCULAS (suena a grito), no captar una ironía en WhatsApp, usar abreviaturas confusas. | Releer antes de enviar, aclarar el tono, cuidar la redacción en espacios formales. |
+
+> [!TIP]
+> **Comunicación formal en la escuela:** Cuando enviás un correo electrónico a un docente o a la Dirección, incluí siempre un **Asunto claro** (ej. *"Entrega TP2 — Apellido Nombre 4°1°"*), un saludo inicial, el cuerpo del mensaje bien redactado y tu firma con nombre, apellido y curso.
 
 ---
 
-## 5.2. Redes Sociales, Algoritmos y Burbujas de Filtro
-Las redes sociales no nos muestran el mundo real: nos muestran un mundo fabricado a la medida de nuestros gustos.
-* **Algoritmos de Recomendación:** Fórmulas matemáticas diseñadas para maximizar el tiempo que pasamos mirando la pantalla (economía de la atención). Si te detenés a ver videos de gatos o de autos, el sistema te mostrará miles de videos similares para vender más publicidad.
-* **Cámara de Eco y Burbuja de Filtro:** Cuando el algoritmo solo te muestra contenidos de personas que piensan igual que vos, dejás de ver opiniones diferentes, lo que genera polarización social y aislamiento ideológico.
+## 5.2. Algoritmos de Recomendación, Economía de la Atención y Burbujas
+Las plataformas digitales compiten por un recurso limitado: **tu tiempo y tu atención** (eso se llama *economía de la atención*). Para lograr que no cierres la aplicación utilizan **algoritmos de recomendación**:
+
+* **¿Qué miden?** Cada pausa de medio segundo en un video, cada búsqueda, cada comentario, cada "Me gusta" y a qué hora te conectás.
+* **Cámara de Eco y Burbuja de Filtro:** Si el algoritmo detecta que te indigna un tema o te gusta cierto estilo, te mostrará miles de publicaciones parecidas que confirman lo que ya pensás. Así quedás encerrado en una **burbuja** donde parece que "todo el mundo piensa igual" y se alimenta la polarización.
+* **¿Cómo romper la burbuja?** Buscando activamente fuentes diversas, desactivando la reproducción automática y recordando que tu *feed* no es un espejo neutral del mundo.
 
 ---
 
 ## 5.3. ESI en Entornos Digitales: Cuerpos, Filtros y Vínculos
-La **Educación Sexual Integral (ESI - Ley 26.150 y 14.744)** no solo trata sobre biología: trata sobre el respeto, los vínculos saludables y el cuidado del propio cuerpo en todos los espacios, incluidos los digitales.
+La **Educación Sexual Integral (Ley Nacional 26.150 y Ley Provincial 14.744)** garantiza el derecho a reflexionar sobre el cuidado del cuerpo, la afectividad, la igualdad de género y la convivencia respetuosa, también en los espacios digitales.
 
-* **Violencia Estética y Filtros de Belleza:** Los filtros de aplicaciones como Instagram o TikTok blanquean la piel, achican narices, afinan cinturas y borran poros. Esto crea estándares irreales de belleza que provocan ansiedad, baja autoestima y trastornos corporales en adolescentes. **Recordá: lo que ves en redes no es la vida real; es una versión editada y filtrada.**
-* **Soberanía y Consentimiento Digital:** Enviar una foto o mensaje es una decisión personal. Nadie tiene derecho a presionarte ni exigirte imágenes que no deseás compartir.
+* **Violencia Estética y Filtros de Belleza:** Los filtros automáticos de redes sociales aclaran la piel, afinan rasgos, borran marcas naturales y modifican la silueta corporal. Esta exposición permanente a cuerpos editados refuerza **mandatos estéticos irreales** (tanto hacia mujeres como hacia varones) que pueden generar angustia, comparación constante y malestar con el propio cuerpo.
+* **La trampa de los "likes":** Medir la propia valía personal por la cantidad de reacciones o seguidores vuelve frágil la autoestima. **Recordá:** en redes la mayoría muestra una vidriera editada, nunca sus momentos difíciles.
+* **Consentimiento Digital:** Sacar, pedir o compartir una foto de otra persona requiere siempre **consentimiento libre y explícito**. Reenviar una imagen privada sin permiso es una forma de violencia digital.
 
 ---
 
 ## 5.4. Prevención del Grooming: La Ley Nacional 27.590 "Mica Ortega"
-El **Grooming** es un delito grave tipificado en el artículo 131 del Código Penal Argentino:
-> *"Ocurre cuando una persona adulta contacta a un niño, niña o adolescente a través de medios digitales (redes sociales, juegos online, mensajería) haciéndose pasar por un par o ganándose su confianza con el propósito de cometer un delito contra su integridad sexual."*
+El **Grooming** es un delito penal grave (Art. 131 del Código Penal Argentino) y la **Ley 27.590 ("Mica Ortega")** impulsa campañas y políticas de prevención en todo el país.
 
-### Reglas Clave de Autocuidado y Acción:
-1. **No confiar en desconocidos:** En internet cualquiera puede ponerse la foto de un chico o chica de 15 años.
-2. **Si algo te incomoda o te piden fotos íntimas:** No te calles ni tengas vergüenza. Cortá la comunicación inmediatamente.
-3. **No borres las pruebas:** No elimines los chats, audios ni capturas de pantalla; son la evidencia judicial.
-4. **Pedí ayuda a un adulto de confianza o a tus docentes en la escuela.**
-5. **Canales de Denuncia Gratuitos en Argentina:** Línea **102** (Derechos de Niñas, Niños y Adolescentes) y Línea **137** (Víctimas de Violencia Familiar y Sexual).
+Es fundamental diferenciar tres situaciones que a menudo se confunden:
+
+| Situación | Qué es | Implicancia legal / ética |
+| :--- | :--- | :--- |
+| **Sexting consentido** | Intercambio privado de contenido íntimo entre personas pares que acuerdan hacerlo. | Práctica privada; implica riesgos de privacidad si el material se filtra. |
+| **Difusión no consentida de material íntimo** | Compartir, reenviar o publicar fotos/videos íntimos de otra persona sin su permiso (incluso si originalmente fueron enviados con confianza). | Violación grave de la privacidad y violencia digital (Ley Olimpia 27.736). La culpa **nunca** es de quien envió la foto, sino de quien la difundió. |
+| **Grooming (Art. 131 C.P.)** | Un **adulto** contacta a un niño, niña o adolescente por redes, chats o videojuegos (muchas veces con perfil falso) para manipularlo, extorsionarlo o vulnerar su integridad sexual. | **Delito penal grave** penado con prisión. |
+
+### Protocolo de 4 Pasos ante una Sospecha o Situación de Grooming
+1. **No culparse ni callarse:** La responsabilidad es 100% del agresor adulto.
+2. **No borrar las pruebas:** No eliminar chats, audios, perfiles, nombres de usuario ni capturas de pantalla (son evidencia clave para la justicia).
+3. **Cortar el contacto y pedir ayuda:** Avisar inmediatamente a un adulto de confianza, familia, docentes o al Equipo de Orientación Escolar (EOE).
+4. **Canales oficiales gratuitos y confidenciales en Argentina:**
+   * **Línea 102:** Derechos de Niñas, Niños y Adolescentes (24 horas).
+   * **Línea 137:** Víctimas de Violencia Familiar y Sexual (24 horas).
 
 ---
 
-## 5.5. Periodismo Digital y Desinformación: ¿Cómo Desarmar Fake News?
-Las noticias falsas se propagan hasta seis veces más rápido que las verdaderas porque apelan a emociones extremas (miedo, indignación o sorpresa).
+## 5.5. Periodismo Digital, Infodemia y Desarmado de *Fake News*
+Llamamos **infodemia** a la sobreabundancia de información falsa o engañosa que circula rápidamente durante crisis o eventos masivos. Las **fake news** (noticias falsas fabricadas intencionadamente para engañar, manipular votos o ganar dinero con clics) se propagan hasta seis veces más rápido que las noticias verificadas porque apelan a emociones fuertes: **miedo, bronca o indignación**.
 
-### Guía de 5 Pasos para Verificar Información (Fact-Checking):
-1. **Verificá la fuente:** ¿Quién firma la nota? ¿Es un medio reconocido o un blog anónimo lleno de publicidad dudosa?
-2. **Mirá la fecha:** Muchas veces se viralizan noticias trágicas que ocurrieron hace 10 años como si pasaran hoy.
-3. **Leé más allá del titular:** Muchos sitios usan titulares exagerados (*clickbait*) que contradicen el texto interno.
-4. **Búsqueda inversa de imágenes:** En Google Imágenes podés subir la foto sospechosa para descubrir de qué fecha y lugar proviene realmente.
-5. **No reenvíes si dudás:** Cortá la cadena de desinformación.
+### Guía de 5 Pasos para Verificar Información (*Fact-Checking*)
+1. **Revisá quién firma y qué medio publica:** ¿Es un medio periodístico identificable o una página anónima con errores de ortografía y publicidad invasiva?
+2. **Chequeá la fecha y el lugar:** Un truco clásico es reciclar una foto o noticia de hace 8 años (o de otro país) como si estuviera ocurriendo hoy en tu barrio.
+3. **Leé más allá del titular (*Clickbait*):** Muchos titulares sensacionalistas buscan que hagas clic o compartas sin leer el cuerpo de la nota, que a veces dice lo contrario.
+4. **Aplicá búsqueda inversa de imágenes y contraste:** Buscá el hecho en al menos dos medios distintos o usá buscadores de verificación (como *Chequeado*).
+5. **Regla de oro:** **Si dudás, no reenvíes.** Cortar la cadena en un grupo de WhatsApp es un acto concreto de ciudadanía digital.
+
+---
+
+## 5.6. Mitos Frecuentes y Guía de Repaso del Módulo 5
+
+### Mitos que conviene desarmar
+* *"A mí nunca me pasaría caer en un engaño o perfil falso porque me doy cuenta":* **Falso.** Quienes cometen grooming o estafas usan técnicas de ingeniería social muy elaboradas; la prevención no depende de "ser vivo", sino de conocer las señales y pedir ayuda a tiempo.
+* *"Si me lo mandó un familiar o amigo por WhatsApp, seguro es verdad":* **Falso.** La mayoría de las noticias falsas las reenvían personas bien intencionadas que tampoco verificaron la fuente.
+
+### Preguntas de repaso para estudiar
+1. Explicá la diferencia entre un **ruido técnico** y un **ruido semántico** con un ejemplo de cada uno.
+2. ¿Qué es una **burbuja de filtro** y por qué a los algoritmos de redes les conviene mantenerte en pantalla el mayor tiempo posible?
+3. ¿Cómo se relacionan los filtros de belleza en redes con la **violencia estética** trabajada en ESI?
+4. Explicá por qué en una situación de grooming **nunca hay que borrar los chats** y mencioná las dos líneas telefónicas gratuitas de ayuda en Argentina.
+5. Enumerá los **5 pasos de fact-checking** para verificar una noticia sospechosa.
 
 ---
 
 # MÓDULO 6: Alfabetización Multimedia
 
-## 6.1. ¿Qué es el Lenguaje Multimedia?
-El término multimedia refiere a la integración simultánea y armónica de múltiples lenguajes expresivos: **texto, imágenes estáticas, sonido, animaciones y video**, organizados de forma interactiva e hipermedial.
+## 6.1. ¿Qué es el Lenguaje Multimedia y cómo se Comprimen los Archivos?
+El **lenguaje multimedia** integra de forma coordinada distintos medios expresivos: **texto, imagen fija, sonido, animación y video**. Cuando además permite que el usuario elija recorridos interactivos mediante enlaces o botones, hablamos de **hipermedia** (por ejemplo, un sitio web educativo, un videojuego o una revista digital interactiva).
 
-### Formatos Digitales y Algoritmos de Compresión:
-Para que los archivos no pesen demasiado y puedan circular por redes, se utilizan técnicas de compresión:
-* **Compresión con Pérdida (Lossy):** Elimina información que el ojo o el oído humano casi no perciben. El archivo queda muy liviano pero pierde fidelidad original.
-  * *JPG:* El formato estándar para fotografías digitales.
-  * *MP3:* Comprime audio eliminando frecuencias inaudibles para el oído humano.
-  * *MP4:* Formato estándar de video que equilibra alta calidad y bajo peso.
-* **Compresión sin Pérdida (Lossless):** Reduce el tamaño sin descartar ningún dato original.
-  * *PNG:* Permite fondos transparentes y textos nítidos sin degradación.
-  * *WAV:* Formato de audio puro sin comprimir, usado en grabaciones de estudio profesionales.
-  * *SVG:* Gráficos vectoriales basados en fórmulas matemáticas que nunca se pixelan al agrandarse.
+### Formatos Digitales y Compresión (*Lossy* vs. *Lossless*)
+Un minuto de video o audio sin comprimir ocupa cientos de megabytes. Para almacenarlos y compartirlos por Internet se aplican **algoritmos de compresión**:
 
----
+* **Compresión con Pérdida (*Lossy*):** Descarta detalles que el ojo o el oído humano casi no perciben. Logra archivos muy livianos, aunque al editar y volver a guardar muchas veces se pierde calidad.
+* **Compresión sin Pérdida (*Lossless*):** Reduce el peso reorganizando los datos repetidos sin descartar ni un solo bit de información original.
 
-## 6.2. El Sonido Digital y la Producción de Podcasts
-El sonido en la naturaleza es una onda analógica continua. Para guardarlo en una computadora se realiza un proceso de **digitalización**:
-1. **Muestreo (Sampling):** El micrófono toma miles de "fotos" o muestras de la onda por segundo (Frecuencia en Hertz, ej. $44.100 \text{ Hz}$ es la calidad estándar de CD).
-2. **Cuantificación:** Se asigna un valor numérico binario a cada muestra (Bits de resolución, ej. 16 bits).
-
-### Los 4 Componentes del Lenguaje Sonoro:
-* **Palabra (Voz humana):** El tono, el ritmo y la claridad del mensaje hablado.
-* **Música:** Genera ambientación, clima emocional o actúa como "cortina" de presentación.
-* **Efectos de Sonido (Foley):** Ruidos que recrean la realidad (pasos, timbre, truenos, notificaciones).
-* **Silencio:** Pausas dramáticas que invitan a la reflexión o generan suspenso.
+| Medio | Formato | Tipo de compresión | Cuándo conviene elegirlo |
+| :--- | :---: | :---: | :--- |
+| **Imagen** | **JPG / JPEG** | Con pérdida | Fotografías con muchos colores y degradados que necesitan pesar poco. |
+| **Imagen** | **PNG** | Sin pérdida | Logos, gráficos con texto nítido o imágenes que requieren **fondo transparente**. |
+| **Imagen** | **SVG** | Vectorial (fórmulas) | Íconos e ilustraciones que deben agrandarse a cualquier tamaño sin pixelarse nunca. |
+| **Audio** | **MP3 / OGG** | Con pérdida | Podcasts, música para compartir por celular o web (archivos livianos). |
+| **Audio** | **WAV / FLAC** | Sin pérdida | Grabaciones de estudio o pistas maestras antes de editar. |
+| **Video** | **MP4 (H.264)** | Con pérdida | Estándar universal compatible con celulares, netbooks, televisores y redes. |
 
 ---
 
-## 6.3. El Lenguaje Audiovisual: Planos Cinematográficos
-La escala de planos define qué porción de la realidad entra en el encuadre de la cámara:
+## 6.2. El Sonido Digital y la Producción de Micro-Podcasts
+En el mundo físico, el sonido es una **onda analógica continua** que viaja por el aire. Para que una computadora pueda guardarlo en ceros y unos, atraviesa dos procesos:
 
+1. **Muestreo (*Sampling*):** Se toman miles de "fotos" (mediciones) de la altura de la onda por segundo. Se mide en **Hertz (Hz)**. A mayor frecuencia de muestreo (por ejemplo, $44.100 \text{ Hz}$ en calidad CD), más fiel es el sonido, pero más pesa el archivo.
+2. **Cuantificación:** A cada muestra se le asigna un número binario (profundidad en **bits**, por ejemplo 16 bits).
+
+### Los 4 Elementos del Lenguaje Sonoro / Radiofónico
+* **Palabra (Locución):** Transmite ideas y emociones a través de la voz, el ritmo y la entonación.
+* **Música:** Crea clima emocional, separa bloques (*cortinas*) o acompaña en segundo plano.
+* **Efectos de Sonido (*Foley*):** Recrean ambientes y acciones (pasos, lluvia, timbre escolar, notificación de celular).
+* **Silencio:** Recurso expresivo fundamental para dar pausa, suspenso o énfasis a una frase importante.
+
+### Modelo de Guion Técnico-Literario a Dos Columnas
+Antes de grabar un micro-podcast escolar (como en la **Jornada Educar en Igualdad**), siempre se escribe un guion organizado en dos columnas:
+
+| OPERADOR TÉCNICO (Música, efectos y planos) | LOCUCIÓN (Voces, textos y tonos) |
+| :--- | :--- |
+| *00:00 — Entra cortina musical rítmica en Primer Plano (3 seg).* | *(Silencio)* |
+| *00:03 — Baja música a fondo (Segundo Plano).* | **VOZ 1 (tono entusiasta):** ¡Bienvenidos a Radio EES 33! Hoy hablamos sobre vínculos saludables en redes sociales. |
+| *00:12 — Efecto de sonido: notificación de mensaje.* | **VOZ 2 (tono reflexivo):** ¿Alguna vez recibiste un comentario agresivo en un grupo y nadie dijo nada? |
+| *00:20 — Sube cortina y cierra con fade-out (desvanecimiento).* | **VOZ 1:** Cuidar la palabra también es cuidar a tus pares. |
+
+---
+
+## 6.3. Lenguaje Audiovisual: Planos, Ángulos y Storyboard
+En cine y video, **dónde colocamos la cámara** comunica tanto como lo que dicen los personajes.
+
+### Escala de Planos Cinematográficos
 ```
 ┌─────────────────────────────────┬──────────────────────────────────────────────┐
 │ PLANO CINEMATOGRÁFICO           │ DESCRIPCIÓN Y EFECTO NARRATIVO               │
 ├─────────────────────────────────┼──────────────────────────────────────────────┤
-│ Gran Plano General (GPG)        │ Muestra el paisaje entero; el ser humano     │
-│                                 │ aparece diminuto. Ubica el escenario.        │
+│ Gran Plano General (GPG)        │ Muestra el paisaje entero; las personas se   │
+│                                 │ ven pequeñas. Ubica dónde ocurre la historia.│
 ├─────────────────────────────────┼──────────────────────────────────────────────┤
-│ Plano General (PG)              │ La persona se ve de cuerpo entero de pies a  │
-│                                 │ cabeza. Muestra la acción en el entorno.     │
+│ Plano General (PG)              │ Muestra a la persona de cuerpo entero y su   │
+│                                 │ relación con el espacio inmediato.           │
 ├─────────────────────────────────┼──────────────────────────────────────────────┤
-│ Plano Americano o Tres Cuartos  │ Corta a la persona desde las rodillas hacia  │
-│                                 │ arriba (clásico de las películas del oeste). │
+│ Plano Americano (PA)            │ Corta desde las rodillas hacia arriba.       │
+│                                 │ Permite ver gestos y acción corporal.        │
 ├─────────────────────────────────┼──────────────────────────────────────────────┤
-│ Plano Medio (PM)                │ Corta a la persona por la cintura. Es el     │
-│                                 │ plano de las conversaciones cotidianas.      │
+│ Plano Medio (PM)                │ Corta por la cintura. Ideal para diálogos,   │
+│                                 │ entrevistas y noticieros.                    │
 ├─────────────────────────────────┼──────────────────────────────────────────────┤
-│ Primer Plano (PP)               │ Corta por los hombros hasta la cabeza.       │
-│                                 │ Enfatiza las emociones y gestos del rostro.  │
+│ Primer Plano (PP)               │ Encuadra rostro y hombros. Transmite máxima  │
+│                                 │ cercanía emocional y expresiones faciales.   │
 ├─────────────────────────────────┼──────────────────────────────────────────────┤
-│ Plano Detalle (PD)              │ Encuadra un objeto diminuto o una parte      │
-│                                 │ específica (unos ojos, una mano escribiendo).│
+│ Plano Detalle (PD)              │ Enfoca un objeto o parte diminuta (una mano, │
+│                                 │ un ojo, la pantalla de un celular).          │
 └─────────────────────────────────┴──────────────────────────────────────────────┘
 ```
 
-### El Storyboard:
-Es el guion gráfico previo al rodaje. Consiste en una serie de viñetas ilustradas (como una historieta) donde se dibuja cada escena antes de filmar, indicando el plano, el ángulo de cámara y el diálogo o audio correspondiente.
+### Ángulos de Cámara y su Efecto Psicológico
+* **Ángulo Normal (a la altura de los ojos):** Transmite igualdad, naturalidad y objetividad.
+* **Ángulo Picado (cámara mirando desde arriba hacia abajo):** Achica al personaje; sugiere vulnerabilidad, soledad o debilidad.
+* **Ángulo Contrapicado (cámara mirando desde abajo hacia arriba):** Agranda al personaje; transmite poder, heroísmo o amenaza.
+* **Ángulo Cenital (desde arriba a 90°):** Vista de pájaro o mapa, muy usado en tutoriales de mesa o escenas urbanas.
+
+### El Storyboard (Guion Gráfico)
+Es una secuencia de viñetas (como una historieta) que se dibuja **antes de grabar**. Cada cuadro incluye: un boceto simple de la escena, el **tipo de plano** (PG, PM, PP, PD), el **ángulo o movimiento de cámara** (fija, panorámica, *traveling*) y el **texto/sonido** correspondiente.
+
+---
+
+## 6.4. Etapas de la Producción Audiovisual y el Poder del Montaje
+Todo proyecto multimedia profesional o escolar atraviesa tres etapas ordenadas:
+
+1. **Preproducción (Planificación):** Idea, investigación, guion técnico, storyboard, reparto de roles y búsqueda de locaciones. *Es la etapa que evita improvisar y perder tiempo.*
+2. **Producción (Rodaje / Grabación):** Captura de fotos, videos y pistas de audio cuidando la luz y el sonido ambiente.
+3. **Posproducción (Edición y Montaje):** Selección de tomas, cortes, ordenamiento narrativo, corrección de color, música, **subtítulos para accesibilidad** y exportación (*render*).
+
+> [!NOTE]
+> **El Efecto Kuleshov:** En la década de 1920, el cineasta Lev Kuleshov mostró al público el mismo rostro inexpresivo de un actor intercalado con tres imágenes distintas: un plato de sopa, un ataúd y una niña jugando. Los espectadores juraron que el actor actuaba con hambre, tristeza y ternura, aunque era exactamente la misma toma. Eso demostró que **el montaje construye significados nuevos según el orden en que pegamos las imágenes**.
+
+---
+
+## 6.5. Mitos Frecuentes y Guía de Repaso del Módulo 6
+
+### Mitos que conviene desarmar
+* *"Para hacer un buen video necesito la cámara más cara":* **Falso.** Una historia bien guionada, con buen encuadre, iluminación natural (luz de frente, nunca a contraluz) y audio claro vale mucho más que un equipo costoso usado sin planificación.
+* *"Subtitular un video es solo para idiomas extranjeros":* **Falso.** Los subtítulos son una herramienta básica de **accesibilidad** para personas sordas o hipoacúsicas, y además permiten ver contenidos en espacios ruidosos o sin volumen.
+
+### Preguntas de repaso para estudiar
+1. Si diseñás el logo de la escuela y necesitás pegarlo sobre fondos de distintos colores sin recuadro blanco, ¿elegirías **JPG** o **PNG/SVG**? Justificá.
+2. Explicá brevemente qué hacen el **muestreo** y la **cuantificación** al digitalizar un sonido.
+3. ¿Qué diferencia hay entre la columna izquierda y la columna derecha en un **guion sonoro a dos columnas**?
+4. ¿Qué plano y qué ángulo elegirías para transmitir que un personaje se siente intimidado o vulnerable?
+5. Explicá con tus palabras el **Efecto Kuleshov** y por qué el montaje no es un proceso neutral.
 
 ---
 
 # MÓDULO 7: Alfabetización en Ciudadanía Digital
 
-## 7.1. Huella Digital y Soberanía sobre los Datos
-Cada vez que navegás por Internet, dejás un rastro indeleble conocido como **Huella Digital**:
-* **Huella Activa:** La información que publicás voluntariamente (fotos, publicaciones, comentarios, audios en grupos).
-* **Huella Pasiva:** Los datos que las plataformas recolectan sobre vos sin que te des cuenta (tu ubicación GPS segundo a segundo, el modelo de tu teléfono, cuánto tiempo mirás una foto antes de deslizar el dedo, tus búsquedas en horarios nocturnos).
+## 7.1. Identidad Digital, Huella Digital y Privacidad
+Ser **ciudadano digital** significa ejercer derechos, cumplir responsabilidades y cuidarse (y cuidar a otros) en los entornos conectados. Cada acción en Internet construye tu **identidad digital** y deja un rastro difícil de borrar llamado **Huella Digital**:
 
-Estos datos se compilan en un perfil algorítmico que las corporaciones venden a empresas de publicidad o utilizan para predecir tus conductas. Cuidar tu huella digital es un acto de **soberanía personal**.
+| Tipo de Huella | Cómo se genera | Ejemplos concretos | Riesgo si no se gestiona |
+| :--- | :--- | :--- | :--- |
+| **Huella Activa** | Datos que publicás o compartís voluntariamente. | Fotos, historias, comentarios, formularios, reseñas, mensajes en foros. | Exposición permanente que puede afectar tu reputación futura (estudios, trabajo, vínculos). |
+| **Huella Pasiva** | Datos que los sistemas recopilan automáticamente sin aviso directo. | Ubicación GPS, dirección IP, modelo de celular, tiempo que mirás cada video, cookies de rastreo. | Perfilado comercial masivo, manipulación publicitaria o filtración de rutinas diarias. |
+
+### Checklist Rápido de Higiene y Seguridad Digital
+* **Contraseñas seguras:** Usá frases largas (12 o más caracteres) combinando palabras inesperadas, números y símbolos. Nunca repitas la misma clave en el correo, las redes y el banco.
+* **Verificación en dos pasos (2FA):** Activá el segundo factor en WhatsApp, correo y redes para impedir robos de cuenta aunque alguien adivine tu clave.
+* **Auditoría de permisos:** Revisá en los ajustes de tu celular qué aplicaciones tienen permiso para usar cámara, micrófono o ubicación cuando no lo necesitan.
 
 ---
 
-## 7.2. Leyes Argentinas: Habeas Data y Delitos Informáticos
-En nuestro país contamos con leyes fundamentales para proteger a los ciudadanos en el entorno digital:
+## 7.2. Marco Legal Argentino: Habeas Data y Delitos Informáticos
+En Argentina, Internet no es "tierra de nadie": rigen leyes nacionales que protegen tus datos y sancionan los ciberdelitos.
 
-### 1. Ley 25.326 de Protección de Datos Personales (Habeas Data):
-Garantiza el derecho de toda persona a:
-* Conocer qué datos personales tienen registrados sobre ella en bases de datos públicas o privadas.
-* Exigir que se rectifiquen datos erróneos.
-* Exigir la supresión o borrado de datos falsos, discriminatorios o que vulneren su intimidad.
+### 1. Ley Nacional 25.326 — Protección de Datos Personales (*Habeas Data*)
+Reconoce que **tus datos personales te pertenecen**. Garantiza los derechos conocidos como **ARCO**:
+* **Acceso:** Saber qué datos tuyos tiene una empresa, banco u organismo y cómo los obtuvo.
+* **Rectificación:** Exigir que corrijan datos erróneos o desactualizados.
+* **Cancelación / Supresión:** Pedir el borrado cuando los datos ya no son necesarios o se obtuvieron sin permiso.
+* **Oposición:** Negarte a que usen tus datos para fines publicitarios (por ejemplo, el *Registro Nacional No Llame*).
+* *Organismo de control en Argentina:* **AAIP** (Agencia de Acceso a la Información Pública).
 
-### 2. Ley 26.388 de Delitos Informáticos:
-Modificó el Código Penal Argentino para sancionar conductas delictivas digitales:
-* **Acceso ilegítimo a sistemas informáticos:** Hackear cuentas ajenas o vulnerar contraseñas sin autorización.
-* **Daño informático:** Destruir, alterar o borrar archivos o propagar virus maliciosos.
-* **Ciberestafas y Phishing:** Engañar a personas haciéndose pasar por un banco, Mercado Pago o Anses para robarles contraseñas y dinero.
+### 2. Ley Nacional 26.388 — Delitos Informáticos
+Incorporó al Código Penal argentino sanciones contra:
+* **Acceso ilegítimo a sistemas o cuentas:** Entrar a un correo, red social o cuenta bancaria ajena sin autorización.
+* **Daño informático:** Borrar archivos ajenos, bloquear sistemas o distribuir malware/ransomware.
+* **Estafas informáticas y *Phishing*:** Engañar a una persona haciéndose pasar por un banco, billetera virtual (Mercado Pago, Cuenta DNI), ANSES o correo para robar claves, códigos de verificación o dinero.
+
+> [!WARNING]
+> **Señales clásicas de una ciberestafa (*Phishing*):**
+> 1. **Urgencia artificial:** *"Tu cuenta será suspendida en 2 horas, ingresá ya"*.
+> 2. **Enlaces sospechosos:** Direcciones que imitan una marca real con errores (`mercad0pago-seguro.xyz`).
+> 3. **Pedido de códigos o claves:** Ningún banco, soporte ni familiar serio te pide el código de 6 dígitos de WhatsApp ni tu clave bancaria.
 
 ---
 
 ## 7.3. Propiedad Intelectual: Copyright vs. Creative Commons
-Cuando creás una obra (un dibujo, una canción, un video, un texto), la ley te reconoce como autor. Pero existen distintas formas de gestionar tus derechos:
+Cada obra original (un texto, una fotografía, una canción, un código o un dibujo) está protegida por la **Ley 11.723 de Propiedad Intelectual**. Sin embargo, los autores pueden elegir distintos modelos de licencias:
 
 ```
-            [COPYRIGHT]                                  [CREATIVE COMMONS]
-      © Todos los derechos reservados              Licencias libres y modulares (CC)
-   Nadie puede copiar ni compartir sin          El autor permite compartir y reutilizar
-        pagar y pedir permiso legal.              su obra bajo ciertas condiciones claras.
+            [COPYRIGHT ©]                              [CREATIVE COMMONS (CC)]
+     Todos los derechos reservados                Algunos derechos reservados (libre)
+   No se puede copiar, modificar ni            El autor autoriza compartir o reutilizar
+   compartir sin permiso previo/pago.          su obra respetando cláusulas claras.
 ```
 
-### Las 4 Cláusulas de las Licencias Creative Commons (CC):
-1. **BY (Reconocimiento / Atribución):** Obligatorio citar siempre el nombre del autor original.
-2. **NC (No Comercial):** Se puede compartir y utilizar la obra, pero está prohibido obtener ganancias económicas con ella.
-3. **ND (Sin Obras Derivadas):** La obra debe compartirse exactamente igual; no se puede recortar, mezclar ni editar.
-4. **SA (Compartir Igual):** Si hacés una obra derivada, debés publicarla bajo esta misma licencia libre.
+### Las 4 Cláusulas de Creative Commons
+| Sigla | Nombre | Qué exige o permite |
+| :---: | :--- | :--- |
+| **BY** | **Atribución** | Obligatorio reconocer y citar siempre al autor original (presente en todas las licencias CC). |
+| **NC** | **No Comercial** | Permite usar y compartir la obra, pero prohíbe ganar dinero con ella. |
+| **ND** | **Sin Obras Derivadas** | Se puede compartir tal cual está, sin recortarla, editarla ni remezclarla. |
+| **SA** | **Compartir Igual** | Si creás una obra derivada a partir de esta, debés publicarla bajo la misma licencia libre. |
 
-> [!NOTE]
-> La licencia más utilizada en la escuela y en proyectos educativos comunitarios es **CC BY-NC-SA** (Atribución - No Comercial - Compartir Igual).
+> [!TIP]
+> **¿Dónde conseguir imágenes y audios legales para tus trabajos escolares?**  
+> En repositorios abiertos con licencias libres como **Wikimedia Commons**, **Pixabay**, **Unsplash** o **Freesound**, citando siempre el autor y la licencia (por ejemplo: *CC BY-NC-SA 4.0*, la misma licencia de esta plataforma escolar).
 
 ---
 
-## 7.4. Inteligencia Artificial y Sociedad: ¿Cómo funciona y qué debates abre?
-Los sistemas modernos de Inteligencia Artificial (como ChatGPT, Gemini o generadores de imágenes como Midjourney) pertenecen a la categoría de **Modelos de Lenguaje Masivos (LLM)** y redes neuronales profundas.
+## 7.4. Inteligencia Artificial Generativa: Funcionamiento y Dilemas Éticos
+Herramientas como **ChatGPT, Gemini o generadores de imágenes** se basan en **Modelos de Lenguaje Masivos (LLM)** y redes neuronales entrenadas con enormes volúmenes de textos e imágenes de Internet.
 
-### ¿Cómo piensa una IA?
-Una inteligencia artificial **no siente, no piensa ni tiene conciencia propia**. Funciona como un gigantesco sistema matemático de predicción de probabilidades estadísticas entrenado con miles de millones de textos e imágenes de Internet. Al recibir tu pregunta (*prompt*), calcula matemáticamente cuál es la palabra más probable que debería venir a continuación.
+### ¿Cómo funciona realmente un LLM?
+Una IA generativa **no comprende el mundo ni tiene conciencia o sentimientos**. Funciona como un sistema estadístico avanzado de predicción: dado un texto de entrada (*prompt*), calcula matemáticamente qué fragmento de palabra (*token*) es más probable que continúe de forma coherente.
 
-### Los Tres Grandes Dilemas Éticos de la IA:
-1. **Alucinaciones:** Como la IA calcula probabilidades y no "busca la verdad", con frecuencia inventa datos falsos con total seguridad gramatical. Por eso es obligatorio verificar siempre sus respuestas.
-2. **Sesgos Algorítmicos:** Si los textos con los que fue entrenada tienen prejuicios machistas, racistas o clasistas, la IA reproducirá y amplificará esos mismos prejuicios en sus respuestas.
-3. **Impacto en el Trabajo y la Educación:** La IA puede ser una excelente asistente para corregir ortografía o resumir textos, pero jamás puede reemplazar tu propio pensamiento crítico, tu creatividad y tu voz humana única.
+### Cuatro Desafíos Críticos que Debemos Conocer
+1. **Alucinaciones:** Como prioriza sonar convincente por probabilidad estadística, puede inventar fechas, leyes, citas bibliográficas o hechos falsos con total seguridad. **Regla obligatoria:** verificar siempre con fuentes reales.
+2. **Sesgos Algorítmicos:** Si los datos con los que fue entrenada contienen estereotipos de género, racismo o desigualdades sociales, el modelo tiende a reproducirlos (por ejemplo, generar siempre imágenes de varones al pedir "gerente" y mujeres al pedir "enfermera").
+3. **Deepfakes y Contenidos Sintéticos:** Hoy es posible clonar voces y fabricar videos falsos muy realistas. Esto exige multiplicar la verificación y la ética (usar un deepfake para dañar o humillar a alguien es una vulneración grave de derechos).
+4. **Uso Crítico vs. Delegación Total:** Pedirle a la IA que "haga la tarea por vos" te priva de aprender a pensar y escribir. Usarla como **tutora** (para pedir ejemplos, revisar claridad, debatir argumentos o verificar tu propio borrador) potencia tus capacidades sin reemplazar tu criterio.
+
+---
+
+## 7.5. Mitos Frecuentes y Guía de Repaso del Módulo 7
+
+### Mitos que conviene desarmar
+* *"Si algo está publicado en Google Imágenes, es gratis y lo puedo usar como mío":* **Falso.** Que sea visible públicamente no significa que esté libre de derechos de autor; hay que revisar su licencia y citar la fuente.
+* *"La Inteligencia Artificial es objetiva porque es matemática":* **Falso.** Las matemáticas se entrenan con datos humanos históricos que traen sesgos y decisiones de las empresas que diseñan esos modelos.
+
+### Preguntas de repaso para estudiar
+1. Diferenciá **huella digital activa** de **huella digital pasiva** dando dos ejemplos propios de cada una.
+2. ¿Qué derechos protege la **Ley 25.326 (Habeas Data)** y qué delitos sanciona la **Ley 26.388**?
+3. Mencioná tres señales concretas que te permiten detectar un intento de **phishing** por WhatsApp o correo electrónico.
+4. Explicá qué significa la licencia **CC BY-NC-SA** y en qué se diferencia del **Copyright ©**.
+5. ¿Por qué un modelo de lenguaje (LLM) puede producir **alucinaciones** y cuál es la mejor forma de usar la IA para estudiar?
 
 ---
 
