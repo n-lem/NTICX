@@ -1238,7 +1238,8 @@ body {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 8px;
+  flex-wrap: wrap;
+  gap: 6px 8px;
   margin-bottom: 12px;
 }
 
@@ -1246,19 +1247,22 @@ body {
   background: var(--primary-light);
   color: var(--primary);
   font-weight: 800;
-  font-size: 0.85rem;
+  font-size: 0.82rem;
   padding: 4px 10px;
   border-radius: var(--radius-full);
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 
 .class-trim-badge {
   background: var(--bg-card-alt);
   color: var(--text-muted);
-  font-size: 0.75rem;
+  font-size: 0.72rem;
   font-weight: 700;
-  padding: 3px 8px;
+  padding: 4px 8px;
   border-radius: var(--radius-sm);
   text-transform: uppercase;
+  line-height: 1.25;
 }
 
 .class-efemeride-tag {
@@ -1289,14 +1293,14 @@ body {
 .class-objective {
   font-size: 0.9rem;
   color: var(--text-muted);
-  margin-bottom: 16px;
-  flex: 1;
+  margin-bottom: 14px;
 }
 
 .class-body {
   border-top: 1px dashed var(--border-color);
   padding-top: 14px;
   margin-bottom: 16px;
+  flex: 1;
 }
 
 .activity-box {
@@ -2014,16 +2018,58 @@ body {
 
 .class-done-btn {
   margin-left: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
   padding: 4px 10px;
   font: inherit;
   font-size: 0.78rem;
   font-weight: 700;
+  white-space: nowrap;
+  flex-shrink: 0;
   color: var(--text-muted);
   background: var(--bg-card-alt);
   border: 1px solid var(--border-color);
   border-radius: var(--radius-full);
   cursor: pointer;
   transition: var(--transition);
+}
+
+.manual-class-card {
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+}
+
+.manual-class-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: auto;
+  padding-top: 12px;
+  border-top: 1px dashed var(--border-color);
+}
+
+.manual-mini-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 5px 9px;
+  font: inherit;
+  font-size: 0.76rem;
+  font-weight: 700;
+  text-decoration: none;
+  color: var(--primary);
+  background: var(--bg-card-alt);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.manual-mini-link:hover {
+  border-color: var(--primary);
+  background: var(--primary-light);
 }
 
 .class-done-btn:hover {

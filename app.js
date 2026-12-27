@@ -628,56 +628,92 @@ document.addEventListener("DOMContentLoaded", () => {
     loadManualModule(currentManualModule);
   }
 
+  // Rutas a los 7 módulos individuales del Manual del Estudiante
+  const manualModulePaths = {
+    1: "03_Guia_Estudiantes/Modulos_Individuales/01_Modulo_1_Alfabetizacion_Computacional.md",
+    2: "03_Guia_Estudiantes/Modulos_Individuales/02_Modulo_2_Redes_Digitales.md",
+    3: "03_Guia_Estudiantes/Modulos_Individuales/03_Modulo_3_Manejo_Informacion.md",
+    4: "03_Guia_Estudiantes/Modulos_Individuales/04_Modulo_4_Imagen_Visual.md",
+    5: "03_Guia_Estudiantes/Modulos_Individuales/05_Modulo_5_Medios_Comunicacion_y_ESI.md",
+    6: "03_Guia_Estudiantes/Modulos_Individuales/06_Modulo_6_Multimedia.md",
+    7: "03_Guia_Estudiantes/Modulos_Individuales/07_Modulo_7_Ciudadania_Digital_e_IA.md"
+  };
+
   function loadManualModule(modId) {
     const modulo = NTICX_DATA.modulos.find(m => m.id === modId);
     if (!modulo) return;
+    const moduleDocPath = manualModulePaths[modId] || "03_Guia_Estudiantes/Manual_Estudiante_NTICX.md";
+    const moduleClasses = NTICX_DATA.clases.filter(c => {
+      if (modId === 1) return c.numero <= 7;
+      return new RegExp(`Módulo\\s+${modId}\\b`).test(c.modulo) || (modId === 7 && c.modulo.includes("y 7"));
+    });
 
     manualViewerContainer.innerHTML = `
       <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 16px; border-bottom: 2px solid var(--border-color); padding-bottom: 12px; flex-wrap: wrap; gap: 8px;">
         <span class="eval-card-badge">${modulo.trim}° TRIMESTRE • ${modulo.clases}</span>
         <div style="display: flex; gap: 8px; flex-wrap: wrap;">
-          <a href="documento.html?archivo=03_Guia_Estudiantes/Manual_Estudiante_NTICX.md" class="btn-detail" style="text-decoration:none;">
-            📖 Manual Imprimible →
+          <a href="documento.html?archivo=${encodeURIComponent(moduleDocPath)}" class="btn-detail" style="text-decoration:none;">
+            📖 Leer Teoría del Módulo ${modulo.id} →
           </a>
           ${modulo.recursosPath ? `
             <a href="documento.html?archivo=${encodeURIComponent(modulo.recursosPath)}" class="btn-detail" style="text-decoration:none; background: var(--accent); color: white;">
-              📚 Bibliografía y REA →
+              📚 Videos, Lecturas y REA →
             </a>
           ` : ''}
+          <a href="documento.html?archivo=03_Guia_Estudiantes/Manual_Estudiante_NTICX.md" class="btn-detail" style="text-decoration:none; background: var(--bg-card-alt); color: var(--text-main); border: 1px solid var(--border-color);">
+            📘 Manual Completo
+          </a>
         </div>
       </div>
 
       <h2>${modulo.icono} Módulo ${modulo.id}: ${modulo.nombre}</h2>
-      <p style="font-size: 1.1rem; color: var(--text-muted); margin-bottom: 24px;">${modulo.descripcion}</p>
+      <p style="font-size: 1.05rem; color: var(--text-muted); margin-bottom: 20px;">${modulo.descripcion}</p>
 
       <div class="manual-callout">
         <strong>💡 Orientación Pedagógica del Módulo:</strong>
-        <p style="margin-top: 6px;">Este módulo aborda los saberes prioritarios según el Diseño Curricular bonaerense y el libro de texto oficial de Ana María Andrada (Ed. Maipué), articulando con el corpus internacional de REA abiertos (CS Unplugged, Teach Computing, EDIA, Ceibal, UNESCO y Common Sense).</p>
+        <p style="margin-top: 6px;">Hacé clic en cualquier clase de abajo para ver su <strong>esquema SVG animado</strong>, actividades desenchufadas/digitales, o ingresá directo a la <strong>teoría del módulo</strong>, su <strong>ficha imprimible</strong> y los <strong>videos/lecturas sugeridos (REA)</strong>.</p>
       </div>
 
-      <div style="margin: 16px 0; display: flex; gap: 12px; flex-wrap: wrap;">
-        ${modulo.recursosPath ? `
-          <a href="documento.html?archivo=${encodeURIComponent(modulo.recursosPath)}" style="display: inline-flex; align-items: center; gap: 6px; padding: 10px 14px; background: var(--bg-card-alt); border: 1px solid var(--border-color); border-radius: var(--radius-sm); font-size: 0.9rem; text-decoration: none; color: var(--primary); font-weight: 600;">
-            <span>🌐</span> Ver Fuentes y Actividades Duales (Offline/Online) del Módulo ${modulo.id} →
-          </a>
-        ` : ''}
-      </div>
-
-      <h3>Contenidos Principales y Clases Asociadas</h3>
-      <div class="resource-cards-grid" style="margin-top: 16px;">
-        ${NTICX_DATA.clases
-          .filter(c => modId === 1
-            ? c.numero <= 7
-            : c.modulo === `Módulo ${modId}`)
-          .map(c => `
-            <div class="card-item-modern">
-              <span class="badge-num-pill t${c.trimestre}">Clase ${c.numero}</span>
-              <h4 style="margin: 8px 0 4px; font-size: 0.95rem;">${c.titulo}</h4>
-              <p style="font-size: 0.8rem; color: var(--text-muted);">${c.objetivo}</p>
-            </div>
-          `).join('')}
+      <h3 style="margin-top: 20px;">Clases Asociadas y Recursos de Lectura / Video</h3>
+      <div class="resource-cards-grid" style="margin-top: 14px;">
+        ${moduleClasses.map(c => {
+          const fichaPath = fichasPaths[c.numero - 1] || "";
+          const act = classActivityMap[c.numero] || null;
+          return `
+            <article class="card-item-modern manual-class-card" data-open-class="${c.numero}" tabindex="0" role="button" aria-label="Abrir detalle de Clase ${c.numero}: ${c.titulo}">
+              <div style="display:flex; align-items:center; justify-content:space-between; gap:8px;">
+                <span class="badge-num-pill t${c.trimestre}">Clase ${c.numero}</span>
+                <span style="font-size:0.75rem; color:var(--primary); font-weight:700;">🎨 Ver esquema →</span>
+              </div>
+              <h4 style="margin: 8px 0 6px; font-size: 0.96rem;">${c.titulo}</h4>
+              <p style="font-size: 0.82rem; color: var(--text-muted); margin-bottom: 10px;">${c.objetivo}</p>
+              <div class="manual-class-actions">
+                <a class="manual-mini-link" href="documento.html?archivo=${encodeURIComponent(moduleDocPath)}">📖 Lectura</a>
+                ${modulo.recursosPath ? `<a class="manual-mini-link" href="documento.html?archivo=${encodeURIComponent(modulo.recursosPath)}">🎬 Videos / REA</a>` : ''}
+                ${fichaPath ? `<a class="manual-mini-link" href="documento.html?archivo=${encodeURIComponent(fichaPath)}">📄 Ficha ${c.numero}</a>` : ''}
+                ${act ? `<a class="manual-mini-link" href="actividades.html${act.hash}">🎮 Practicar</a>` : ''}
+              </div>
+            </article>
+          `;
+        }).join('')}
       </div>
     `;
+
+    // Permitir abrir el modal de detalle al tocar cualquier tarjeta de clase del Manual
+    manualViewerContainer.querySelectorAll(".manual-class-card[data-open-class]").forEach(card => {
+      const openHandler = (e) => {
+        if (e.target.closest("a")) return; // dejar que los enlaces directos naveguen normalmente
+        const num = parseInt(card.getAttribute("data-open-class"), 10);
+        if (num) openClassModal(num);
+      };
+      card.addEventListener("click", openHandler);
+      card.addEventListener("keydown", (e) => {
+        if (e.key === "Enter" || e.key === " ") {
+          e.preventDefault();
+          openHandler(e);
+        }
+      });
+    });
   }
 
   // 7. RENDERIZADO DEL GLOSARIO TÉCNICO
@@ -802,6 +838,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const modId = parseInt(clase.modulo.replace(/\D/g, "")) || 1;
     const moduloData = NTICX_DATA.modulos.find(m => m.id === modId);
     const recursosPath = moduloData ? moduloData.recursosPath : "";
+    const moduleDocPath = manualModulePaths[modId] || "";
     const interactiveAct = classActivityMap[clase.numero] || null;
     const visual = window.NTICX_VISUALS ? window.NTICX_VISUALS.get(clase.numero) : null;
 
@@ -850,7 +887,8 @@ document.addEventListener("DOMContentLoaded", () => {
         <div style="display: flex; gap: 8px; flex-wrap: wrap;">
           <button class="btn-detail" type="button" id="modal-project-btn">📺 Proyectar en aula</button>
           ${interactiveAct ? `<a href="actividades.html${interactiveAct.hash}" class="btn-detail btn-interactive-link" style="text-decoration:none;">🎮 ${interactiveAct.label}</a>` : ''}
-          ${recursosPath ? `<a href="documento.html?archivo=${encodeURIComponent(recursosPath)}" class="btn-detail" style="text-decoration:none; background: var(--bg-card-alt); color: var(--primary); border: 1px solid var(--border-color);">📚 Recursos y REA Módulo ${modId}</a>` : ''}
+          ${moduleDocPath ? `<a href="documento.html?archivo=${encodeURIComponent(moduleDocPath)}" class="btn-detail" style="text-decoration:none; background: var(--bg-card-alt); color: var(--primary); border: 1px solid var(--border-color);">📖 Teoría Módulo ${modId}</a>` : ''}
+          ${recursosPath ? `<a href="documento.html?archivo=${encodeURIComponent(recursosPath)}" class="btn-detail" style="text-decoration:none; background: var(--bg-card-alt); color: var(--primary); border: 1px solid var(--border-color);">🎬 Videos y REA Módulo ${modId}</a>` : ''}
           ${fichaPath ? `<a href="documento.html?archivo=${encodeURIComponent(fichaPath)}" class="btn-detail" style="text-decoration:none;">📄 Abrir Ficha Imprimible →</a>` : ''}
           <button class="btn-detail" type="button" onclick="window.print()">🖨️ Imprimir</button>
         </div>
