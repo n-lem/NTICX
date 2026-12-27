@@ -56,11 +56,8 @@ NTICX/
 │   ├── 📁 05_Modulo_5_Medios_Comunicacion_y_ESI/        # Recursos didácticos, radio escolar y ESI Módulo 5
 │   ├── 📁 06_Modulo_6_Multimedia/                       # Recursos didácticos, audio y guion audiovisual Módulo 6
 │   └── 📁 07_Modulo_7_Ciudadania_Digital_e_IA/          # Recursos didácticos, ciberseguridad e IA Módulo 7
-├── 📁 06_Sitio_Web_Consulta/                            # Páginas auxiliares; su inicio redirige a la plataforma principal
-│   ├── 🌐 index.html
-│   ├── 🎨 styles.css
-│   ├── 📊 data.js
-│   └── ⚙️ app.js
+├── 📁 06_Sitio_Web_Consulta/                            # Redirecciones de compatibilidad para enlaces antiguos (sin contenido propio)
+│   └── 🌐 index.html, materiales.html, calendario.html, documento.html
 └── 📁 Diseño_Curricular/                                # Diseño Curricular Oficial DGCyE para ES4
     └── 📄 tic_4_final_web.pdf
 ```
@@ -82,7 +79,7 @@ La plataforma web fue construida con tecnologías web estándar (HTML5, Vanilla 
 
 ### Actualizar el paquete offline
 
-Cuando se agreguen o editen documentos Markdown, regenerá los archivos de consulta offline desde la raíz del repositorio:
+Cuando se agreguen o editen documentos Markdown **o archivos de la aplicación** (HTML, CSS o JS), regenerá los archivos de consulta offline desde la raíz del repositorio. La versión del caché se calcula sola a partir del contenido, así que no hace falta editar `service-worker.js`:
 
 ```powershell
 python scripts/build_offline_docs.py
