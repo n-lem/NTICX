@@ -1,6 +1,6 @@
 importScripts("./offline-manifest.js");
 
-const CACHE_NAME = `nticx-offline-${self.NTICX_OFFLINE_VERSION}-actividades-11`;
+const CACHE_NAME = `nticx-offline-${self.NTICX_OFFLINE_VERSION}-actividades-12`;
 const APP_SHELL = [
   "index.html",
   "actividades.html",

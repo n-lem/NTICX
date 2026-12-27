@@ -40,6 +40,150 @@ document.addEventListener("DOMContentLoaded", () => {
   const authErrorMsg = document.getElementById("auth-error-msg");
   const AUTH_HASH = "0bcae3312f35706863a35699527d76706ad4223ee1905b188233f1d9a8e372fc";
 
+  // Mapa de clase -> actividad interactiva en actividades.html
+  const classActivityMap = {
+    3: { hash: "#datos-informacion", label: "Datos e información" },
+    4: { hash: "#arquitectura", label: "Explorador Von Neumann" },
+    5: { hash: "#unidades", label: "Calculadora de almacenamiento" },
+    6: { hash: "#binario", label: "Conversor binario y ASCII" },
+    7: { hash: "#armado-pc", label: "Rompecabezas PC" },
+    8: { hash: "#cuestionario-redes", label: "Autoevaluación Redes" },
+    9: { hash: "#topologias", label: "Simulador de topologías" },
+    10: { hash: "#cuestionario-redes", label: "Autoevaluación Redes" },
+    11: { hash: "#paquetes", label: "Viaje de un mensaje" },
+    12: { hash: "#cuestionario", label: "Autoevaluación Módulo 1" },
+    13: { hash: "#editor-html", label: "Editor HTML" },
+    14: { hash: "#busqueda-booleana", label: "Laboratorio de búsqueda" },
+    15: { hash: "#evolucion-web", label: "Línea de tiempo Web" },
+    16: { hash: "#cuestionario-informacion", label: "Autoevaluación Módulo 3" },
+    17: { hash: "#diseno-visual", label: "Diseñá una pieza visual" },
+    18: { hash: "#diseno-visual", label: "Diseñá una pieza visual" },
+    19: { hash: "#marcas", label: "Clasificador de marcas" },
+    20: { hash: "#colores", label: "Rueda del color" },
+    21: { hash: "#cuestionario-medios", label: "Autoevaluación Módulo 5" },
+    22: { hash: "#cuestionario-medios", label: "Autoevaluación Módulo 5" },
+    23: { hash: "#cuestionario-medios", label: "Autoevaluación Módulo 5" },
+    24: { hash: "#verificacion", label: "Laboratorio Fake News" },
+    25: { hash: "#cuestionario-imagen", label: "Autoevaluación Imagen" },
+    26: { hash: "#cuestionario-multimedia", label: "Autoevaluación Multimedia" },
+    27: { hash: "#cuestionario-multimedia", label: "Autoevaluación Multimedia" },
+    28: { hash: "#cuestionario-multimedia", label: "Autoevaluación Multimedia" },
+    29: { hash: "#storyboard", label: "Armá un storyboard" },
+    30: { hash: "#cuestionario-multimedia", label: "Autoevaluación Multimedia" },
+    31: { hash: "#contrasenas", label: "Práctica de contraseñas" },
+    32: { hash: "#estafas", label: "Identificá una estafa" },
+    33: { hash: "#cuestionario-ciudadania", label: "Autoevaluación Ciudadanía" },
+    34: { hash: "#cuestionario-ciudadania", label: "Autoevaluación Ciudadanía" }
+  };
+
+  // Progreso local de clases completadas
+  const PROGRESS_KEY = "nticx_completed_classes_2026";
+  function loadCompletedClasses() {
+    if (isPortableCopy) return new Set();
+    try {
+      const raw = localStorage.getItem(PROGRESS_KEY);
+      const parsed = raw ? JSON.parse(raw) : [];
+      return new Set(Array.isArray(parsed) ? parsed : []);
+    } catch (err) {
+      return new Set();
+    }
+  }
+  function saveCompletedClasses(set) {
+    if (isPortableCopy) return;
+    try {
+      localStorage.setItem(PROGRESS_KEY, JSON.stringify([...set]));
+    } catch (err) {}
+  }
+  const completedClasses = loadCompletedClasses();
+
+  function updateProgressUI() {
+    const total = NTICX_DATA.clases.length;
+    const done = completedClasses.size;
+    const pct = total ? Math.round((done / total) * 100) : 0;
+    const countEl = document.getElementById("progress-count");
+    const fillEl = document.getElementById("progress-bar-fill");
+    const trackEl = document.getElementById("progress-bar-track");
+    if (countEl) countEl.textContent = `${done} / ${total} (${pct}%)`;
+    if (fillEl) fillEl.style.width = `${pct}%`;
+    if (trackEl) trackEl.setAttribute("aria-valuenow", String(done));
+  }
+
+  const progressResetBtn = document.getElementById("progress-reset-btn");
+  if (progressResetBtn) {
+    progressResetBtn.addEventListener("click", () => {
+      completedClasses.clear();
+      saveCompletedClasses(completedClasses);
+      updateProgressUI();
+      renderClasses();
+    });
+  }
+
+  // Temporizador de bloques de aula (20 / 70 / 30 min)
+  let timerSeconds = 20 * 60;
+  let timerInitial = 20 * 60;
+  let timerInterval = null;
+  const timerDisplay = document.getElementById("timer-display");
+  const timerPhaseLabel = document.getElementById("timer-phase-label");
+  const timerToggleBtn = document.getElementById("timer-toggle-btn");
+  const timerResetBtn = document.getElementById("timer-reset-btn");
+  const timerPresetBtns = document.querySelectorAll(".timer-preset-btn");
+
+  function renderTimer() {
+    if (!timerDisplay) return;
+    const mins = String(Math.floor(timerSeconds / 60)).padStart(2, "0");
+    const secs = String(timerSeconds % 60).padStart(2, "0");
+    timerDisplay.textContent = `${mins}:${secs}`;
+    timerDisplay.classList.toggle("timer-finished", timerSeconds === 0);
+  }
+
+  function stopTimer() {
+    if (timerInterval) {
+      clearInterval(timerInterval);
+      timerInterval = null;
+    }
+    if (timerToggleBtn) timerToggleBtn.textContent = "▶ Iniciar";
+  }
+
+  timerPresetBtns.forEach(btn => {
+    btn.addEventListener("click", () => {
+      stopTimer();
+      timerPresetBtns.forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      const mins = parseInt(btn.getAttribute("data-minutes"), 10) || 20;
+      timerInitial = mins * 60;
+      timerSeconds = timerInitial;
+      if (timerPhaseLabel) timerPhaseLabel.textContent = btn.getAttribute("data-label") || "Bloque";
+      renderTimer();
+    });
+  });
+
+  if (timerToggleBtn) {
+    timerToggleBtn.addEventListener("click", () => {
+      if (timerInterval) {
+        stopTimer();
+        return;
+      }
+      if (timerSeconds === 0) timerSeconds = timerInitial;
+      timerToggleBtn.textContent = "⏸ Pausar";
+      timerInterval = setInterval(() => {
+        if (timerSeconds > 0) {
+          timerSeconds -= 1;
+          renderTimer();
+        } else {
+          stopTimer();
+        }
+      }, 1000);
+    });
+  }
+
+  if (timerResetBtn) {
+    timerResetBtn.addEventListener("click", () => {
+      stopTimer();
+      timerSeconds = timerInitial;
+      renderTimer();
+    });
+  }
+
   // Rutas canónicas a las 38 fichas
   const fichasPaths = [
     "04_Cuadernillo_Actividades/1_Trimestre/Ficha_01_Diagn_stico_y_Mapa_de_Conectividad.md",
@@ -216,19 +360,21 @@ document.addEventListener("DOMContentLoaded", () => {
 
     filtered.forEach(clase => {
       const card = document.createElement("article");
-      card.className = "class-card";
+      const isDone = completedClasses.has(clase.numero);
+      card.className = `class-card${isDone ? " is-completed" : ""}`;
 
       const showUnplugged = currentViewMode === "both" || currentViewMode === "unplugged";
       const showDigital = currentViewMode === "both" || currentViewMode === "digital";
       const fichaPath = fichasPaths[clase.numero - 1] || "";
-    const modId = parseInt(clase.modulo.replace(/\D/g, "")) || 1;
-    const moduloData = NTICX_DATA.modulos.find(m => m.id === modId);
-    const recursosPath = moduloData ? moduloData.recursosPath : "";
+      const interactiveAct = classActivityMap[clase.numero] || null;
 
       card.innerHTML = `
         <div class="class-header">
           <span class="class-number-badge">CLASE ${clase.numero}</span>
           <span class="class-trim-badge">${clase.trimestre}° TRIMESTRE • ${clase.modulo}</span>
+          <button type="button" class="class-done-btn${isDone ? " active" : ""}" data-done-id="${clase.numero}" aria-pressed="${isDone}" title="Marcar clase como completada">
+            ${isDone ? "✅ Hecha" : "⬜ Marcar"}
+          </button>
         </div>
 
         ${clase.efemeride ? `
@@ -259,6 +405,7 @@ document.addEventListener("DOMContentLoaded", () => {
         <div class="class-footer">
           <span>📦 <strong>Material:</strong> ${clase.materiales}</span>
           <div class="class-actions">
+            ${interactiveAct ? `<a class="btn-detail btn-interactive-link" href="actividades.html${interactiveAct.hash}" title="${interactiveAct.label}">🎮 Practicar</a>` : ''}
             ${fichaPath ? `<a class="btn-detail" href="documento.html?archivo=${encodeURIComponent(fichaPath)}">📄 Ficha N° ${clase.numero}</a>` : ''}
             <button class="btn-detail" type="button" data-id="${clase.numero}">Ver detalle</button>
           </div>
@@ -266,6 +413,18 @@ document.addEventListener("DOMContentLoaded", () => {
       `;
 
       classesContainer.appendChild(card);
+    });
+
+    // Event listeners para marcar progreso
+    document.querySelectorAll(".class-done-btn[data-done-id]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        const id = parseInt(btn.getAttribute("data-done-id"), 10);
+        if (completedClasses.has(id)) completedClasses.delete(id);
+        else completedClasses.add(id);
+        saveCompletedClasses(completedClasses);
+        updateProgressUI();
+        renderClasses();
+      });
     });
 
     // Event listeners en botones de detalle modal
@@ -529,8 +688,9 @@ document.addEventListener("DOMContentLoaded", () => {
     const query = glossarySearchInput ? glossarySearchInput.value.toLowerCase().trim() : "";
 
     const filtered = NTICX_DATA.glosario.filter(g => {
+      const defText = (g.def || g.definicion || "").toLowerCase();
       return g.termino.toLowerCase().includes(query) ||
-             g.definicion.toLowerCase().includes(query) ||
+             defText.includes(query) ||
              g.categoria.toLowerCase().includes(query);
     });
 
@@ -550,7 +710,7 @@ document.addEventListener("DOMContentLoaded", () => {
       card.innerHTML = `
         <span class="glossary-category">${item.categoria}</span>
         <h4 class="glossary-term">${item.termino}</h4>
-        <p class="glossary-def">${item.definicion}</p>
+        <p class="glossary-def">${item.def || item.definicion || ""}</p>
       `;
       glossaryContainer.appendChild(card);
     });
@@ -560,7 +720,72 @@ document.addEventListener("DOMContentLoaded", () => {
     glossarySearchInput.addEventListener("input", renderGlossary);
   }
 
-  // 8. MODAL DE DETALLE DE CLASE
+  // 8. MODAL DE DETALLE DE CLASE Y MODO PROYECCIÓN
+  const projectionOverlay = document.getElementById("projection-overlay");
+  const projectionMeta = document.getElementById("projection-meta");
+  const projectionBody = document.getElementById("projection-body");
+  const projectionCloseBtn = document.getElementById("projection-close-btn");
+  const projectionFontInc = document.getElementById("projection-font-inc");
+  const projectionFontDec = document.getElementById("projection-font-dec");
+  let projectionScale = 1;
+
+  function applyProjectionScale() {
+    if (projectionBody) {
+      projectionBody.style.setProperty("--proj-scale", String(projectionScale));
+    }
+  }
+
+  function openProjection(clase) {
+    if (!projectionOverlay || !projectionBody) return;
+    closeModal();
+    if (projectionMeta) {
+      projectionMeta.textContent = `CLASE ${clase.numero} • ${clase.trimestre}° TRIMESTRE • ${clase.modulo} • ${clase.duracion}`;
+    }
+    projectionBody.innerHTML = `
+      <h1 class="proj-title">${clase.titulo}</h1>
+      ${clase.efemeride ? `<div class="proj-efemeride">🎗️ ${clase.efemeride}</div>` : ''}
+      <div class="proj-block proj-objective">
+        <h2>🎯 Objetivo de hoy</h2>
+        <p>${clase.objetivo}</p>
+      </div>
+      <div class="proj-grid">
+        <div class="proj-block">
+          <h2>📝 En carpeta (Vía A)</h2>
+          <p>${clase.desenchufada}</p>
+        </div>
+        <div class="proj-block">
+          <h2>💻 En computadora / celular (Vía B)</h2>
+          <p>${clase.digital}</p>
+        </div>
+      </div>
+      <div class="proj-footer">📦 Materiales: <strong>${clase.materiales}</strong></div>
+    `;
+    projectionScale = 1;
+    applyProjectionScale();
+    projectionOverlay.hidden = false;
+    document.body.style.overflow = "hidden";
+  }
+
+  function closeProjection() {
+    if (!projectionOverlay || projectionOverlay.hidden) return;
+    projectionOverlay.hidden = true;
+    document.body.style.overflow = "";
+  }
+
+  if (projectionCloseBtn) projectionCloseBtn.addEventListener("click", closeProjection);
+  if (projectionFontInc) {
+    projectionFontInc.addEventListener("click", () => {
+      projectionScale = Math.min(1.4, +(projectionScale + 0.1).toFixed(2));
+      applyProjectionScale();
+    });
+  }
+  if (projectionFontDec) {
+    projectionFontDec.addEventListener("click", () => {
+      projectionScale = Math.max(0.8, +(projectionScale - 0.1).toFixed(2));
+      applyProjectionScale();
+    });
+  }
+
   function openClassModal(numero) {
     const clase = NTICX_DATA.clases.find(c => c.numero === numero);
     if (!clase) return;
@@ -569,6 +794,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const modId = parseInt(clase.modulo.replace(/\D/g, "")) || 1;
     const moduloData = NTICX_DATA.modulos.find(m => m.id === modId);
     const recursosPath = moduloData ? moduloData.recursosPath : "";
+    const interactiveAct = classActivityMap[clase.numero] || null;
 
     modalBody.innerHTML = `
       <div style="display: flex; gap: 8px; align-items: center; margin-bottom: 12px; flex-wrap: wrap;">
@@ -605,12 +831,19 @@ document.addEventListener("DOMContentLoaded", () => {
       <div style="border-top: 1px solid var(--border-color); padding-top: 16px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px;">
         <span style="font-size: 0.85rem; color: var(--text-muted);">📦 <strong>Materiales:</strong> ${clase.materiales}</span>
         <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+          <button class="btn-detail" type="button" id="modal-project-btn">📺 Proyectar en aula</button>
+          ${interactiveAct ? `<a href="actividades.html${interactiveAct.hash}" class="btn-detail btn-interactive-link" style="text-decoration:none;">🎮 ${interactiveAct.label}</a>` : ''}
           ${recursosPath ? `<a href="documento.html?archivo=${encodeURIComponent(recursosPath)}" class="btn-detail" style="text-decoration:none; background: var(--bg-card-alt); color: var(--primary); border: 1px solid var(--border-color);">📚 Recursos y REA Módulo ${modId}</a>` : ''}
           ${fichaPath ? `<a href="documento.html?archivo=${encodeURIComponent(fichaPath)}" class="btn-detail" style="text-decoration:none;">📄 Abrir Ficha Imprimible →</a>` : ''}
           <button class="btn-detail" type="button" onclick="window.print()">🖨️ Imprimir</button>
         </div>
       </div>
     `;
+
+    const projectBtn = document.getElementById("modal-project-btn");
+    if (projectBtn) {
+      projectBtn.addEventListener("click", () => openProjection(clase));
+    }
 
     modalOverlay.classList.add("open");
   }
@@ -627,12 +860,15 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   document.addEventListener("keydown", (e) => {
-    if (e.key === "Escape" && modalOverlay.classList.contains("open")) {
-      closeModal();
+    if (e.key === "Escape") {
+      if (projectionOverlay && !projectionOverlay.hidden) closeProjection();
+      else if (modalOverlay && modalOverlay.classList.contains("open")) closeModal();
     }
   });
 
   // Inicialización de componentes
+  updateProgressUI();
+  renderTimer();
   renderClasses();
   renderCuadernilloCards();
   renderCalendario();
