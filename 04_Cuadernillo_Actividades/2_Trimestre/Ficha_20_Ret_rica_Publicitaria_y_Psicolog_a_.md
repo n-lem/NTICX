@@ -4,23 +4,64 @@
 
 ---
 
-## FICHA DE ACTIVIDADES N° 20 | Retórica Publicitaria y Psicología del Color
-* **Módulo 4:** Componentes de Imagen Visual | **Clase:** 20
-* **Objetivo:** Identificar figuras retóricas visuales y el impacto psicológico del color en los medios digitales.
-
-#### ACTIVIDAD DESENCHUFADA (En Carpeta)
-1. **Figuras Retóricas Visuales:**
-   * **Metáfora Visual:** Explicá un ejemplo publicitario donde un objeto reemplace a otro para transferirle cualidades (Ejemplo: una botella de salsa de tomate cortada como si fueran tomates frescos).
-   * **Hipérbole Visual:** Explicá un ejemplo donde se exagere desmedidamente la realidad para llamar la atención.
-2. **El Significado Psicológico de los Colores:** Completá qué emociones despierta y qué rubros utilizan principalmente cada color:
-   * **Rojo:** Emociones: ___________________________ Rubros: ________________________
-   * **Azul:** Emociones: __________________________ Rubros: ________________________
-   * **Verde:** Emociones: _________________________ Rubros: ________________________
-   * **Amarillo:** Emociones: ______________________ Rubros: ________________________
-   * **Negro:** Emociones: _________________________ Rubros: ________________________
-
-#### EXPANSIÓN DIGITAL
-* Armar un collage digital en diapositivas con 4 publicidades actuales señalando las figuras retóricas utilizadas y la paleta cromática dominante.
-* **Cierre Reflexivo:** ¿Alguna vez compraste algo influenciado solo por los colores o la estética del envase?
+## FICHA DE ACTIVIDADES N° 20 | Retórica Publicitaria, Psicología del Color y Persuasión
+* **Módulo 4:** Componentes de Imagen Visual | **Clase:** 20 | **Duración:** 120 min
+* **Objetivo:** Identificar figuras retóricas visuales (metáfora, hipérbole, metonimia, personificación) y analizar el uso estratégico y cultural del color en la persuasión publicitaria.
 
 ---
+
+### BLOQUE 1 · Disparador Inicial (15 min)
+Observá o recordá marcas de la calle y de Internet:
+* McDonald's, Mostaza, Burger King y KFC usan **rojo y amarillo**.
+* Banco Provincia, Mercado Pago, PayPal y Facebook usan **azul/celeste**.
+* Marcas de perfumes de lujo y tecnología premium usan **negro y blanco**.
+
+1. ¿Pensás que esas coincidencias de colores son casualidad o decisiones estudiadas de marketing?
+2. ¿Qué busca provocar una publicidad que te muestra un producto exagerando sus efectos de forma imposible?
+
+---
+
+### BLOQUE 2 · Práctica Guiada en Carpeta (45 min)
+
+#### 1. Mapa del Color y la Persuasión
+Completá el cuadro asociando cada color con sus emociones frecuentes, 2 marcas reales que lo usen y una advertencia de diseño o lectura:
+
+| Color | Emociones / Sensaciones que activa | 2 marcas o rubros reales | Cuidado de contraste / matiz cultural |
+| :--- | :--- | :--- | :--- |
+| **Rojo** | | | |
+| **Azul** | | | |
+| **Amarillo** | | | |
+| **Verde** | | | |
+| **Negro** | | | |
+
+#### 2. Detective de Figuras Retóricas Visuales
+Indicá qué figura retórica (**Metáfora**, **Hipérbole**, **Metonimia** o **Personificación**) aparece en cada aviso y qué idea quiere vender:
+* **Aviso 1:** Una zapatilla deportiva con alas de águila saliendo de los talones.  
+  *Figura:* ___________________ | *Mensaje implícito:* ______________________________________
+* **Aviso 2:** Una persona toma un café y el vapor le levanta el techo de la casa como un cohete.  
+  *Figura:* ___________________ | *Mensaje implícito:* ______________________________________
+* **Aviso 3:** Una botella de limpiador con brazos musculosos sonriendo mientras espanta manchas con cara de miedo.  
+  *Figura:* ___________________ | *Mensaje implícito:* ______________________________________
+* **Aviso 4:** Un primer plano de un vaso de gaseosa transpirado con hielo en medio de un desierto (sin mostrar personas ni texto).  
+  *Figura:* ___________________ | *Mensaje implícito:* ______________________________________
+
+---
+
+### BLOQUE 3 · Desafío de Taller: "Contrapublicidad Crítica" (45 min)
+En grupos de 3, elijan un producto cotidiano (gaseosa azucarada, zapatillas carísimas, celular último modelo o bebidas energizantes) y diseñen en carpeta un **aviso de contrapublicidad** (un afiche que parodie o desarme la promesa engañosa de la publicidad comercial):
+1. **Boceto del afiche** usando conscientemente al menos **1 figura retórica visual** (metáfora o hipérbole).
+2. **Paleta de 2 o 3 colores elegida intencionalmente** con buen contraste texto/fondo.
+3. **Eslogan irónico o reflexivo** que invite a pensar antes de consumir.
+4. **Ficha técnica al pie:** indiquen qué figura retórica usaron y qué emociones buscaron activar con los colores.
+
+---
+
+### BLOQUE 4 · Ticket de Salida / Cierre (15 min)
+1. ¿Qué es el *greenwashing* y cómo usa el color verde para confundir a los consumidores?
+2. Explicá en 2 renglones cómo el conocimiento de la retórica publicitaria te ayuda a tomar decisiones de consumo más libres.
+
+---
+
+### EXPANSIÓN DIGITAL (Vía B) Y PRÁCTICA INTERACTIVA
+* **Laboratorio:** Armá un collage digital clasificando 4 avisos reales según su paleta cromática y figura retórica.
+* **En la plataforma:** Explorá colores y significados en **Actividades Interactivas → Módulo 4: Rueda de asociaciones del color** y **Autoevaluación del Módulo 4**.
