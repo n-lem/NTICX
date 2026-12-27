@@ -5,6 +5,8 @@
 
 # MÓDULO 6: Alfabetización Multimedia
 
+![Portada del Módulo 6: Alfabetización Multimedia](assets/img/modulos/modulo-6.jpg)
+
 ## 6.1. ¿Qué es el Lenguaje Multimedia y cómo se Comprimen los Archivos?
 El **lenguaje multimedia** integra de forma coordinada distintos medios expresivos: **texto, imagen fija, sonido, animación y video**. Cuando además permite que el usuario elija recorridos interactivos mediante enlaces o botones, hablamos de **hipermedia** (por ejemplo, un sitio web educativo, un videojuego o una revista digital interactiva).
 
@@ -26,6 +28,8 @@ Un minuto de video o audio sin comprimir ocupa cientos de megabytes. Para almace
 ---
 
 ## 6.2. El Sonido Digital y la Producción de Micro-Podcasts
+
+![Ilustración de taller escolar de producción multimedia: micro-podcast, edición y storyboard](assets/img/manual/produccion-multimedia.jpg)
 En el mundo físico, el sonido es una **onda analógica continua** que viaja por el aire. Para que una computadora pueda guardarlo en ceros y unos, atraviesa dos procesos:
 
 1. **Muestreo (*Sampling*):** Se toman miles de "fotos" (mediciones) de la altura de la onda por segundo. Se mide en **Hertz (Hz)**. A mayor frecuencia de muestreo (por ejemplo, $44.100 \text{ Hz}$ en calidad CD), más fiel es el sonido, pero más pesa el archivo.

@@ -5,6 +5,8 @@
 
 # MÓDULO 1: Alfabetización Informática-Computacional
 
+![Portada del Módulo 1: Alfabetización Informática-Computacional](assets/img/modulos/modulo-1.jpg)
+
 ## 1.1. Técnica, Tecnología e Innovación: ¿De dónde venimos?
 A menudo usamos las palabras "técnica" y "tecnología" como si fueran sinónimos, pero no lo son:
 * **Técnica:** Es un procedimiento, un conjunto de pasos o habilidades prácticas que realiza el ser humano para lograr un resultado (por ejemplo: la técnica para pintar una pared, encender fuego con dos piedras o patear un tiro libre).
@@ -30,6 +32,8 @@ Una computadora no "sabe" nada por sí misma. Procesa datos para que los humanos
 ---
 
 ## 1.3. ¿Cómo funciona una Computadora? El Modelo Von Neumann
+
+![Ilustración de arquitectura interna: placa madre, CPU, RAM, SSD y buses de datos](assets/img/manual/arquitectura-pc.jpg)
 Todas las computadoras modernas (desde una supercomputadora hasta tu celular o la netbook de la escuela) siguen la arquitectura propuesta por el matemático **John von Neumann** en 1945:
 
 ```

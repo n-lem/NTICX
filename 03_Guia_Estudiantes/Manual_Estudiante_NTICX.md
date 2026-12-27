@@ -38,6 +38,8 @@ El objetivo de esta materia **no es convertirte en un usuario obediente que solo
 
 # MÓDULO 1: Alfabetización Informática-Computacional
 
+![Portada del Módulo 1: Alfabetización Informática-Computacional](assets/img/modulos/modulo-1.jpg)
+
 ## 1.1. Técnica, Tecnología e Innovación: ¿De dónde venimos?
 A menudo usamos las palabras "técnica" y "tecnología" como si fueran sinónimos, pero no lo son:
 * **Técnica:** Es un procedimiento, un conjunto de pasos o habilidades prácticas que realiza el ser humano para lograr un resultado (por ejemplo: la técnica para pintar una pared, encender fuego con dos piedras o patear un tiro libre).
@@ -63,6 +65,8 @@ Una computadora no "sabe" nada por sí misma. Procesa datos para que los humanos
 ---
 
 ## 1.3. ¿Cómo funciona una Computadora? El Modelo Von Neumann
+
+![Ilustración de arquitectura interna: placa madre, CPU, RAM, SSD y buses de datos](assets/img/manual/arquitectura-pc.jpg)
 Todas las computadoras modernas (desde una supercomputadora hasta tu celular o la netbook de la escuela) siguen la arquitectura propuesta por el matemático **John von Neumann** en 1945:
 
 ```
@@ -151,6 +155,8 @@ El hardware es el cuerpo físico; el **software** es el conjunto de programas, i
 
 # MÓDULO 2: Alfabetización en Redes Digitales de Información
 
+![Portada del Módulo 2: Redes Digitales de Información](assets/img/modulos/modulo-2.jpg)
+
 ## 2.1. ¿Qué es una Red Informática y por qué existe?
 Una **red informática** es un conjunto de computadoras y dispositivos (llamados **nodos**) interconectados entre sí mediante cables o señales inalámbricas con el objetivo de **compartir recursos, datos y servicios** (como una impresora, archivos escolares, servidores de videojuegos o acceso a Internet).
 
@@ -221,6 +227,8 @@ No todas las redes reparten el trabajo de la misma manera:
 * **Modelo Peer-to-Peer / P2P (Distribuido entre pares):** No existe un único servidor jefe. Cada computadora conectada funciona al mismo tiempo como cliente (descarga) y como servidor (comparte partes de archivos con otros). *Ejemplos:* redes BitTorrent, sistemas descentralizados de intercambio de archivos.
 
 ### ¿Dónde está realmente "La Nube"?
+
+![Desmitificando La Nube: cables submarinos de fibra óptica y centros de datos físicos](assets/img/manual/nube-datacenter.jpg)
 Cuando guardás una foto en Google Drive, subís un video a TikTok o editás un documento compartido, ese archivo **no flota en el cielo**: se guarda físicamente en **centros de datos (*data centers*)**, edificios gigantescos llenos de miles de servidores refrigerados las 24 horas que consumen enormes cantidades de electricidad y agua.
 
 > [!TIP]
@@ -260,6 +268,8 @@ Internet funciona gracias a un conjunto de reglas comunes llamado **TCP/IP** que
 ---
 
 # MÓDULO 3: Alfabetización en Manejo de la Información
+
+![Portada del Módulo 3: Alfabetización en Manejo de la Información](assets/img/modulos/modulo-3.jpg)
 
 ## 3.1. De ARPANET a la World Wide Web: Internet no es la Web
 Aunque en la vida cotidiana usemos las dos palabras como sinónimos, **Internet** y la **Web** no son lo mismo:
@@ -357,6 +367,8 @@ La expansión de Internet creó una nueva cultura digital llamada **cibercultura
 
 # MÓDULO 4: Alfabetización en Manejo de Componentes de Imagen Visual
 
+![Portada del Módulo 4: Componentes de Imagen Visual](assets/img/modulos/modulo-4.jpg)
+
 ## 4.1. La Imagen como Mensaje: Semiótica y Signos Visuales
 Cada día vemos cientos de imágenes en pantallas, carteles callejeros, envases y redes sociales. Aunque parezcan "naturales", **ninguna imagen es inocente**: alguien eligió qué mostrar, qué dejar fuera del encuadre, qué iluminación usar, qué colores destacar y qué emoción provocar.
 
@@ -380,6 +392,8 @@ Para leer críticamente una fotografía, un meme o una publicidad, el semiólogo
 * **Nivel Connotativo (Lo subjetivo / cultural / ideológico):** Son las ideas, valores, prejuicios, emociones y mandatos que la imagen sugiere según nuestra cultura y experiencia.
 
 ### Ejemplo Paso a Paso: "Autopsia de una Publicidad"
+
+![Ejemplo visual para analizar Denotación y Connotación: vehículo en la cima de una montaña al amanecer en ángulo contrapicado](assets/img/ejemplos/ejemplo-denotacion-connotacion.jpg)
 Imaginemos una publicidad de zapatillas deportivas donde una joven salta sobre una terraza al atardecer con la frase *"No te detengas"*:
 
 | Nivel Denotativo (Descripción objetiva) | Nivel Connotativo (Significados sugeridos) |
@@ -424,6 +438,8 @@ En la vida diaria solemos llamar "logo" a cualquier marca, pero en diseño gráf
 La publicidad no solo informa que existe un producto: intenta **persuadirnos** apelando a figuras retóricas visuales y al impacto emocional del color.
 
 ### Principales Figuras Retóricas Visuales
+
+![Ejemplo de metáfora visual y psicología del color verde: batería ecológica con forma de fruta fresca y hojas](assets/img/ejemplos/ejemplo-retorica-metafora.svg)
 * **Metáfora Visual:** Sustituye un objeto por otro para trasladarle sus cualidades (*Ej.: un auto transformándose en guepardo para sugerir velocidad; una batería con forma de fruta fresca para sugerir energía natural*).
 * **Hipérbole Visual:** Exageración extrema e imposible para llamar la atención (*Ej.: alguien mastica un chicle de menta y congela toda la ciudad*).
 * **Metonimia:** Muestra una parte o un efecto para representar el todo (*Ej.: mostrar una gota de agua fría en un vaso en lugar de mostrar la fábrica de la bebida*).
@@ -457,6 +473,8 @@ La publicidad no solo informa que existe un producto: intenta **persuadirnos** a
 ---
 
 # MÓDULO 5: Alfabetización en Medios Digitales de Comunicación y Colaboración
+
+![Portada del Módulo 5: Medios Digitales de Comunicación y ESI](assets/img/modulos/modulo-5.jpg)
 
 ## 5.1. El Proceso de Comunicación: De Shannon y Weaver a las Redes
 En 1948, los ingenieros **Claude Shannon y Warren Weaver** crearon el modelo matemático clásico de la comunicación para explicar cómo viajaban señales por líneas telefónicas:
@@ -518,6 +536,8 @@ Es fundamental diferenciar tres situaciones que a menudo se confunden:
 ---
 
 ## 5.5. Periodismo Digital, Infodemia y Desarmado de *Fake News*
+
+![Ilustración de verificación informativa (Fact-Checking) frente a la infodemia y noticias falsas](assets/img/manual/fact-checking.jpg)
 Llamamos **infodemia** a la sobreabundancia de información falsa o engañosa que circula rápidamente durante crisis o eventos masivos. Las **fake news** (noticias falsas fabricadas intencionadamente para engañar, manipular votos o ganar dinero con clics) se propagan hasta seis veces más rápido que las noticias verificadas porque apelan a emociones fuertes: **miedo, bronca o indignación**.
 
 ### Guía de 5 Pasos para Verificar Información (*Fact-Checking*)
@@ -546,6 +566,8 @@ Llamamos **infodemia** a la sobreabundancia de información falsa o engañosa qu
 
 # MÓDULO 6: Alfabetización Multimedia
 
+![Portada del Módulo 6: Alfabetización Multimedia](assets/img/modulos/modulo-6.jpg)
+
 ## 6.1. ¿Qué es el Lenguaje Multimedia y cómo se Comprimen los Archivos?
 El **lenguaje multimedia** integra de forma coordinada distintos medios expresivos: **texto, imagen fija, sonido, animación y video**. Cuando además permite que el usuario elija recorridos interactivos mediante enlaces o botones, hablamos de **hipermedia** (por ejemplo, un sitio web educativo, un videojuego o una revista digital interactiva).
 
@@ -567,6 +589,8 @@ Un minuto de video o audio sin comprimir ocupa cientos de megabytes. Para almace
 ---
 
 ## 6.2. El Sonido Digital y la Producción de Micro-Podcasts
+
+![Ilustración de taller escolar de producción multimedia: micro-podcast, edición y storyboard](assets/img/manual/produccion-multimedia.jpg)
 En el mundo físico, el sonido es una **onda analógica continua** que viaja por el aire. Para que una computadora pueda guardarlo en ceros y unos, atraviesa dos procesos:
 
 1. **Muestreo (*Sampling*):** Se toman miles de "fotos" (mediciones) de la altura de la onda por segundo. Se mide en **Hertz (Hz)**. A mayor frecuencia de muestreo (por ejemplo, $44.100 \text{ Hz}$ en calidad CD), más fiel es el sonido, pero más pesa el archivo.
@@ -658,6 +682,8 @@ Todo proyecto multimedia profesional o escolar atraviesa tres etapas ordenadas:
 
 # MÓDULO 7: Alfabetización en Ciudadanía Digital
 
+![Portada del Módulo 7: Ciudadanía Digital e Inteligencia Artificial](assets/img/modulos/modulo-7.jpg)
+
 ## 7.1. Identidad Digital, Huella Digital y Privacidad
 Ser **ciudadano digital** significa ejercer derechos, cumplir responsabilidades y cuidarse (y cuidar a otros) en los entornos conectados. Cada acción en Internet construye tu **identidad digital** y deja un rastro difícil de borrar llamado **Huella Digital**:
 
@@ -723,6 +749,8 @@ Cada obra original (un texto, una fotografía, una canción, un código o un dib
 ---
 
 ## 7.4. Inteligencia Artificial Generativa: Funcionamiento y Dilemas Éticos
+
+![Ilustración de uso crítico y ético de la Inteligencia Artificial y Ciudadanía Digital](assets/img/manual/ia-ciudadania.jpg)
 Herramientas como **ChatGPT, Gemini o generadores de imágenes** se basan en **Modelos de Lenguaje Masivos (LLM)** y redes neuronales entrenadas con enormes volúmenes de textos e imágenes de Internet.
 
 ### ¿Cómo funciona realmente un LLM?

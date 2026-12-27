@@ -406,6 +406,7 @@ document.addEventListener("DOMContentLoaded", () => {
           <span>📦 <strong>Material:</strong> ${clase.materiales}</span>
           <div class="class-actions">
             ${interactiveAct ? `<a class="btn-detail btn-interactive-link" href="actividades.html${interactiveAct.hash}" title="${interactiveAct.label}">🎮 Practicar</a>` : ''}
+            <button class="btn-detail" type="button" data-poster-id="${clase.numero}">🖼️ Afiche</button>
             ${fichaPath ? `<a class="btn-detail" href="documento.html?archivo=${encodeURIComponent(fichaPath)}">📄 Ficha N° ${clase.numero}</a>` : ''}
             <button class="btn-detail" type="button" data-id="${clase.numero}">🎨 Esquema y detalle</button>
           </div>
@@ -424,6 +425,14 @@ document.addEventListener("DOMContentLoaded", () => {
         saveCompletedClasses(completedClasses);
         updateProgressUI();
         renderClasses();
+      });
+    });
+
+    // Event listeners en botones de afiche resumen
+    document.querySelectorAll(".btn-detail[data-poster-id]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        const id = parseInt(btn.getAttribute("data-poster-id"), 10);
+        openPoster(id);
       });
     });
 
@@ -648,7 +657,14 @@ document.addEventListener("DOMContentLoaded", () => {
       return new RegExp(`Módulo\\s+${modId}\\b`).test(c.modulo) || (modId === 7 && c.modulo.includes("y 7"));
     });
 
+    const moduleCover = window.NTICX_POSTERS ? window.NTICX_POSTERS.getModuleCover(modId) : "";
+
     manualViewerContainer.innerHTML = `
+      ${moduleCover ? `
+        <div class="manual-cover-banner">
+          <img src="${moduleCover}" alt="Portada ilustrada del Módulo ${modulo.id}: ${modulo.nombre}" loading="lazy">
+        </div>
+      ` : ''}
       <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 16px; border-bottom: 2px solid var(--border-color); padding-bottom: 12px; flex-wrap: wrap; gap: 8px;">
         <span class="eval-card-badge">${modulo.trim}° TRIMESTRE • ${modulo.clases}</span>
         <div style="display: flex; gap: 8px; flex-wrap: wrap;">
@@ -830,6 +846,94 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
+  // 8B. AFICHE RESUMEN IMPRIMIBLE POR CLASE (1 A 38)
+  const posterOverlay = document.getElementById("poster-overlay");
+  const posterContainer = document.getElementById("poster-sheet-container");
+  const posterCloseBtn = document.getElementById("poster-close-btn");
+  const posterPrintBtn = document.getElementById("poster-print-btn");
+
+  function openPoster(numero) {
+    const clase = NTICX_DATA.clases.find(c => c.numero === numero);
+    if (!clase || !posterOverlay || !posterContainer) return;
+    closeModal();
+    closeProjection();
+
+    const modId = parseInt(clase.modulo.replace(/\D/g, ""), 10) || (clase.numero <= 12 ? 1 : clase.numero <= 25 ? 5 : 7);
+    const poster = window.NTICX_POSTERS ? window.NTICX_POSTERS.get(clase.numero) : null;
+    const cover = window.NTICX_POSTERS ? window.NTICX_POSTERS.getModuleCover(modId) : "";
+    const visual = window.NTICX_VISUALS ? window.NTICX_VISUALS.get(clase.numero) : null;
+    const interactiveAct = classActivityMap[clase.numero] || null;
+
+    posterContainer.innerHTML = `
+      <article class="poster-sheet">
+        <header class="poster-header">
+          <div class="poster-kicker">EES N° 33 “16 DE SEPTIEMBRE” • NTICx 4° 1° • ${clase.trimestre}° TRIMESTRE</div>
+          <div class="poster-title-row">
+            <span class="poster-num-pill">CLASE ${clase.numero}</span>
+            <span class="poster-mod-pill">${clase.modulo}</span>
+          </div>
+          <h1 class="poster-main-title">${clase.titulo}</h1>
+          <p class="poster-subtitle">${clase.objetivo}</p>
+        </header>
+
+        ${cover ? `<div class="poster-cover"><img src="${cover}" alt="Ilustración del ${clase.modulo}"></div>` : ''}
+
+        ${poster ? `
+          <section class="poster-section">
+            <h2>📌 3 Ideas Clave de la Clase</h2>
+            <ol class="poster-key-list">
+              ${poster.claves.map(item => `<li>${item}</li>`).join("")}
+            </ol>
+          </section>
+        ` : ''}
+
+        ${visual ? `
+          <section class="poster-section">
+            <h2>🎨 Esquema Visual: ${visual.titulo}</h2>
+            <div class="poster-svg-wrap">${visual.svg}</div>
+            <p class="poster-visual-note">${visual.desc}</p>
+          </section>
+        ` : ''}
+
+        ${poster ? `
+          <section class="poster-remember">
+            <strong>💡 Para recordar en el aula y en tu vida digital:</strong>
+            <p>${poster.recuerda}</p>
+          </section>
+        ` : ''}
+
+        <footer class="poster-footer">
+          <span>📄 Ficha de carpeta N° ${clase.numero} ${interactiveAct ? `· 🎮 Práctica: ${interactiveAct.label}` : ''}</span>
+          <span>Prof. Nahuel Lemos · Ciclo Lectivo 2026 · CC BY-NC-SA 4.0</span>
+        </footer>
+      </article>
+    `;
+
+    posterOverlay.hidden = false;
+    document.body.style.overflow = "hidden";
+  }
+
+  function closePoster() {
+    if (!posterOverlay || posterOverlay.hidden) return;
+    posterOverlay.hidden = true;
+    document.body.classList.remove("printing-poster");
+    document.body.style.overflow = "";
+  }
+
+  if (posterCloseBtn) posterCloseBtn.addEventListener("click", closePoster);
+  if (posterOverlay) {
+    posterOverlay.addEventListener("click", (e) => {
+      if (e.target === posterOverlay) closePoster();
+    });
+  }
+  if (posterPrintBtn) {
+    posterPrintBtn.addEventListener("click", () => {
+      document.body.classList.add("printing-poster");
+      window.print();
+      setTimeout(() => document.body.classList.remove("printing-poster"), 400);
+    });
+  }
+
   function openClassModal(numero) {
     const clase = NTICX_DATA.clases.find(c => c.numero === numero);
     if (!clase) return;
@@ -885,6 +989,7 @@ document.addEventListener("DOMContentLoaded", () => {
       <div style="border-top: 1px solid var(--border-color); padding-top: 16px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px;">
         <span style="font-size: 0.85rem; color: var(--text-muted);">📦 <strong>Materiales:</strong> ${clase.materiales}</span>
         <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+          <button class="btn-detail" type="button" id="modal-poster-btn">🖼️ Afiche Resumen</button>
           <button class="btn-detail" type="button" id="modal-project-btn">📺 Proyectar en aula</button>
           ${interactiveAct ? `<a href="actividades.html${interactiveAct.hash}" class="btn-detail btn-interactive-link" style="text-decoration:none;">🎮 ${interactiveAct.label}</a>` : ''}
           ${moduleDocPath ? `<a href="documento.html?archivo=${encodeURIComponent(moduleDocPath)}" class="btn-detail" style="text-decoration:none; background: var(--bg-card-alt); color: var(--primary); border: 1px solid var(--border-color);">📖 Teoría Módulo ${modId}</a>` : ''}
@@ -894,6 +999,11 @@ document.addEventListener("DOMContentLoaded", () => {
         </div>
       </div>
     `;
+
+    const posterBtn = document.getElementById("modal-poster-btn");
+    if (posterBtn) {
+      posterBtn.addEventListener("click", () => openPoster(clase.numero));
+    }
 
     const projectBtn = document.getElementById("modal-project-btn");
     if (projectBtn) {
@@ -916,7 +1026,8 @@ document.addEventListener("DOMContentLoaded", () => {
 
   document.addEventListener("keydown", (e) => {
     if (e.key === "Escape") {
-      if (projectionOverlay && !projectionOverlay.hidden) closeProjection();
+      if (posterOverlay && !posterOverlay.hidden) closePoster();
+      else if (projectionOverlay && !projectionOverlay.hidden) closeProjection();
       else if (modalOverlay && modalOverlay.classList.contains("open")) closeModal();
     }
   });

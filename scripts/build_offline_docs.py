@@ -26,6 +26,7 @@ APP_SHELL = (
     "app.js",
     "data.js",
     "ilustraciones.js",
+    "afiches.js",
     "theme.js",
     "actividades.js",
     "misiones.js",
@@ -51,6 +52,11 @@ def build_outputs():
     curriculum_pdf = ROOT / "Diseño_Curricular" / "tic_4_final_web.pdf"
     if curriculum_pdf.exists():
         assets.append(curriculum_pdf.relative_to(ROOT).as_posix())
+    img_dir = ROOT / "assets" / "img"
+    img_files = sorted(img_dir.rglob("*")) if img_dir.exists() else []
+    for img_path in img_files:
+        if img_path.is_file() and img_path.suffix.lower() in (".jpg", ".jpeg", ".png", ".webp", ".svg"):
+            assets.append(img_path.relative_to(ROOT).as_posix())
 
     manifest_json = json.dumps(assets, ensure_ascii=False, separators=(",", ":"))
     shell_json = json.dumps(list(APP_SHELL), ensure_ascii=False, separators=(",", ":"))
@@ -60,6 +66,10 @@ def build_outputs():
     if curriculum_pdf.exists():
         digest.update(curriculum_pdf.relative_to(ROOT).as_posix().encode("utf-8") + b"\0")
         digest.update(curriculum_pdf.read_bytes())
+    for img_path in img_files:
+        if img_path.is_file() and img_path.suffix.lower() in (".jpg", ".jpeg", ".png", ".webp", ".svg"):
+            digest.update(img_path.relative_to(ROOT).as_posix().encode("utf-8") + b"\0")
+            digest.update(img_path.read_bytes())
     for relative_path in APP_SHELL:
         shell_file = ROOT / relative_path
         if not shell_file.exists():

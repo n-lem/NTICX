@@ -5,6 +5,8 @@
 
 # MÓDULO 5: Alfabetización en Medios Digitales de Comunicación y Colaboración
 
+![Portada del Módulo 5: Medios Digitales de Comunicación y ESI](assets/img/modulos/modulo-5.jpg)
+
 ## 5.1. El Proceso de Comunicación: De Shannon y Weaver a las Redes
 En 1948, los ingenieros **Claude Shannon y Warren Weaver** crearon el modelo matemático clásico de la comunicación para explicar cómo viajaban señales por líneas telefónicas:
 
@@ -65,6 +67,8 @@ Es fundamental diferenciar tres situaciones que a menudo se confunden:
 ---
 
 ## 5.5. Periodismo Digital, Infodemia y Desarmado de *Fake News*
+
+![Ilustración de verificación informativa (Fact-Checking) frente a la infodemia y noticias falsas](assets/img/manual/fact-checking.jpg)
 Llamamos **infodemia** a la sobreabundancia de información falsa o engañosa que circula rápidamente durante crisis o eventos masivos. Las **fake news** (noticias falsas fabricadas intencionadamente para engañar, manipular votos o ganar dinero con clics) se propagan hasta seis veces más rápido que las noticias verificadas porque apelan a emociones fuertes: **miedo, bronca o indignación**.
 
 ### Guía de 5 Pasos para Verificar Información (*Fact-Checking*)

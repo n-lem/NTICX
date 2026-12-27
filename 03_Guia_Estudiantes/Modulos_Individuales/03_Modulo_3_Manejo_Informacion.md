@@ -5,6 +5,8 @@
 
 # MÓDULO 3: Alfabetización en Manejo de la Información
 
+![Portada del Módulo 3: Alfabetización en Manejo de la Información](assets/img/modulos/modulo-3.jpg)
+
 ## 3.1. De ARPANET a la World Wide Web: Internet no es la Web
 Aunque en la vida cotidiana usemos las dos palabras como sinónimos, **Internet** y la **Web** no son lo mismo:
 

@@ -105,6 +105,23 @@ function renderMarkdown(markdown) {
       continue;
     }
 
+    // Imagen Markdown independiente (![alt](src))
+    const imgMatch = linea.match(/^\s*!\[([^\]]*)\]\(([^)]+)\)\s*$/);
+    if (imgMatch) {
+      const alt = escapar(imgMatch[1].trim());
+      const src = imgMatch[2].trim();
+      if (!/^javascript:/i.test(src)) {
+        html.push(`
+          <figure class="doc-figure">
+            <img src="${encodeURI(src)}" alt="${alt}" loading="lazy">
+            ${alt ? `<figcaption>${alt}</figcaption>` : ""}
+          </figure>
+        `);
+      }
+      i++;
+      continue;
+    }
+
     // Encabezados con slug ID para el índice de navegación
     const encabezado = linea.match(/^(#{1,6})\s+(.+)$/);
     if (encabezado) {

@@ -35,6 +35,8 @@ Completá el cuadro asociando cada color con sus emociones frecuentes, 2 marcas 
 | **Negro** | | | |
 
 #### 2. Detective de Figuras Retóricas Visuales
+
+![Ejemplo visual de metáfora publicitaria y color verde: batería ecológica con forma de fruta fresca](assets/img/ejemplos/ejemplo-retorica-metafora.svg)
 Indicá qué figura retórica (**Metáfora**, **Hipérbole**, **Metonimia** o **Personificación**) aparece en cada aviso y qué idea quiere vender:
 * **Aviso 1:** Una zapatilla deportiva con alas de águila saliendo de los talones.  
   *Figura:* ___________________ | *Mensaje implícito:* ______________________________________

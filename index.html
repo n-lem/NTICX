@@ -560,6 +560,18 @@
     <div id="projection-body" class="projection-body"></div>
   </div>
 
+  <!-- AFICHE RESUMEN IMPRIMIBLE POR CLASE -->
+  <div id="poster-overlay" class="poster-overlay" role="dialog" aria-modal="true" aria-label="Afiche resumen de clase" hidden>
+    <div class="poster-toolbar">
+      <span class="poster-toolbar-title">🖼️ Afiche Resumen de Clase (Formato A4 imprimible)</span>
+      <div class="poster-toolbar-actions">
+        <button type="button" id="poster-print-btn" class="tool-mini-btn primary">🖨️ Imprimir Afiche A4</button>
+        <button type="button" id="poster-close-btn" class="tool-mini-btn">✕ Cerrar (Esc)</button>
+      </div>
+    </div>
+    <div id="poster-sheet-container" class="poster-sheet-container"></div>
+  </div>
+
   <!-- FOOTER INSTITUCIONAL -->
   <footer class="site-footer">
     <p><strong>EES N° 33 “16 de septiembre” • José C. Paz • Provincia de Buenos Aires</strong></p>
@@ -572,6 +584,7 @@
   <!-- SCRIPTS -->
   <script src="data.js"></script>
   <script src="ilustraciones.js"></script>
+  <script src="afiches.js"></script>
   <script src="theme.js"></script>
   <script src="app.js"></script>
   <script src="offline.js"></script>

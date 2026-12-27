@@ -5,6 +5,8 @@
 
 # MÓDULO 4: Alfabetización en Manejo de Componentes de Imagen Visual
 
+![Portada del Módulo 4: Componentes de Imagen Visual](assets/img/modulos/modulo-4.jpg)
+
 ## 4.1. La Imagen como Mensaje: Semiótica y Signos Visuales
 Cada día vemos cientos de imágenes en pantallas, carteles callejeros, envases y redes sociales. Aunque parezcan "naturales", **ninguna imagen es inocente**: alguien eligió qué mostrar, qué dejar fuera del encuadre, qué iluminación usar, qué colores destacar y qué emoción provocar.
 
@@ -28,6 +30,8 @@ Para leer críticamente una fotografía, un meme o una publicidad, el semiólogo
 * **Nivel Connotativo (Lo subjetivo / cultural / ideológico):** Son las ideas, valores, prejuicios, emociones y mandatos que la imagen sugiere según nuestra cultura y experiencia.
 
 ### Ejemplo Paso a Paso: "Autopsia de una Publicidad"
+
+![Ejemplo visual para analizar Denotación y Connotación: vehículo en la cima de una montaña al amanecer en ángulo contrapicado](assets/img/ejemplos/ejemplo-denotacion-connotacion.jpg)
 Imaginemos una publicidad de zapatillas deportivas donde una joven salta sobre una terraza al atardecer con la frase *"No te detengas"*:
 
 | Nivel Denotativo (Descripción objetiva) | Nivel Connotativo (Significados sugeridos) |
@@ -72,6 +76,8 @@ En la vida diaria solemos llamar "logo" a cualquier marca, pero en diseño gráf
 La publicidad no solo informa que existe un producto: intenta **persuadirnos** apelando a figuras retóricas visuales y al impacto emocional del color.
 
 ### Principales Figuras Retóricas Visuales
+
+![Ejemplo de metáfora visual y psicología del color verde: batería ecológica con forma de fruta fresca y hojas](assets/img/ejemplos/ejemplo-retorica-metafora.svg)
 * **Metáfora Visual:** Sustituye un objeto por otro para trasladarle sus cualidades (*Ej.: un auto transformándose en guepardo para sugerir velocidad; una batería con forma de fruta fresca para sugerir energía natural*).
 * **Hipérbole Visual:** Exageración extrema e imposible para llamar la atención (*Ej.: alguien mastica un chicle de menta y congela toda la ciudad*).
 * **Metonimia:** Muestra una parte o un efecto para representar el todo (*Ej.: mostrar una gota de agua fría en un vaso en lugar de mostrar la fábrica de la bebida*).

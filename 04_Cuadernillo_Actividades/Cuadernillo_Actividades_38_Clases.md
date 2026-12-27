@@ -1070,6 +1070,8 @@ Imaginá una foto de **un grupo de adolescentes mirando sus celulares sentados e
 ---
 
 ### BLOQUE 3 · Desafío de Taller: "La Autopsia de la Imagen" (45 min)
+
+![Ejemplo visual de práctica para Denotación vs. Connotación: vehículo en montaña al amanecer en contrapicado](assets/img/ejemplos/ejemplo-denotacion-connotacion.jpg)
 En parejas, peguen o dibujen en la carpeta un recorte de una publicidad impresa (revista, folleto o captura de red social) y realicen la autopsia completa en dos columnas:
 
 | Nivel Denotativo (Lo objetivo / verificable) | Nivel Connotativo (Lo sugerido / ideológico) |
@@ -1186,6 +1188,8 @@ Completá el cuadro asociando cada color con sus emociones frecuentes, 2 marcas 
 | **Negro** | | | |
 
 #### 2. Detective de Figuras Retóricas Visuales
+
+![Ejemplo visual de metáfora publicitaria y color verde: batería ecológica con forma de fruta fresca](assets/img/ejemplos/ejemplo-retorica-metafora.svg)
 Indicá qué figura retórica (**Metáfora**, **Hipérbole**, **Metonimia** o **Personificación**) aparece en cada aviso y qué idea quiere vender:
 * **Aviso 1:** Una zapatilla deportiva con alas de águila saliendo de los talones.  
   *Figura:* ___________________ | *Mensaje implícito:* ______________________________________

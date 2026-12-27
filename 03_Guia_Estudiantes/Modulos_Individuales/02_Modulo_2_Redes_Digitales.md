@@ -5,6 +5,8 @@
 
 # MÓDULO 2: Alfabetización en Redes Digitales de Información
 
+![Portada del Módulo 2: Redes Digitales de Información](assets/img/modulos/modulo-2.jpg)
+
 ## 2.1. ¿Qué es una Red Informática y por qué existe?
 Una **red informática** es un conjunto de computadoras y dispositivos (llamados **nodos**) interconectados entre sí mediante cables o señales inalámbricas con el objetivo de **compartir recursos, datos y servicios** (como una impresora, archivos escolares, servidores de videojuegos o acceso a Internet).
 
@@ -75,6 +77,8 @@ No todas las redes reparten el trabajo de la misma manera:
 * **Modelo Peer-to-Peer / P2P (Distribuido entre pares):** No existe un único servidor jefe. Cada computadora conectada funciona al mismo tiempo como cliente (descarga) y como servidor (comparte partes de archivos con otros). *Ejemplos:* redes BitTorrent, sistemas descentralizados de intercambio de archivos.
 
 ### ¿Dónde está realmente "La Nube"?
+
+![Desmitificando La Nube: cables submarinos de fibra óptica y centros de datos físicos](assets/img/manual/nube-datacenter.jpg)
 Cuando guardás una foto en Google Drive, subís un video a TikTok o editás un documento compartido, ese archivo **no flota en el cielo**: se guarda físicamente en **centros de datos (*data centers*)**, edificios gigantescos llenos de miles de servidores refrigerados las 24 horas que consumen enormes cantidades de electricidad y agua.
 
 > [!TIP]

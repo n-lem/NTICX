@@ -5,6 +5,8 @@
 
 # MÓDULO 7: Alfabetización en Ciudadanía Digital
 
+![Portada del Módulo 7: Ciudadanía Digital e Inteligencia Artificial](assets/img/modulos/modulo-7.jpg)
+
 ## 7.1. Identidad Digital, Huella Digital y Privacidad
 Ser **ciudadano digital** significa ejercer derechos, cumplir responsabilidades y cuidarse (y cuidar a otros) en los entornos conectados. Cada acción en Internet construye tu **identidad digital** y deja un rastro difícil de borrar llamado **Huella Digital**:
 
@@ -70,6 +72,8 @@ Cada obra original (un texto, una fotografía, una canción, un código o un dib
 ---
 
 ## 7.4. Inteligencia Artificial Generativa: Funcionamiento y Dilemas Éticos
+
+![Ilustración de uso crítico y ético de la Inteligencia Artificial y Ciudadanía Digital](assets/img/manual/ia-ciudadania.jpg)
 Herramientas como **ChatGPT, Gemini o generadores de imágenes** se basan en **Modelos de Lenguaje Masivos (LLM)** y redes neuronales entrenadas con enormes volúmenes de textos e imágenes de Internet.
 
 ### ¿Cómo funciona realmente un LLM?

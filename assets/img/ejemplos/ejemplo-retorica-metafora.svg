@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Ejemplo de metáfora visual publicitaria: batería ecológica con forma de fruta fresca y hojas verdes">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ecfdf5"/>
+      <stop offset="100%" stop-color="#bbf7d0"/>
+    </linearGradient>
+    <linearGradient id="kiwi" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#22c55e"/>
+      <stop offset="100%" stop-color="#15803d"/>
+    </linearGradient>
+    <linearGradient id="cap" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#94a3b8"/>
+      <stop offset="100%" stop-color="#cbd5e1"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <circle cx="400" cy="235" r="175" fill="#86efac" opacity="0.35"/>
+  <circle cx="400" cy="235" r="130" fill="#4ade80" opacity="0.25"/>
+  <!-- Terminal positivo de la batería -->
+  <rect x="355" y="72" width="90" height="28" rx="8" fill="url(#cap)" stroke="#64748b" stroke-width="3"/>
+  <!-- Cuerpo de la batería-fruta -->
+  <rect x="300" y="96" width="200" height="275" rx="28" fill="url(#kiwi)" stroke="#14532d" stroke-width="5"/>
+  <!-- Corte interior tipo kiwi/cítrico -->
+  <ellipse cx="400" cy="236" rx="68" ry="96" fill="#dcfce7" opacity="0.92"/>
+  <ellipse cx="400" cy="236" rx="26" ry="38" fill="#f0fdf4"/>
+  <!-- Semillas -->
+  <g fill="#14532d">
+    <circle cx="400" cy="176" r="4.5"/><circle cx="432" cy="194" r="4.5"/><circle cx="444" cy="236" r="4.5"/>
+    <circle cx="432" cy="278" r="4.5"/><circle cx="400" cy="296" r="4.5"/><circle cx="368" cy="278" r="4.5"/>
+    <circle cx="356" cy="236" r="4.5"/><circle cx="368" cy="194" r="4.5"/>
+  </g>
+  <!-- Rayo de energía limpia en el centro -->
+  <polygon points="406,196 382,240 400,240 392,276 420,230 402,230" fill="#16a34a"/>
+  <!-- Hojas brotando -->
+  <path d="M400 72 C410 34, 468 24, 480 56 C460 76, 422 78, 400 72 Z" fill="#16a34a" stroke="#14532d" stroke-width="3"/>
+  <path d="M400 72 C384 36, 336 32, 326 62 C346 78, 378 78, 400 72 Z" fill="#22c55e" stroke="#14532d" stroke-width="3"/>
+  <!-- Gotas de frescura -->
+  <circle cx="235" cy="180" r="10" fill="#4ade80" opacity="0.7"/>
+  <circle cx="568" cy="210" r="14" fill="#22c55e" opacity="0.5"/>
+  <circle cx="545" cy="315" r="8" fill="#16a34a" opacity="0.6"/>
+  <circle cx="252" cy="300" r="12" fill="#22c55e" opacity="0.45"/>
+</svg>
