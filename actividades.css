@@ -1641,3 +1641,160 @@
     transition: none;
   }
 }
+
+
+/* LABORATORIO VISUAL DE TOPOLOGÍAS (ESTILO PRO CON LEDs Y PAQUETE ANIMADO) */
+.topology-health-bar {
+  margin-top: 16px;
+  padding: 12px 14px;
+  background: var(--bg-card-alt);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+}
+
+.topology-health-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.88rem;
+  margin-bottom: 6px;
+}
+
+.topology-health-track {
+  height: 9px;
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-full);
+  overflow: hidden;
+}
+
+.topology-health-fill {
+  height: 100%;
+  background: var(--success);
+  border-radius: var(--radius-full);
+  transition: width 0.3s ease, background-color 0.3s ease;
+}
+
+.topology-health-fill[data-state="warn"] { background: var(--warning); }
+.topology-health-fill[data-state="down"] { background: var(--danger); }
+
+.topology-lab {
+  background: radial-gradient(circle at 50% 0%, #1e3a8a, #0f172a 75%);
+  border: 1px solid #334155;
+  border-radius: var(--radius-md);
+  padding: 16px;
+  box-shadow: var(--shadow-md);
+}
+
+.topology-lab .cable {
+  stroke: #64748b;
+  stroke-width: 4;
+  stroke-linecap: round;
+}
+
+.topology-lab .cable-cut {
+  stroke: #ef4444;
+  stroke-dasharray: 8 6;
+}
+
+.topology-lab .route {
+  fill: none;
+  stroke: #38bdf8;
+  stroke-width: 5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.topology-lab .cut-badge {
+  fill: #dc2626;
+  stroke: #fecaca;
+  stroke-width: 1.5;
+}
+
+.topology-lab .cut-badge-x {
+  fill: #ffffff;
+  font-size: 12px;
+  font-weight: 900;
+}
+
+.topology-lab .topo-node-group.is-clickable {
+  cursor: pointer;
+}
+
+.topology-lab .pc-ring {
+  fill: #1e293b;
+  stroke: #94a3b8;
+  stroke-width: 2;
+}
+
+.topology-lab .pc-ring-src {
+  fill: #1e293b;
+  stroke: #38bdf8;
+  stroke-width: 3;
+}
+
+.topology-lab .pc-ring-dst {
+  fill: #1e293b;
+  stroke: #a78bfa;
+  stroke-width: 3;
+}
+
+.topology-lab .pc-screen-on { fill: #0f172a; }
+.topology-lab .pc-screen-off { fill: #450a0a; }
+.topology-lab .pc-stand { fill: #64748b; }
+.topology-lab .led-on { fill: #4ade80; }
+.topology-lab .led-off { fill: #ef4444; }
+.topology-lab .pc-code { fill: #f8fafc; font-size: 11px; font-weight: 800; }
+.topology-lab .switch-box { fill: #1e293b; stroke: #38bdf8; stroke-width: 2.5; }
+.topology-lab .switch-label { fill: #e2e8f0; font-size: 11px; font-weight: 800; letter-spacing: 0.05em; }
+.topology-lab .tag-src { fill: #38bdf8; font-size: 10px; font-weight: 800; }
+.topology-lab .tag-dst { fill: #c4b5fd; font-size: 10px; font-weight: 800; }
+.topology-lab .bus-caption { fill: #cbd5e1; font-size: 12px; font-weight: 700; }
+.topology-lab .packet-dot { fill: #fde047; stroke: #ffffff; stroke-width: 1.5; }
+
+/* Equivalencias en vivo en Calculadora de Almacenamiento */
+.units-equiv-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.equiv-pill {
+  padding: 6px 12px;
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--text-main);
+  background: var(--bg-card-alt);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-full);
+}
+
+/* Vista previa publicitaria en Rueda del Color */
+.color-preview-card {
+  margin-top: 14px;
+  padding: 20px;
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-md);
+  display: grid;
+  gap: 6px;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+.color-preview-tag {
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  opacity: 0.9;
+}
+
+.color-preview-card strong {
+  font-size: 1.3rem;
+  line-height: 1.2;
+}
+
+.color-preview-card p {
+  font-size: 0.9rem;
+  opacity: 0.92;
+}

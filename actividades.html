@@ -152,6 +152,7 @@
         <button class="btn-detail activity-button" type="submit">Calcular</button>
       </form>
       <div id="units-result" class="activity-result" role="status" aria-live="polite"></div>
+      <div id="units-equivalences" class="units-equiv-grid" aria-live="polite"></div>
       <form id="capacity-form" class="activity-form" novalidate>
         <label for="capacity-answer">Desafío: ¿cuántas canciones de 4 MB caben en un pendrive de 16 GB teóricos?</label>
         <input id="capacity-answer" type="number" min="0" step="1" placeholder="Cantidad de canciones" required>
@@ -260,8 +261,15 @@
         <button id="topology-toggle" class="btn-detail activity-button" type="button">Cortar cable</button>
         <button id="topology-restore" class="btn-detail activity-button" type="button">Reparar todos los cables</button>
       </div>
-      <div id="topology-diagram" class="topology-diagram" role="img" aria-label="Diagrama de la red"></div>
-      <p class="activity-hint">💡 <strong>Interactivo:</strong> hacé clic o tocá directamente cualquier cable del diagrama para cortarlo o repararlo. Línea resaltada animada: recorrido del mensaje.</p>
+      <div class="topology-health-bar" aria-live="polite">
+        <div class="topology-health-top">
+          <span>Salud de la red</span>
+          <strong id="topology-health-label">12 / 12 enlaces activos (100%)</strong>
+        </div>
+        <div class="topology-health-track"><div id="topology-health-fill" class="topology-health-fill" style="width:100%"></div></div>
+      </div>
+      <div id="topology-diagram" class="topology-diagram topology-lab" role="img" aria-label="Diagrama de la red"></div>
+      <p class="activity-hint">💡 <strong>Interactivo:</strong> tocá cualquier <strong>cable</strong> para cortarlo o repararlo, o tocá una <strong>PC</strong> para cambiar origen/destino. El pulso luminoso muestra el viaje del paquete.</p>
       <p id="topology-status" class="activity-result" role="status" aria-live="polite"></p>
       <form id="topology-send" class="activity-form">
         <div class="unit-selects">
@@ -453,6 +461,11 @@
         <button type="button" class="color-choice color-green" data-color="verde" aria-pressed="false"><span></span>Verde</button>
         <button type="button" class="color-choice color-blue" data-color="azul" aria-pressed="false"><span></span>Azul</button>
         <button type="button" class="color-choice color-black" data-color="negro" aria-pressed="false"><span></span>Negro</button>
+      </div>
+      <div id="color-preview-card" class="color-preview-card" hidden>
+        <span id="color-preview-tag" class="color-preview-tag"></span>
+        <strong id="color-preview-headline"></strong>
+        <p id="color-preview-sub"></p>
       </div>
       <p id="color-result" class="activity-result" role="status" aria-live="polite">Elegí un color para comenzar.</p>
     </section>

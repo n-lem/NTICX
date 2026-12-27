@@ -210,19 +210,36 @@
   from.value = "4";
   to.value = "3";
   const format = number => new Intl.NumberFormat("es-AR", { maximumSignificantDigits: 12 }).format(number);
-  byId("units-form").addEventListener("submit", event => {
-    event.preventDefault();
-    const input = byId("units-value");
-    const value = input.valueAsNumber;
+  const unitsInput = byId("units-value");
+  const unitsEquiv = byId("units-equivalences");
+  function calculateUnits() {
+    const value = unitsInput.valueAsNumber;
     if (!Number.isFinite(value) || value < 0 || value > 1e9) {
       byId("units-result").textContent = "Ingresá una cantidad entre 0 y 1.000.000.000.";
+      if (unitsEquiv) unitsEquiv.innerHTML = "";
       return;
     }
     const source = units[Number(from.value)];
     const target = units[Number(to.value)];
-    const result = value * source.bits / target.bits;
+    const totalBits = value * source.bits;
+    const result = totalBits / target.bits;
     byId("units-result").textContent = `${format(value)} ${source.name} = ${format(result)} ${target.name} (aproximado si se redondea).`;
-  });
+    if (unitsEquiv) {
+      const totalMB = totalBits / (8 * 1024 * 1024);
+      const songs = Math.floor(totalMB / 4);
+      const photos = Math.floor(totalMB / 3);
+      const videos = totalMB >= 1024 ? (totalMB / 1024).toFixed(1) : "0";
+      unitsEquiv.innerHTML = `
+        <span class="equiv-pill">🎵 ≈ ${format(songs)} canciones MP3 (4 MB)</span>
+        <span class="equiv-pill">📷 ≈ ${format(photos)} fotos JPG (3 MB)</span>
+        <span class="equiv-pill">🎬 ≈ ${videos} películas HD (1 GB)</span>
+      `;
+    }
+  }
+  byId("units-form").addEventListener("submit", event => { event.preventDefault(); calculateUnits(); });
+  unitsInput.addEventListener("input", () => { if (unitsInput.value !== "") calculateUnits(); });
+  from.addEventListener("change", () => { if (unitsInput.value !== "") calculateUnits(); });
+  to.addEventListener("change", () => { if (unitsInput.value !== "") calculateUnits(); });
   byId("capacity-form").addEventListener("submit", event => {
     event.preventDefault();
     const answer = byId("capacity-answer").valueAsNumber;
@@ -295,15 +312,25 @@
     return element;
   }
 
+  let pickDestNext = false;
+
   function drawTopology() {
     const type = topologyType.value;
     const topology = topologies[type];
-    const svg = svgElement("svg", { viewBox: "0 0 600 260", "aria-hidden": "true" });
+    const svg = svgElement("svg", { viewBox: "0 0 600 265", "aria-hidden": "true" });
     const defs = svgElement("defs", {});
     const marker = svgElement("marker", { id: "route-arrow", viewBox: "0 0 10 10", refX: "8", refY: "5", markerWidth: "6", markerHeight: "6", orient: "auto-start-reverse" });
-    marker.appendChild(svgElement("path", { d: "M 0 0 L 10 5 L 0 10 z", fill: "var(--primary)" }));
+    marker.appendChild(svgElement("path", { d: "M 0 0 L 10 5 L 0 10 z", fill: "#38bdf8" }));
     defs.appendChild(marker);
+    const glow = svgElement("filter", { id: "pkt-glow", x: "-50%", y: "-50%", width: "200%", height: "200%" });
+    glow.appendChild(svgElement("feGaussianBlur", { stdDeviation: "3.5", result: "blur" }));
+    const merge = svgElement("feMerge", {});
+    merge.appendChild(svgElement("feMergeNode", { in: "blur" }));
+    merge.appendChild(svgElement("feMergeNode", { in: "SourceGraphic" }));
+    glow.appendChild(merge);
+    defs.appendChild(glow);
     svg.appendChild(defs);
+
     const line = (x1, y1, x2, y2, className, arrow = false) => {
       const attrs = { x1, y1, x2, y2, class: className };
       if (arrow) attrs["marker-end"] = "url(#route-arrow)";
@@ -312,6 +339,12 @@
 
     const clickableCable = (x1, y1, x2, y2, id, isCut) => {
       line(x1, y1, x2, y2, `cable${isCut ? " cable-cut" : ""}`);
+      if (isCut) {
+        const mx = (x1 + x2) / 2;
+        const my = (y1 + y2) / 2;
+        svg.appendChild(svgElement("circle", { cx: mx, cy: my, r: 11, class: "cut-badge" }));
+        svg.appendChild(svgElement("text", { x: mx, y: my + 4, class: "cut-badge-x" }, "✕"));
+      }
       const hit = svgElement("line", { x1, y1, x2, y2, class: "cable-hit", tabindex: "0", role: "button", "aria-label": `${isCut ? "Reparar" : "Cortar"} cable ${id}` });
       const toggle = () => {
         if (brokenCables.has(id)) brokenCables.delete(id);
@@ -326,45 +359,91 @@
       svg.appendChild(hit);
     };
 
+    const isNodeOnline = node => {
+      if (node === "Switch") return true;
+      return computers.some(other => other !== node && findRoute(node, other));
+    };
+
+    const drawNode = (node, cx, cy) => {
+      const isSwitch = node === "Switch";
+      const isSource = node === topologySource.value;
+      const isDest = node === topologyDestination.value;
+      const online = isNodeOnline(node);
+      const g = svgElement("g", { class: `topo-node-group${isSwitch ? "" : " is-clickable"}` });
+
+      if (isSwitch) {
+        g.appendChild(svgElement("rect", { x: cx - 36, y: cy - 22, width: 72, height: 44, rx: 8, class: "switch-box" }));
+        [-20, -7, 7, 20].forEach(dx => {
+          g.appendChild(svgElement("circle", { cx: cx + dx, cy: cy - 8, r: 3.2, class: "led-on" }));
+        });
+        g.appendChild(svgElement("text", { x: cx, y: cy + 13, class: "switch-label" }, "SWITCH"));
+      } else {
+        const ringClass = isSource ? "pc-ring-src" : isDest ? "pc-ring-dst" : "pc-ring";
+        g.appendChild(svgElement("rect", { x: cx - 28, y: cy - 24, width: 56, height: 38, rx: 7, class: ringClass }));
+        g.appendChild(svgElement("rect", { x: cx - 22, y: cy - 18, width: 44, height: 24, rx: 3, class: online ? "pc-screen-on" : "pc-screen-off" }));
+        g.appendChild(svgElement("rect", { x: cx - 10, y: cy + 14, width: 20, height: 5, rx: 2, class: "pc-stand" }));
+        g.appendChild(svgElement("circle", { cx: cx + 19, cy: cy - 17, r: 3.5, class: online ? "led-on" : "led-off" }));
+        g.appendChild(svgElement("text", { x: cx, y: cy - 2, class: "pc-code" }, `PC ${node}`));
+        if (isSource || isDest) {
+          g.appendChild(svgElement("text", { x: cx, y: cy + 32, class: isSource ? "tag-src" : "tag-dst" }, isSource ? "ORIGEN" : "DESTINO"));
+        }
+        g.addEventListener("click", () => {
+          if (!pickDestNext) {
+            topologySource.value = node;
+            pickDestNext = true;
+          } else {
+            if (node !== topologySource.value) topologyDestination.value = node;
+            pickDestNext = false;
+          }
+          currentRoute = null;
+          drawTopology();
+        });
+      }
+      svg.appendChild(g);
+    };
+
+    let packetPathD = "";
+
     if (type === "bus") {
       const xs = { A: 90, B: 230, C: 370, D: 510 };
-      clickableCable(60, 170, 540, 170, "Troncal", brokenCables.has("Troncal"));
-      computers.forEach(node => line(xs[node], 80, xs[node], 170, "cable"));
+      clickableCable(55, 175, 545, 175, "Troncal", brokenCables.has("Troncal"));
+      computers.forEach(node => line(xs[node], 96, xs[node], 175, "cable"));
       if (currentRoute) {
-        const source = xs[currentRoute[0]];
-        const destination = xs[currentRoute[2]];
-        line(source, 104, source, 170, "route", true);
-        line(source, 170, destination, 170, "route", true);
-        line(destination, 170, destination, 104, "route", true);
+        const srcX = xs[currentRoute[0]];
+        const dstX = xs[currentRoute[2]];
+        packetPathD = `M ${srcX} 96 L ${srcX} 175 L ${dstX} 175 L ${dstX} 96`;
+        svg.appendChild(svgElement("path", { d: packetPathD, class: "route", "marker-end": "url(#route-arrow)" }));
       }
-      computers.forEach(node => {
-        svg.appendChild(svgElement("circle", { cx: xs[node], cy: 80, r: 23, class: "node" }));
-        svg.appendChild(svgElement("text", { x: xs[node], y: 86 }, node));
-      });
-      svg.appendChild(svgElement("text", { x: 300, y: 212 }, "Cable troncal (tocá para cortar/reparar)"));
+      computers.forEach(node => drawNode(node, xs[node], 76));
+      svg.appendChild(svgElement("text", { x: 300, y: 214, class: "bus-caption" }, "CABLE TRONCAL COMPARTIDO (tocá para cortar o reparar)"));
     } else {
       topology.edges.forEach(([id, a, b]) => {
         const [x1, y1] = positions[a];
         const [x2, y2] = positions[b];
         clickableCable(x1, y1, x2, y2, id, brokenCables.has(id));
       });
-      if (currentRoute) {
-        currentRoute.slice(1).forEach((node, index) => {
-          const [x1, y1] = positions[currentRoute[index]];
-          const [x2, y2] = positions[node];
-          const length = Math.hypot(x2 - x1, y2 - y1);
-          const dx = (x2 - x1) / length;
-          const dy = (y2 - y1) / length;
-          line(x1 + dx * 25, y1 + dy * 25, x2 - dx * 27, y2 - dy * 27, "route", true);
-        });
+      if (currentRoute && currentRoute.length >= 2) {
+        packetPathD = currentRoute.map((node, i) => {
+          const [x, y] = positions[node];
+          return `${i === 0 ? "M" : "L"} ${x} ${y}`;
+        }).join(" ");
+        svg.appendChild(svgElement("path", { d: packetPathD, class: "route", "marker-end": "url(#route-arrow)" }));
       }
       const nodes = type === "star" ? [...computers, "Switch"] : computers;
       nodes.forEach(node => {
         const [x, y] = positions[node];
-        svg.appendChild(svgElement("circle", { cx: x, cy: y, r: node === "Switch" ? 33 : 23, class: "node" }));
-        svg.appendChild(svgElement("text", { x, y: y + 6 }, node));
+        drawNode(node, x, y);
       });
     }
+
+    // Paquete luminoso viajando a lo largo de la ruta activa
+    if (packetPathD) {
+      const dot = svgElement("circle", { r: 7, class: "packet-dot", filter: "url(#pkt-glow)" });
+      const anim = svgElement("animateMotion", { dur: "1.6s", repeatCount: "indefinite", path: packetPathD });
+      dot.appendChild(anim);
+      svg.appendChild(dot);
+    }
+
     topologyDiagram.replaceChildren(svg);
     const cuts = brokenCables.size ? `Cables cortados: ${[...brokenCables].join(", ")}.` : "Todos los cables están conectados.";
     topologyDiagram.setAttribute("aria-label", `${topology.name}. ${topology.description} ${cuts} ${topologyResult.textContent}`);
@@ -386,7 +465,15 @@
     computers.forEach(source => computers.forEach(destination => {
       if (source !== destination && findRoute(source, destination)) connectedPairs++;
     }));
-    topologyStatus.textContent = `${topology.description} ${brokenCables.size ? `Cables cortados: ${[...brokenCables].join(", ")}.` : "Todos los cables están conectados."} Son posibles ${connectedPairs} de 12 comunicaciones entre equipos, contando cada dirección por separado.`;
+    const healthPct = Math.round((connectedPairs / 12) * 100);
+    const healthLabel = byId("topology-health-label");
+    const healthFill = byId("topology-health-fill");
+    if (healthLabel) healthLabel.textContent = `${connectedPairs} / 12 rutas activas (${healthPct}%)`;
+    if (healthFill) {
+      healthFill.style.width = `${healthPct}%`;
+      healthFill.dataset.state = healthPct === 100 ? "ok" : healthPct >= 50 ? "warn" : "down";
+    }
+    topologyStatus.textContent = `${topology.description} ${brokenCables.size ? `Cables cortados: ${[...brokenCables].join(", ")}.` : "Todos los cables están conectados."}`;
     drawTopology();
   }
 
@@ -521,10 +608,28 @@
     azul: "Azul: suele vincularse con calma, confianza o seguridad, por ejemplo en servicios de salud.",
     negro: "Negro: puede sugerir sobriedad o elegancia, por ejemplo en una identidad visual de lujo."
   };
+  const colorPreviews = {
+    rojo: { bg: "#dc2626", fg: "#ffffff", tag: "URGENCIA · ENERGÍA", headline: "¡ÚLTIMAS HORAS DE OFERTA!", sub: "Tono de alto impacto muy usado en comida rápida, alertas y descuentos." },
+    amarillo: { bg: "#facc15", fg: "#0f172a", tag: "ATENCIÓN · OPTIMISMO", headline: "¡NOVEDAD DE TEMPORADA!", sub: "Atrae rápido la mirada; requiere texto oscuro (nunca blanco) para ser legible." },
+    verde: { bg: "#15803d", fg: "#ffffff", tag: "ECOLOGÍA · SALUD", headline: "ENERGÍA LIMPIA Y NATURAL", sub: "Transmite frescura y cuidado ambiental; atención al greenwashing en envases." },
+    azul: { bg: "#1d4ed8", fg: "#ffffff", tag: "CONFIANZA · SEGURIDAD", headline: "TU CUENTA PROTEGIDA 24 HS", sub: "Predomina en bancos, instituciones educativas, salud y redes tecnológicas." },
+    negro: { bg: "#0f172a", fg: "#f8fafc", tag: "SOBRIEDAD · EXCLUSIVIDAD", headline: "EDICIÓN LIMITADA STUDIO", sub: "Asociado a lujo, minimalismo y diseño editorial con máximo contraste." }
+  };
   const colorButtons = document.querySelectorAll("[data-color]");
+  const colorPreviewCard = byId("color-preview-card");
   colorButtons.forEach(button => button.addEventListener("click", () => {
     colorButtons.forEach(item => item.setAttribute("aria-pressed", String(item === button)));
-    byId("color-result").textContent = colorDescriptions[button.dataset.color];
+    const key = button.dataset.color;
+    byId("color-result").textContent = colorDescriptions[key];
+    const p = colorPreviews[key];
+    if (colorPreviewCard && p) {
+      colorPreviewCard.hidden = false;
+      colorPreviewCard.style.background = p.bg;
+      colorPreviewCard.style.color = p.fg;
+      byId("color-preview-tag").textContent = p.tag;
+      byId("color-preview-headline").textContent = p.headline;
+      byId("color-preview-sub").textContent = p.sub;
+    }
   }));
 
   const factCases = [
