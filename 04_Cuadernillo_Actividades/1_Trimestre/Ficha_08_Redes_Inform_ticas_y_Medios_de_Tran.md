@@ -5,43 +5,55 @@
 ---
 
 ## FICHA DE ACTIVIDADES N° 8 | Introducción a las Redes Informáticas y Medios de Transmisión
-* **Módulo 2:** Alfabetización en Redes Digitales de Información | **Clase:** 8
-* **Objetivo:** Definir qué es una red informática, diferenciar medios guiados de no guiados, y clasificar las redes según su alcance geográfico (PAN, LAN, MAN, WAN).
+* **Módulo 2:** Alfabetización en Redes Digitales de Información | **Clase:** 8 | **Duración:** 120 min
+* **Objetivo:** Conceptualizar qué es una red informática, clasificarlas según su alcance geográfico (PAN, LAN, MAN, WAN) y comparar los medios físicos de transmisión guiados e inalámbricos.
 
 ---
 
-### ACTIVIDAD DESENCHUFADA (En Carpeta)
-
-#### 1. Concepto y Finalidad de una Red
-* **Definición:** Una red informática es un conjunto de computadoras y dispositivos interconectados entre sí mediante medios físicos o inalámbricos con el objetivo de **compartir recursos, archivos, impresoras y servicios**.
-* Mencioná 3 ventajas concretas que tiene tener las computadoras de la escuela conectadas en red frente a tener máquinas aisladas que no se comunican entre sí:
-  1. ______________________________________________________________________________________
-  2. ______________________________________________________________________________________
-  3. ______________________________________________________________________________________
-
-#### 2. Clasificación por Alcance Geográfico
-Ubicá en el mapa de escala las siglas correspondientes: **PAN** (*Personal Area Network*), **LAN** (*Local Area Network*), **MAN** (*Metropolitan Area Network*) y **WAN** (*Wide Area Network*):
-
-| Tipo de Red | Alcance Típico | Ejemplo Cotidiano |
-| :---: | :--- | :--- |
-| **PAN** | 1 a 10 metros | Conectar auriculares Bluetooth al teléfono celular. |
-| **LAN** | Una habitación, aula o edificio | Red del laboratorio de la EES N° 33 o WiFi de tu casa. |
-| **MAN** | Una ciudad o municipio | Red interhospitalaria de José C. Paz o cámaras de seguridad urbanas. |
-| **WAN** | País, continente o el planeta entero | La red mundial **Internet**. |
-
-#### 3. Medios Guiados vs. No Guiados (La Infraestructura Invisible)
-* **Medios Guiados (Por cable):**
-  * *Cable de Par Trenzado (UTP - Conector RJ-45):* El cable de red clásico de las escuelas. Ventaja: económico y fácil de reparar. Limitación: alcance máximo de 100 metros sin repetidor.
-  * *Fibra Óptica:* Hilos de vidrio por donde viaja la información mediante pulsos de luz láser. Ventaja: velocidades altísimas y total inmunidad a tormentas eléctricas.
-* **Medios No Guiados (Inalámbricos):**
-  * *WiFi:* Ondas de radiofrecuencia de corto alcance.
-  * *Satelital:* Microondas enviadas a satélites geoestacionarios para zonas rurales sin tendido de cables.
-* **Pregunta de análisis:** ¿Por qué cuando hay tormenta eléctrica el WiFi de tu casa puede sufrir microcortes o interferencias, mientras que una conexión de fibra óptica subterránea permanece estable?  
-  _________________________________________________________________________________________
+### BLOQUE 1 · Disparador Inicial (15 min)
+Imaginá una oficina con **15 computadoras aisladas** (sin cables de red ni Wi-Fi) y **una sola impresora**:
+1. ¿Cómo tendrían que hacer los 15 empleados para imprimir sus documentos?
+2. Mencioná **3 ventajas concretas** que ganan esas computadoras al conectarse en red.
 
 ---
 
-### EXPANSIÓN DIGITAL / LABORATORIO
-* Inspeccioná los conectores y cables del laboratorio o de tu casa:
-  * Identificá un cable UTP y observá los 8 cables trenzados de colores dentro de la ficha transparente RJ-45.
-  * Observá la parte trasera del módem/router escolar y ubicá los puertos LAN (amarillos) y el puerto WAN/Internet (azul o conector de fibra).
+### BLOQUE 2 · Práctica Guiada en Carpeta (45 min)
+
+#### 1. Escalas Geográficas de Red (PAN, LAN, MAN, WAN)
+Completá la tabla ubicando el alcance y agregando un ejemplo propio de tu vida cotidiana en José C. Paz:
+
+| Sigla | Nombre completo | Alcance físico aproximado | Ejemplo concreto |
+| :---: | :--- | :--- | :--- |
+| **PAN** | Personal Area Network | 1 a 10 metros | |
+| **LAN** | Local Area Network | Un aula, casa o edificio | |
+| **MAN** | Metropolitan Area Network | Una ciudad o municipio | |
+| **WAN** | Wide Area Network | Países y continentes | |
+
+#### 2. Comparativa de Medios de Transmisión (Guiados vs. No Guiados)
+Completá con **UTP (Par trenzado)**, **Fibra Óptica**, **Wi-Fi**, **Bluetooth** o **Satelital**:
+* `[ _____________ ]` Hilos de vidrio por donde viajan **pulsos de luz**; inmune a interferencias eléctricas.
+* `[ _____________ ]` Cable de red escolar clásico con conector **RJ-45** (alcance máximo 100 metros).
+* `[ _____________ ]` Medio inalámbrico de corto alcance (hasta 10 m) para auriculares y parlantes.
+* `[ _____________ ]` Ideal para llevar conectividad a zonas rurales donde no llegan cables.
+* `[ _____________ ]` Ondas de radio en hogares y escuelas; puede debilitarse con paredes gruesas.
+
+---
+
+### BLOQUE 3 · Desafío Grupal: Diagnóstico de Conectividad (45 min)
+En parejas, resuelvan estos **3 problemas técnicos reales** justificando qué medio y qué tipo de red elegirían:
+
+1. **Caso 1 (Sala de informática EES N° 33):** Hay que conectar 25 computadoras fijas en un mismo salón con conexión estable y bajo presupuesto. ¿Qué tipo de red (PAN/LAN/MAN/WAN) y qué medio de transmisión recomiendan?
+2. **Caso 2 (Tormenta eléctrica):** ¿Por qué durante una tormenta intensa el Wi-Fi o la señal satelital pueden sufrir microcortes mientras una conexión de **fibra óptica** subterránea se mantiene estable?
+3. **Caso 3 (Mapa conceptual):** Dibujen en carpeta un mapa conceptual que una *Red Informática → Alcances (PAN/LAN/MAN/WAN) → Medios (Guiados / No guiados)*.
+
+---
+
+### BLOQUE 4 · Ticket de Salida / Cierre (15 min)
+1. ¿Por qué es falso decir que *"el Wi-Fi y Internet son exactamente lo mismo"*?
+2. ¿Qué conector físico lleva el cable de red UTP que se enchufa en la computadora o en el router?
+
+---
+
+### EXPANSIÓN DIGITAL (Vía B) Y PRÁCTICA INTERACTIVA
+* **Laboratorio:** Inspeccioná un cable UTP (ficha RJ-45) y ejecutá `ipconfig` (Windows) o `ip a` (Huayra Linux) en consola para ver tus adaptadores de red.
+* **En la plataforma:** Practicá conceptos de redes en **Actividades Interactivas → Módulo 2: Autoevaluación**.

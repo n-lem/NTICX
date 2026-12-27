@@ -5,15 +5,22 @@
 ---
 
 ## FICHA DE ACTIVIDADES N° 4 | Arquitectura de la Computadora: El Modelo Von Neumann
-* **Módulo 1:** Alfabetización Informática-Computacional | **Clase:** 4
-* **Objetivo:** Comprender la estructura funcional interna de una computadora (CPU: UC y ALU; Memorias RAM y ROM; Buses y Periféricos) y el ciclo de procesamiento de instrucciones.
+* **Módulo 1:** Alfabetización Informática-Computacional | **Clase:** 4 | **Duración:** 120 min
+* **Objetivo:** Identificar los componentes internos fundamentales de una computadora (CPU: UC y ALU; Memorias RAM y ROM; Buses y Almacenamiento) y comprender el ciclo de ejecución de instrucciones (*Fetch–Decode–Execute*).
 
 ---
 
-### ACTIVIDAD DESENCHUFADA (En Carpeta)
+### BLOQUE 1 · Disparador Inicial (15 min)
+Observando una placa madre real (o el esquema del pizarrón), respondé intuitivamente:
+1. Cuando escribís un trabajo en la computadora y **se corta la luz antes de apretar Guardar**, ¿por qué se pierde lo que estabas escribiendo pero **no** se pierden los archivos viejos ni el sistema operativo?
+2. ¿Qué componente creés que "calcula" y cuál "recuerda temporalmente"?
+
+---
+
+### BLOQUE 2 · Práctica Guiada en Carpeta (45 min)
 
 #### 1. Diagrama de Bloques de Von Neumann
-Completá el diagrama conceptual ubicando las flechas de flujo de datos y control entre los siguientes componentes: **Unidad de Control (UC)**, **Unidad Aritmético-Lógica (ALU)**, **Memoria Principal (RAM)**, **Dispositivos de Entrada**, **Dispositivos de Salida** y **Almacenamiento Secundario**.
+Completá los espacios del diagrama de bloques en tu carpeta indicando la función de la **UC** y la **ALU**:
 
 ```
 [ Dispositivos de Entrada ] ---> [                      ] ---> [ Dispositivos de Salida ]
@@ -23,36 +30,41 @@ Completá el diagrama conceptual ubicando las flechas de flujo de datos y contro
                                         ^      |
                                         |      v
                                  [  MEMORIA PRINCIPAL   ]
-                                 [      ( RAM )         ]
+                                 [     ( RAM / ROM )    ]
                                         ^      |
                                         |      v
                                  [ ALMACENAMIENTO SEC.  ]
                                  [  (Disco / SSD / USB) ]
 ```
 
-#### 2. Relación de Términos y Funciones
-Uní con flechas cada componente con su tarea específica:
-
-| Componente | | Tarea Funcional |
-| :--- | :---: | :--- |
-| **A. Unidad de Control (UC)** | ● | ● Realiza cálculos matemáticos (sumas) y comparaciones lógicas. |
-| **B. Unidad Aritmético-Lógica (ALU)** | ● | ● Memoria no volátil que contiene las instrucciones de fábrica para iniciar el equipo (BIOS/UEFI). |
-| **C. Memoria RAM** | ● | ● Coordina y dirige el tráfico de datos, interpretando las instrucciones del programa. |
-| **D. Memoria ROM** | ● | ● Memoria de lectura y escritura ultrarrápida donde residen los programas en ejecución; se borra al apagarse. |
-| **E. Buses de Datos y Control** | ● | ● Autopistas de pistas electrónicas por donde circulan los impulsos eléctricos entre componentes. |
-
-#### 3. El Ciclo de Instrucción (La Computadora Humana)
-* En la dinámica de clase se simuló el cálculo: `Resultado = 5 + 3`.
-* Describí brevemente qué hizo cada rol en ese proceso:
-  * ¿Qué buscó la **Unidad de Control** en la Memoria RAM?  
-    _________________________________________________________________________________________
-  * ¿Qué operación ejecutó la **ALU**?  
-    _________________________________________________________________________________________
-  * ¿Dónde se escribió el resultado final?  
-    _________________________________________________________________________________________
+#### 2. Relación de Componentes y Funciones
+Indicá a qué componente corresponde cada función (**UC**, **ALU**, **RAM**, **ROM**, **Buses**):
+* `[ _______ ]` Realiza operaciones matemáticas (sumas, restas) y comparaciones lógicas.
+* `[ _______ ]` Memoria no volátil de solo lectura con las instrucciones de arranque (BIOS/UEFI).
+* `[ _______ ]` Coordina y dirige el tráfico de instrucciones buscando qué ejecutar a continuación.
+* `[ _______ ]` Memoria rápida y volátil donde residen los programas activos; se borra al apagar.
+* `[ _______ ]` Pistas electrónicas por donde circulan datos, direcciones y señales de control.
 
 ---
 
-### EXPANSIÓN DIGITAL / LABORATORIO
-* Inspección de una placa madre (*Motherboard*) en desuso o mediante un simulador digital local.
-* Identificá visualmente el zócalo del microprocesador (*Socket*), las ranuras para módulos de memoria RAM (*Slots DIMM*), los conectores SATA/M.2 de disco y los puertos de entrada/salida traseros.
+### BLOQUE 3 · Desafío de Taller: "La Computadora Humana" (Sadosky Unplugged) (45 min)
+En la simulación corporal en el aula se asignan roles (UC, ALU, casilleros de RAM, Entrada y Salida) para ejecutar paso a paso la instrucción `Resultado = 5 + 3`.
+
+**Registro técnico en carpeta:**
+1. **Paso 1 (Entrada → RAM):** ¿En qué casilleros de la memoria RAM se guardaron los números `5` y `3`?
+2. **Paso 2 (Fetch / Decode — UC):** ¿Qué instrucción leyó la Unidad de Control y a quién le ordenó trabajar?
+3. **Paso 3 (Execute — ALU):** ¿Qué cálculo realizó la ALU y dónde devolvió el valor `8`?
+4. **Paso 4 (Salida):** ¿Cómo se mostró el resultado al usuario?
+5. **Cuadro comparativo final:** Armá un cuadro de 3 filas comparando **RAM**, **ROM** y **SSD/Disco** según: *¿Es volátil?*, *Velocidad* y *Para qué se usa*.
+
+---
+
+### BLOQUE 4 · Ticket de Salida / Cierre (15 min)
+1. Si una computadora anda lenta al abrir muchas pestañas del navegador a la vez, ¿qué componente suele estar saturado: la **ROM** o la **RAM**? Explicá por qué.
+2. ¿Por qué el modelo de Von Neumann de 1945 sigue explicando cómo funciona tu celular actual?
+
+---
+
+### EXPANSIÓN DIGITAL (Vía B) Y PRÁCTICA INTERACTIVA
+* **Laboratorio:** Abrí el *Administrador de Tareas* (Windows) o *Monitor del Sistema* (Huayra Linux) y observá en vivo el porcentaje de uso de CPU y RAM.
+* **En la plataforma:** Explorá cada bloque en **Actividades Interactivas → Módulo 1: Explorador de Von Neumann**.

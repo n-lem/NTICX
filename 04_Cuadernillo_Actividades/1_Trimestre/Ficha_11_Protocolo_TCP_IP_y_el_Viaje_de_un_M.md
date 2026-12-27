@@ -4,42 +4,52 @@
 
 ---
 
-## FICHA DE ACTIVIDADES N° 11 | El Protocolo TCP/IP y el Viaje de un Mensaje en Internet
-* **Módulo 2:** Alfabetización en Redes Digitales de Información | **Clase:** 11
-* **Objetivo:** Comprender cómo viaja la información en Internet mediante la conmutación de paquetes, el rol del protocolo TCP/IP, las direcciones IP y el sistema de nombres de dominio (DNS).
+## FICHA DE ACTIVIDADES N° 11 | Protocolo TCP/IP y el Viaje de un Mensaje en Internet
+* **Módulo 2:** Alfabetización en Redes Digitales de Información | **Clase:** 11 | **Duración:** 120 min
+* **Objetivo:** Comprender la conmutación de paquetes, el funcionamiento conjunto del protocolo TCP/IP, el enrutamiento mediante *routers* y el rol traductor del sistema DNS.
 
 ---
 
-### ACTIVIDAD DESENCHUFADA (En Carpeta)
+### BLOQUE 1 · Disparador Inicial (15 min)
+> *“Querés mandar una novela de 100 páginas por correo postal, pero el buzón solo acepta sobres finitos de 1 página. ¿Cómo hacés para enviarla entera y asegurarte de que quien la recibe pueda armarla en el orden exacto sin perder ninguna hoja?”*
 
-#### 1. ¿Cómo Viaja un Mensaje en Internet? (La Carta Fragmentada)
-Imaginá que querés enviar una foto de $10\text{ MB}$ por WhatsApp desde José C. Paz a un familiar en Mar del Plata. Internet **no** envía un bloque sólido de 10 MB entero por el cable, sino que lo divide en miles de pequeños **paquetes de datos**.
-
-**Estructura de un Paquete de Datos:**
-Cada paquete lleva una "etiqueta" o cabecera que contiene:
-* `IP de Origen:` Quién lo manda (ej: `192.168.1.15`).
-* `IP de Destino:` A quién va dirigido (ej: `181.45.22.90`).
-* `Número de secuencia:` Paquete 1 de 500, Paquete 2 de 500, etc.
-* `Carga útil (Payload):` El pedacito de foto codificado en binario.
-* `Verificación de errores (Checksum):` Código para comprobar que no se rompió en el camino.
-
-**El Rol del Protocolo TCP/IP:**
-* **IP (Internet Protocol):** Se encarga de poner las direcciones y de que los enrutadores (*routers*) dirijan los paquetes por los caminos más rápidos de la red (incluso si toman rutas distintas).
-* **TCP (Transmission Control Protocol):** Se encarga de partir el archivo al salir, verificar que hayan llegado todos los paquetes sin errores en destino y reordenarlos en el orden exacto. Si falta un paquete, pide que se reenvíe.
-
-#### 2. Cuestionario de Aplicación
-* **A.** ¿Qué ventajas tiene dividir un archivo en paquetes pequeños en lugar de transmitirlo como un bloque continuo? (Pensá en qué pasaría si hay una interferencia en el cable en el 99% de la descarga).  
-  _________________________________________________________________________________________
-* **B.** ¿Qué es una **Dirección IP** y por qué cada dispositivo conectado a una red necesita tener una asignada?  
-  _________________________________________________________________________________________
-* **C.** ¿Qué función cumple el servidor **DNS (Domain Name System)** cuando en el navegador escribís `www.abc.gob.ar` en lugar de una seguidilla de números como `186.33.221.14`?  
-  _________________________________________________________________________________________
+Anotá tu estrategia en 3 pasos antes de conocer cómo lo resuelve Internet.
 
 ---
 
-### EXPANSIÓN DIGITAL / LABORATORIO
-* En una computadora con Windows o Huayra Linux, abrí la consola de comandos (**cmd** o **Terminal**).
-* Escribí `ping www.google.com.ar` y presioná Enter:
-  * Observá la dirección IP que te responde. Anotala: ____________________
-  * Observá el tiempo de respuesta (latencia en milisegundos): ________ ms
-* Escribí `traceroute www.google.com.ar` (o `tracert` en Windows) y observá todos los "saltos" (routers intermedios) que atraviesa tu señal hasta llegar al destino.
+### BLOQUE 2 · Práctica Guiada en Carpeta (45 min)
+
+#### 1. Anatomía de un Paquete de Datos
+Al enviar una foto de $10\text{ MB}$, Internet la divide en miles de **paquetes**. Completá qué función cumple cada campo de la etiqueta del paquete:
+* **IP de Origen** (ej. `192.168.1.15`): ____________________________________________________
+* **IP de Destino** (ej. `181.45.22.90`): ___________________________________________________
+* **Número de secuencia** (ej. `Paquete 2 de 4`): ___________________________________________
+* **Carga útil (*Payload*)**: _______________________________________________________________
+* **Verificación de errores (*Checksum*)**: _________________________________________________
+
+#### 2. ¿Quién Hace Qué? (IP vs. TCP vs. Router vs. DNS)
+Uní cada concepto escribiendo la sigla correspondiente (`IP`, `TCP`, `Router`, `DNS`):
+* `[ ________ ]` Traduce un nombre legible (`abc.gob.ar`) a una dirección numérica.
+* `[ ________ ]` Divide el archivo en paquetes, reordena al llegar y pide reenvío si se pierde uno.
+* `[ ________ ]` Asigna la dirección única de origen y destino a cada paquete en la red.
+* `[ ________ ]` Lee el destino de cada paquete y decide por qué ruta menos congestionada enviarlo.
+
+---
+
+### BLOQUE 3 · Desafío de Taller: Simulación de Paquetes en el Aula (Sadosky Unplugged) (45 min)
+En grupos de 6 (1 Emisor, 1 Receptor y 4 *Routers* ubicados en esquinas del aula), dividan una frase de 4 palabras en **4 sobres/tarjetas numeradas** con IP origen, IP destino y número de secuencia:
+1. Envíen los 4 paquetes por caminos distintos entre los routers (simulen que el paquete `2/4` se "pierde" en un router congestionado).
+2. El Receptor debe detectar qué paquete falta, solicitar su **reenvío (protocolo TCP)** y reconstruir el mensaje final.
+3. **Registro en carpeta:** Dibujen el recorrido de los 4 paquetes y respondan: *¿Por qué dividir archivos en paquetes pequeños es mucho más eficiente que enviar un archivo entero sin cortar?*
+
+---
+
+### BLOQUE 4 · Ticket de Salida / Cierre (15 min)
+1. ¿Qué diferencia existe entre una **IP privada** (dentro de tu casa) y una **IP pública** (hacia Internet)?
+2. ¿Qué pasaría si escribieras `www.abc.gob.ar` pero el servidor **DNS** estuviera caído?
+
+---
+
+### EXPANSIÓN DIGITAL (Vía B) Y PRÁCTICA INTERACTIVA
+* **Laboratorio:** Abrí la terminal (`cmd` o Terminal Linux) y ejecutá `ping www.google.com.ar` y `tracert` / `traceroute` para ver la IP real, la latencia (ms) y los saltos de routers.
+* **En la plataforma:** Simulá pérdida y retransmisión en **Actividades Interactivas → Módulo 2: Viaje de un mensaje**.

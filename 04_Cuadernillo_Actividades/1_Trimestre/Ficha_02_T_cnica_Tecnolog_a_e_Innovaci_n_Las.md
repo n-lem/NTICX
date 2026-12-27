@@ -5,43 +5,57 @@
 ---
 
 ## FICHA DE ACTIVIDADES N° 2 | Técnica, Tecnología e Innovación: Las NTICx
-* **Módulo 1:** Alfabetización Informática-Computacional | **Clase:** 2
-* **Objetivo:** Diferenciar técnica, tecnología e innovación; reflexionar sobre la tecnofilia, la tecnofobia y la sociedad de la información; y comprender el rol transformador de la conectividad (la "x" de NTICx).
+* **Módulo 1:** Alfabetización Informática-Computacional | **Clase:** 2 | **Duración:** 120 min
+* **Objetivo:** Diferenciar técnica, tecnología, descubrimiento, invención e innovación; analizar tecnofilia, tecnofobia y *multitasking*; y comprender el sentido de la conectividad (la “x” de NTICx).
 
 ---
 
-### ACTIVIDAD DESENCHUFADA (En Carpeta)
+### BLOQUE 1 · Disparador Inicial (15 min)
+Observá tres objetos cotidianos: **un fósforo**, **una lapicera** y **un celular**.
+1. ¿Cuál o cuáles de esos tres objetos son **tecnología**? ¿Por qué solemos asociar la palabra "tecnología" únicamente a lo que tiene pantalla o enchufe?
+2. Mencioná un objeto tecnológico muy antiguo (sin electricidad) que todavía usamos todos los días.
+
+---
+
+### BLOQUE 2 · Práctica Guiada en Carpeta (45 min)
 
 #### 1. Diferenciación Conceptual Fundamental
-Completá el cuadro comparativo a partir de los conceptos trabajados en clase:
+Completá el cuadro comparativo con tus palabras y un ejemplo propio:
 
 | Concepto | Definición con tus palabras | Ejemplo concreto en la vida cotidiana |
 | :--- | :--- | :--- |
+| **Técnica** | Procedimiento o conjunto de pasos prácticos realizados por una persona. | |
 | **Descubrimiento** | Hallazgo de algo que ya existía en la naturaleza pero no se conocía. | |
 | **Invención** | Creación de un artefacto o procedimiento totalmente nuevo que no existía. | |
 | **Innovación** | Modificación, mejora o aplicación novedosa de una tecnología ya inventada. | |
 
-#### 2. Lectura Crítica: Tecnofilia vs. Tecnofobia y el "Multitasking"
-Leé el siguiente fragmento adaptado de los cuadernillos de NTICx:
-> *"La tecnología cambió radicalmente la forma en que trabajamos y estudiamos. Hoy prevalece el Multitasking (la ilusión de hacer varias tareas a la vez con pantallas abiertas). La sensación es de hacer 100 cosas simultáneas y, al final del día, no haber profundizado en ninguna. Mientras los tecnofílicos celebran ciegamente cualquier artefacto nuevo sin cuestionarlo, los tecnofóbicos temen que la tecnología destruya lo humano. En el medio, los ciudadanos críticos eligen usarla con sentido y autonomía."*
+#### 2. Lectura Crítica: Tecnofilia, Tecnofobia y *Multitasking*
+> *"Hoy prevalece el Multitasking: la ilusión de hacer muchas tareas a la vez con pantallas abiertas. La sensación es de hacer 100 cosas simultáneas y, al final del día, no haber profundizado en ninguna. Mientras los tecnofílicos celebran ciegamente cualquier artefacto nuevo sin cuestionarlo, los tecnofóbicos temen que la tecnología destruya lo humano. En el medio, los ciudadanos críticos eligen usarla con sentido y autonomía."*
 
-* **A.** Explicá con un ejemplo personal qué te pasa cuando intentás estudiar o hacer la tarea mientras respondés mensajes de WhatsApp o mirás notificaciones.  
+* **A.** Explicá con un ejemplo personal qué te pasa cuando intentás estudiar mientras respondés mensajes o mirás notificaciones.  
   _________________________________________________________________________________________
-* **B.** ¿Quiénes eran los *ludistas* durante la Revolución Industrial y qué relación tienen hoy con el debate sobre la Inteligencia Artificial y el empleo?  
-  _________________________________________________________________________________________
-
-#### 3. Clasificación de Artefactos y el Significado de la "X"
-Ubicá los siguientes elementos: *Hacha de piedra, Imprenta de tipos móviles, Telégrafo Morse, Computadora ENIAC (1946), Netbook con Huayra Linux, GPS en el celular, ChatGPT, Televisor blanco y negro analógico*:
-
-| Tecnología Tradicional / Manual | TIC (Analógica / Telecomunicación) | NTIC (Digital sin Red Masiva) | NTICx (Conectividad e Interactividad Ubicua) |
-| :--- | :--- | :--- | :--- |
-| | | | |
-
-* **Conclusión:** ¿Por qué la materia incorpora la letra **"x"** al final? (Pensá en conectividad, interactividad, redes y producción colectiva).  
+* **B.** ¿Quiénes eran los *ludistas* durante la Revolución Industrial y qué relación tienen hoy con el debate sobre la Inteligencia Artificial y el trabajo?  
   _________________________________________________________________________________________
 
 ---
 
-### EXPANSIÓN DIGITAL / LABORATORIO
-* En un documento de texto (LibreOffice Writer o Google Docs), creá una línea de tiempo visual titulada *"Evolución de un medio"* (ej: la música desde el disco de vinilo, el casete, el CD, el MP3 hasta Spotify).
-* Indicá qué cambios se produjeron en cada etapa en relación al espacio físico necesario y a la forma de compartir la información.
+### BLOQUE 3 · Desafío Grupal: Línea de Tiempo de las TIC a las NTICx (45 min)
+En grupos de 4, clasifiquen estos inventos en el cuadro y ordénenlos cronológicamente: *Hacha de piedra, Imprenta de Gutenberg, Telégrafo Morse, Televisor analógico blanco y negro, Computadora ENIAC (1946), Netbook con Huayra Linux, GPS en el celular, Redes sociales, ChatGPT*.
+
+| Tecnología Tradicional / Manual | TIC (Comunicación tradicional) | NTIC (Digital sin red masiva) | NTICx (Conectividad e interactividad ubicua) |
+| :--- | :--- | :--- | :--- |
+| | | | |
+
+**Debate grupal:** ¿Qué significa exactamente la letra **"x"** en **NTICx** y cómo transformó la forma de aprender, trabajar y comunicarse en José C. Paz?
+
+---
+
+### BLOQUE 4 · Ticket de Salida / Cierre (15 min)
+1. Da un ejemplo propio que muestre la diferencia entre **invención** e **innovación**.
+2. ¿Te considerás más cerca de la tecnofilia, la tecnofobia o el uso crítico? Justificá en 2 renglones.
+
+---
+
+### EXPANSIÓN DIGITAL (Vía B) Y PRÁCTICA INTERACTIVA
+* **Laboratorio:** Armá en procesador de textos una línea de tiempo de un medio (ej. la música: vinilo → casete → CD → MP3 → streaming) comparando espacio físico y forma de compartir.
+* **En la plataforma:** Repasá los conceptos del Módulo 1 en **Actividades Interactivas → Módulo 1: Autoevaluación**.

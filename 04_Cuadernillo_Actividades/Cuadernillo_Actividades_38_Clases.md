@@ -14,144 +14,196 @@
 ---
 
 ## FICHA DE ACTIVIDADES N° 1 | Encuadre Pedagógico, Diagnóstico y Contrato Didáctico
-* **Módulo:** Diagnóstico y Presentación | **Clase:** 1
-* **Objetivo:** Relevar el mapa de acceso y saberes previos del grupo, y acordar colectivamente las pautas de convivencia, consentimiento y uso responsable de la identidad digital en el aula.
+* **Módulo:** Diagnóstico y Presentación | **Clase:** 1 | **Duración:** 120 min
+* **Objetivo:** Relevar el mapa real de acceso a dispositivos, conectividad y saberes previos del grupo, y acordar colectivamente las pautas de convivencia, consentimiento y uso responsable de la tecnología en el aula.
 
 ---
 
-### ACTIVIDAD DESENCHUFADA (En Carpeta)
+### BLOQUE 1 · Disparador Inicial (15 min)
+Respondé brevemente en tu carpeta para abrir el intercambio del curso:
+1. ¿Qué fue lo **primero** que hiciste hoy al despertar con una pantalla o dispositivo?
+2. De todo el tiempo que pasás frente a una pantalla en la semana, ¿qué parte es **ocio**, qué parte es **comunicación** y qué parte es **estudio o creación**?
+
+---
+
+### BLOQUE 2 · Práctica Guiada en Carpeta: Diagnóstico Individual (40 min)
 
 #### 1. Encuesta de Acceso y Hábitos Tecnológicos
-Respondé de manera sincera e individual (esta información ayuda al docente a planificar las clases según la realidad del curso):
+Respondé con sinceridad (esta información permite al docente adaptar las clases a la realidad del curso):
 * **Dispositivo principal que usás:** `[ ] Celular propio` `[ ] Celular compartido` `[ ] Netbook / Notebook propia` `[ ] Computadora familiar` `[ ] Ninguno en casa`
-* **Conectividad en el hogar:** `[ ] WiFi fijo ilimitado` `[ ] Datos móviles prepagos (cargas semanales)` `[ ] Solo conexión en la escuela / espacios públicos`
-* **¿Qué hacés cuando se corta Internet o te quedás sin datos?**  
+* **Conectividad en el hogar:** `[ ] WiFi fijo ilimitado` `[ ] Datos móviles prepagos` `[ ] Solo conexión en la escuela / espacios públicos`
+* **Sistema operativo que usás habitualmente:** `[ ] Android` `[ ] Windows` `[ ] GNU/Linux (Huayra)` `[ ] iOS` `[ ] Otro: ________`
+
+#### 2. Saberes Previos Cotidianos (Sin nota, para conocer tu punto de partida)
+* **A.** ¿Qué hacés cuando se corta Internet o te quedás sin datos durante dos días?  
   _________________________________________________________________________________________
-* **¿Qué diferencia creés que existe entre la memoria de un celular/computadora y el almacenamiento?**  
+* **B.** ¿Qué diferencia creés que existe entre la **memoria RAM** de un celular/PC y el **almacenamiento**?  
+  _________________________________________________________________________________________
+* **C.** Cuando guardás una foto en "la nube", ¿dónde creés que se guarda físicamente ese archivo?  
   _________________________________________________________________________________________
 
-#### 2. Casos de Convivencia Digital: El "Contrato Didáctico" en Acción
-Leé las siguientes situaciones cotidianas y explicá cómo debería actuarse según el acuerdo escolar:
-* **Caso A (Identidad y consentimiento):** Durante una clase de computación, un estudiante le saca una foto graciosa a un compañero sin que se dé cuenta y la sube a una historia de Instagram o a un grupo de WhatsApp.
-  * *¿Por qué esta acción vulnera el derecho a la propia imagen y el contrato pedagógico?*  
-    _________________________________________________________________________________________
-* **Caso B (Uso del celular en el aula):** El docente propone una dinámica grupal y un integrante del equipo se aísla con auriculares jugando a un videojuego o mirando videos de TikTok.
-  * *¿Cómo afecta esto al trabajo colaborativo del equipo y qué pauta de convivencia se está pasando por alto?*  
-    _________________________________________________________________________________________
+---
 
-#### 3. Cláusulas Colectivas del Contrato Didáctico
-Completá los 3 compromisos asumidos para este año escolar:
-1. **Escucha y palabra:** ________________________________________________________________
-2. **Cuidado de los equipos y del espacio (laboratorio/aula):** __________________________
+### BLOQUE 3 · Desafío Grupal: El Contrato Didáctico en Acción (50 min)
+
+#### Parte A — Análisis de Casos de Convivencia Digital (En grupos de 4)
+* **Caso A (Identidad y consentimiento):** Durante una clase, un estudiante le saca una foto graciosa a un compañero sin que se dé cuenta y la sube a una historia o grupo de WhatsApp.  
+  *¿Por qué esta acción vulnera el derecho a la propia imagen y el contrato pedagógico?*  
+  _________________________________________________________________________________________
+* **Caso B (Uso del celular en el aula):** En plena dinámica grupal, un integrante se aísla con auriculares jugando o mirando videos.  
+  *¿Cómo afecta al equipo y qué acuerdo de convivencia se pasa por alto?*  
+  _________________________________________________________________________________________
+
+#### Parte B — Cláusulas Colectivas del Contrato Pedagógico (Afiche + Carpeta)
+Acorden y registren los 3 compromisos del curso para todo el año:
+1. **Escucha, respeto y palabra:** __________________________________________________________
+2. **Cuidado de los equipos y del aula-taller:** ____________________________________________
 3. **Consentimiento digital:** No fotografiar, filmar ni difundir contenido de compañeros o docentes sin autorización explícita.
 
 ---
 
-### EXPANSIÓN DIGITAL / LABORATORIO
-* En el celular o netbook, explorá la sección "Ajustes / Almacenamiento" y anotá:
-  * Espacio total del dispositivo: ________ GB
-  * Espacio ocupado por el Sistema Operativo: ________ GB
-  * Aplicación que más espacio consume: ____________________ (________ MB/GB)
-* **Reflexión grupal:** ¿Cuánto de ese espacio corresponde a contenidos creados por vos y cuánto a archivos temporales o basura digital?
+### BLOQUE 4 · Ticket de Salida / Cierre (15 min)
+1. ¿Cuál de los 7 módulos de NTICx te genera más curiosidad este año y por qué?
+2. ¿Qué diferencia hay entre ser un consumidor pasivo de tecnología y ser un ciudadano digital activo?
+
+---
+
+### EXPANSIÓN DIGITAL (Vía B) Y PRÁCTICA INTERACTIVA
+* **Laboratorio:** Explorá *Ajustes → Almacenamiento* en tu celular o netbook y anotá: espacio total (`____ GB`), espacio del Sistema Operativo (`____ GB`) y app que más ocupa (`________`).
+* **En la plataforma:** Recorré el mapa anual de clases y el glosario técnico en la plataforma escolar.
 
 ---
 
 ## FICHA DE ACTIVIDADES N° 2 | Técnica, Tecnología e Innovación: Las NTICx
-* **Módulo 1:** Alfabetización Informática-Computacional | **Clase:** 2
-* **Objetivo:** Diferenciar técnica, tecnología e innovación; reflexionar sobre la tecnofilia, la tecnofobia y la sociedad de la información; y comprender el rol transformador de la conectividad (la "x" de NTICx).
+* **Módulo 1:** Alfabetización Informática-Computacional | **Clase:** 2 | **Duración:** 120 min
+* **Objetivo:** Diferenciar técnica, tecnología, descubrimiento, invención e innovación; analizar tecnofilia, tecnofobia y *multitasking*; y comprender el sentido de la conectividad (la “x” de NTICx).
 
 ---
 
-### ACTIVIDAD DESENCHUFADA (En Carpeta)
+### BLOQUE 1 · Disparador Inicial (15 min)
+Observá tres objetos cotidianos: **un fósforo**, **una lapicera** y **un celular**.
+1. ¿Cuál o cuáles de esos tres objetos son **tecnología**? ¿Por qué solemos asociar la palabra "tecnología" únicamente a lo que tiene pantalla o enchufe?
+2. Mencioná un objeto tecnológico muy antiguo (sin electricidad) que todavía usamos todos los días.
+
+---
+
+### BLOQUE 2 · Práctica Guiada en Carpeta (45 min)
 
 #### 1. Diferenciación Conceptual Fundamental
-Completá el cuadro comparativo a partir de los conceptos trabajados en clase:
+Completá el cuadro comparativo con tus palabras y un ejemplo propio:
 
 | Concepto | Definición con tus palabras | Ejemplo concreto en la vida cotidiana |
 | :--- | :--- | :--- |
+| **Técnica** | Procedimiento o conjunto de pasos prácticos realizados por una persona. | |
 | **Descubrimiento** | Hallazgo de algo que ya existía en la naturaleza pero no se conocía. | |
 | **Invención** | Creación de un artefacto o procedimiento totalmente nuevo que no existía. | |
 | **Innovación** | Modificación, mejora o aplicación novedosa de una tecnología ya inventada. | |
 
-#### 2. Lectura Crítica: Tecnofilia vs. Tecnofobia y el "Multitasking"
-Leé el siguiente fragmento adaptado de los cuadernillos de NTICx:
-> *"La tecnología cambió radicalmente la forma en que trabajamos y estudiamos. Hoy prevalece el Multitasking (la ilusión de hacer varias tareas a la vez con pantallas abiertas). La sensación es de hacer 100 cosas simultáneas y, al final del día, no haber profundizado en ninguna. Mientras los tecnofílicos celebran ciegamente cualquier artefacto nuevo sin cuestionarlo, los tecnofóbicos temen que la tecnología destruya lo humano. En el medio, los ciudadanos críticos eligen usarla con sentido y autonomía."*
+#### 2. Lectura Crítica: Tecnofilia, Tecnofobia y *Multitasking*
+> *"Hoy prevalece el Multitasking: la ilusión de hacer muchas tareas a la vez con pantallas abiertas. La sensación es de hacer 100 cosas simultáneas y, al final del día, no haber profundizado en ninguna. Mientras los tecnofílicos celebran ciegamente cualquier artefacto nuevo sin cuestionarlo, los tecnofóbicos temen que la tecnología destruya lo humano. En el medio, los ciudadanos críticos eligen usarla con sentido y autonomía."*
 
-* **A.** Explicá con un ejemplo personal qué te pasa cuando intentás estudiar o hacer la tarea mientras respondés mensajes de WhatsApp o mirás notificaciones.  
+* **A.** Explicá con un ejemplo personal qué te pasa cuando intentás estudiar mientras respondés mensajes o mirás notificaciones.  
   _________________________________________________________________________________________
-* **B.** ¿Quiénes eran los *ludistas* durante la Revolución Industrial y qué relación tienen hoy con el debate sobre la Inteligencia Artificial y el empleo?  
-  _________________________________________________________________________________________
-
-#### 3. Clasificación de Artefactos y el Significado de la "X"
-Ubicá los siguientes elementos: *Hacha de piedra, Imprenta de tipos móviles, Telégrafo Morse, Computadora ENIAC (1946), Netbook con Huayra Linux, GPS en el celular, ChatGPT, Televisor blanco y negro analógico*:
-
-| Tecnología Tradicional / Manual | TIC (Analógica / Telecomunicación) | NTIC (Digital sin Red Masiva) | NTICx (Conectividad e Interactividad Ubicua) |
-| :--- | :--- | :--- | :--- |
-| | | | |
-
-* **Conclusión:** ¿Por qué la materia incorpora la letra **"x"** al final? (Pensá en conectividad, interactividad, redes y producción colectiva).  
+* **B.** ¿Quiénes eran los *ludistas* durante la Revolución Industrial y qué relación tienen hoy con el debate sobre la Inteligencia Artificial y el trabajo?  
   _________________________________________________________________________________________
 
 ---
 
-### EXPANSIÓN DIGITAL / LABORATORIO
-* En un documento de texto (LibreOffice Writer o Google Docs), creá una línea de tiempo visual titulada *"Evolución de un medio"* (ej: la música desde el disco de vinilo, el casete, el CD, el MP3 hasta Spotify).
-* Indicá qué cambios se produjeron en cada etapa en relación al espacio físico necesario y a la forma de compartir la información.
+### BLOQUE 3 · Desafío Grupal: Línea de Tiempo de las TIC a las NTICx (45 min)
+En grupos de 4, clasifiquen estos inventos en el cuadro y ordénenlos cronológicamente: *Hacha de piedra, Imprenta de Gutenberg, Telégrafo Morse, Televisor analógico blanco y negro, Computadora ENIAC (1946), Netbook con Huayra Linux, GPS en el celular, Redes sociales, ChatGPT*.
+
+| Tecnología Tradicional / Manual | TIC (Comunicación tradicional) | NTIC (Digital sin red masiva) | NTICx (Conectividad e interactividad ubicua) |
+| :--- | :--- | :--- | :--- |
+| | | | |
+
+**Debate grupal:** ¿Qué significa exactamente la letra **"x"** en **NTICx** y cómo transformó la forma de aprender, trabajar y comunicarse en José C. Paz?
+
+---
+
+### BLOQUE 4 · Ticket de Salida / Cierre (15 min)
+1. Da un ejemplo propio que muestre la diferencia entre **invención** e **innovación**.
+2. ¿Te considerás más cerca de la tecnofilia, la tecnofobia o el uso crítico? Justificá en 2 renglones.
+
+---
+
+### EXPANSIÓN DIGITAL (Vía B) Y PRÁCTICA INTERACTIVA
+* **Laboratorio:** Armá en procesador de textos una línea de tiempo de un medio (ej. la música: vinilo → casete → CD → MP3 → streaming) comparando espacio físico y forma de compartir.
+* **En la plataforma:** Repasá los conceptos del Módulo 1 en **Actividades Interactivas → Módulo 1: Autoevaluación**.
 
 ---
 
 ## FICHA DE ACTIVIDADES N° 3 | Datos, Información y la Construcción de la Memoria Colectiva
-* **Módulo 1:** Alfabetización Informática-Computacional | **Clase:** 3
-* **Efeméride PBA:** Semana de la Memoria por la Verdad y la Justicia (24 de Marzo)
-* **Objetivo:** Diferenciar ontológica y computacionalmente dato, información y conocimiento, analizando el rol de las bases de datos y la digitalización en la preservación de la memoria histórica.
+* **Módulo 1:** Alfabetización Informática-Computacional | **Clase:** 3 | **Duración:** 120 min
+* **Efeméride Obligatoria PBA:** **Semana de la Memoria por la Verdad y la Justicia (24 de Marzo)**
+* **Objetivo:** Diferenciar dato, información y conocimiento en computación y en la vida social, analizando el rol de las bases de datos y la digitalización en la preservación de la memoria histórica y el derecho a la identidad.
 
 ---
 
-### ACTIVIDAD DESENCHUFADA (En Carpeta)
+### BLOQUE 1 · Disparador Inicial (15 min)
+Mirá estos cinco elementos sueltos escritos en el pizarrón: `1976` · `30.000` · `16/09` · `A+` · `137`.
+1. Así sueltos, sin título ni contexto, ¿podemos saber con certeza qué representan?
+2. ¿Qué les falta a esos elementos para transformarse en **información comprensible**?
 
-#### 1. Datos vs. Información: De los Sentidos a la Computadora
-Leé la siguiente comparación:
-> *En el cuerpo humano, los sentidos captan estímulos aislados (un sonido agudo, un olor a quemado, una luz roja). Esos estímulos son **datos** brutos. Cuando el cerebro los procesa y contextualiza, se convierten en **información** ("hay un incendio cerca"), lo que permite tomar una decisión o generar **conocimiento** ("debo evacuar"). En informática ocurre lo mismo: los datos son símbolos sin significado propio; la información es el dato procesado con sentido.*
+---
 
-Analizá la siguiente tabla con datos desordenados y respondé:
+### BLOQUE 2 · Práctica Guiada en Carpeta (45 min)
 
-| Registro | Campo A | Campo B | Campo C | Campo D |
+#### 1. De los Sentidos a la Computadora: Dato → Proceso → Información → Conocimiento
+> *Los sentidos captan estímulos aislados (olor a quemado, sonido agudo, luz roja): son **datos**. Al procesarlos en contexto obtenemos **información** ("hay un incendio"), que nos permite decidir y actuar con **conocimiento** ("debo evacuar"). En informática ocurre lo mismo: el dato es un símbolo aislado; la información es el dato organizado con sentido.*
+
+Analizá esta matriz informativa y respondé:
+
+| Registro | Fecha / Cifra | Lugar | Sujeto / Evento | Significado histórico |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | 16/09/1976 | La Plata | Estudiantes secundarios | Noche de los Lápices |
-| 2 | 30.000 | Argentina | 1976 - 1983 | Detenidos Desaparecidos |
-| 3 | 24/03/1976 | Buenos Aires | Golpe Cívico-Militar | Día Nacional de la Memoria |
+| 1 | 16/09/1976 | La Plata | Estudiantes secundarios | La Noche de los Lápices (nombre de nuestra escuela) |
+| 2 | 24/03/1976 | Argentina | Golpe cívico-militar | Día Nacional de la Memoria por la Verdad y la Justicia |
+| 3 | 1987 | Argentina | Creación del BNDG | Banco Nacional de Datos Genéticos (Ley 23.511) |
 
-* **A.** ¿Qué son los elementos aislados como `16/09/1976` o `30.000`? ¿Tienen significado completo por sí solos?  
+* **A.** ¿Qué diferencia existe entre un **dato** (ej. `16/09/1976`) y un **registro de información** completo?  
   _________________________________________________________________________________________
-* **B.** ¿Cuándo y cómo esos elementos se transforman en **información comprensible**?  
-  _________________________________________________________________________________________
-* **C.** ¿Qué diferencia hay entre **almacenar datos** (ej: guardar un archivo en un disco) y **construir conocimiento** (ej: comprender el valor de los derechos humanos y la democracia)?  
-  _________________________________________________________________________________________
-
-#### 2. La Digitalización y la Preservación de la Memoria
-* Durante la última dictadura cívico-militar en Argentina se quemaron libros, se destruyeron prontuarios y se falsificaron identidades de recién nacidos.
-* ¿De qué manera la informática actual, las **bases de datos genéticas** (como el Banco Nacional de Datos Genéticos - BNDG) y la **digitalización de archivos históricos** permitieron a las Abuelas de Plaza de Mayo restituir la identidad de más de 130 nietos apropiados?  
-  _________________________________________________________________________________________
+* **B.** ¿Qué diferencia hay entre **almacenar datos** en un disco rígido y **construir conocimiento** como comunidad?  
   _________________________________________________________________________________________
 
 ---
 
-### EXPANSIÓN DIGITAL / LABORATORIO
-* Accedé desde el navegador escolar o personal al sitio del **Archivo Nacional de la Memoria** o a la base digital de la **Comisión Provincial por la Memoria (CPM)**.
-* Identificá cómo está estructurada la ficha de búsqueda (campos de búsqueda: nombre, fecha, lugar, organismo). Explicá por qué una base de datos digital organizada es más eficiente y segura que un fichero de papel para preservar la historia de un pueblo.
+### BLOQUE 3 · Desafío Grupal: Bases de Datos, BNDG y Derecho a la Identidad (45 min)
+En grupos de 3 o 4, analicen cómo durante la última dictadura se quemaron libros, se destruyeron legajos y se falsificaron identidades de recién nacidos, y respondan en carpeta:
+
+1. **Ordenamiento de archivo:** Diseñen la estructura de una **ficha de base de datos histórica** (definiendo al menos 5 campos: *Nombre, Fecha, Lugar, Documento/Testimonio, Estado de verificación*) para preservar la memoria de la comunidad escolar de la EES N° 33.
+2. **El caso del Banco Nacional de Datos Genéticos (BNDG):** Expliquen en 4 renglones cómo el procesamiento sistemático de datos biológicos y archivos digitalizados permitió a las Abuelas de Plaza de Mayo restituir la identidad de más de 130 nietos apropiados.
+3. **Reflexión colectiva:** Comenten la frase *"El dato se procesa; la información otorga sentido; la memoria garantiza derechos."*
+
+---
+
+### BLOQUE 4 · Ticket de Salida / Cierre (15 min)
+1. Dibujá la pirámide **Dato → Información → Conocimiento** con un ejemplo cotidiano propio (del clima, del deporte o de la escuela).
+2. ¿Por qué digitalizar y respaldar archivos históricos en múltiples servidores protege la memoria frente a pérdidas o destrucción?
+
+---
+
+### EXPANSIÓN DIGITAL (Vía B) Y PRÁCTICA INTERACTIVA
+* **Laboratorio:** Explorá el portal **Memoria Abierta** o el **Archivo Nacional de la Memoria** observando qué campos de búsqueda utiliza su base de datos.
+* **En la plataforma:** Clasificá datos e información en **Actividades Interactivas → Módulo 1: Datos e información**.
 
 ---
 
 ## FICHA DE ACTIVIDADES N° 4 | Arquitectura de la Computadora: El Modelo Von Neumann
-* **Módulo 1:** Alfabetización Informática-Computacional | **Clase:** 4
-* **Objetivo:** Comprender la estructura funcional interna de una computadora (CPU: UC y ALU; Memorias RAM y ROM; Buses y Periféricos) y el ciclo de procesamiento de instrucciones.
+* **Módulo 1:** Alfabetización Informática-Computacional | **Clase:** 4 | **Duración:** 120 min
+* **Objetivo:** Identificar los componentes internos fundamentales de una computadora (CPU: UC y ALU; Memorias RAM y ROM; Buses y Almacenamiento) y comprender el ciclo de ejecución de instrucciones (*Fetch–Decode–Execute*).
 
 ---
 
-### ACTIVIDAD DESENCHUFADA (En Carpeta)
+### BLOQUE 1 · Disparador Inicial (15 min)
+Observando una placa madre real (o el esquema del pizarrón), respondé intuitivamente:
+1. Cuando escribís un trabajo en la computadora y **se corta la luz antes de apretar Guardar**, ¿por qué se pierde lo que estabas escribiendo pero **no** se pierden los archivos viejos ni el sistema operativo?
+2. ¿Qué componente creés que "calcula" y cuál "recuerda temporalmente"?
+
+---
+
+### BLOQUE 2 · Práctica Guiada en Carpeta (45 min)
 
 #### 1. Diagrama de Bloques de Von Neumann
-Completá el diagrama conceptual ubicando las flechas de flujo de datos y control entre los siguientes componentes: **Unidad de Control (UC)**, **Unidad Aritmético-Lógica (ALU)**, **Memoria Principal (RAM)**, **Dispositivos de Entrada**, **Dispositivos de Salida** y **Almacenamiento Secundario**.
+Completá los espacios del diagrama de bloques en tu carpeta indicando la función de la **UC** y la **ALU**:
 
 ```
 [ Dispositivos de Entrada ] ---> [                      ] ---> [ Dispositivos de Salida ]
@@ -161,378 +213,468 @@ Completá el diagrama conceptual ubicando las flechas de flujo de datos y contro
                                         ^      |
                                         |      v
                                  [  MEMORIA PRINCIPAL   ]
-                                 [      ( RAM )         ]
+                                 [     ( RAM / ROM )    ]
                                         ^      |
                                         |      v
                                  [ ALMACENAMIENTO SEC.  ]
                                  [  (Disco / SSD / USB) ]
 ```
 
-#### 2. Relación de Términos y Funciones
-Uní con flechas cada componente con su tarea específica:
-
-| Componente | | Tarea Funcional |
-| :--- | :---: | :--- |
-| **A. Unidad de Control (UC)** | ● | ● Realiza cálculos matemáticos (sumas) y comparaciones lógicas. |
-| **B. Unidad Aritmético-Lógica (ALU)** | ● | ● Memoria no volátil que contiene las instrucciones de fábrica para iniciar el equipo (BIOS/UEFI). |
-| **C. Memoria RAM** | ● | ● Coordina y dirige el tráfico de datos, interpretando las instrucciones del programa. |
-| **D. Memoria ROM** | ● | ● Memoria de lectura y escritura ultrarrápida donde residen los programas en ejecución; se borra al apagarse. |
-| **E. Buses de Datos y Control** | ● | ● Autopistas de pistas electrónicas por donde circulan los impulsos eléctricos entre componentes. |
-
-#### 3. El Ciclo de Instrucción (La Computadora Humana)
-* En la dinámica de clase se simuló el cálculo: `Resultado = 5 + 3`.
-* Describí brevemente qué hizo cada rol en ese proceso:
-  * ¿Qué buscó la **Unidad de Control** en la Memoria RAM?  
-    _________________________________________________________________________________________
-  * ¿Qué operación ejecutó la **ALU**?  
-    _________________________________________________________________________________________
-  * ¿Dónde se escribió el resultado final?  
-    _________________________________________________________________________________________
+#### 2. Relación de Componentes y Funciones
+Indicá a qué componente corresponde cada función (**UC**, **ALU**, **RAM**, **ROM**, **Buses**):
+* `[ _______ ]` Realiza operaciones matemáticas (sumas, restas) y comparaciones lógicas.
+* `[ _______ ]` Memoria no volátil de solo lectura con las instrucciones de arranque (BIOS/UEFI).
+* `[ _______ ]` Coordina y dirige el tráfico de instrucciones buscando qué ejecutar a continuación.
+* `[ _______ ]` Memoria rápida y volátil donde residen los programas activos; se borra al apagar.
+* `[ _______ ]` Pistas electrónicas por donde circulan datos, direcciones y señales de control.
 
 ---
 
-### EXPANSIÓN DIGITAL / LABORATORIO
-* Inspección de una placa madre (*Motherboard*) en desuso o mediante un simulador digital local.
-* Identificá visualmente el zócalo del microprocesador (*Socket*), las ranuras para módulos de memoria RAM (*Slots DIMM*), los conectores SATA/M.2 de disco y los puertos de entrada/salida traseros.
+### BLOQUE 3 · Desafío de Taller: "La Computadora Humana" (Sadosky Unplugged) (45 min)
+En la simulación corporal en el aula se asignan roles (UC, ALU, casilleros de RAM, Entrada y Salida) para ejecutar paso a paso la instrucción `Resultado = 5 + 3`.
+
+**Registro técnico en carpeta:**
+1. **Paso 1 (Entrada → RAM):** ¿En qué casilleros de la memoria RAM se guardaron los números `5` y `3`?
+2. **Paso 2 (Fetch / Decode — UC):** ¿Qué instrucción leyó la Unidad de Control y a quién le ordenó trabajar?
+3. **Paso 3 (Execute — ALU):** ¿Qué cálculo realizó la ALU y dónde devolvió el valor `8`?
+4. **Paso 4 (Salida):** ¿Cómo se mostró el resultado al usuario?
+5. **Cuadro comparativo final:** Armá un cuadro de 3 filas comparando **RAM**, **ROM** y **SSD/Disco** según: *¿Es volátil?*, *Velocidad* y *Para qué se usa*.
+
+---
+
+### BLOQUE 4 · Ticket de Salida / Cierre (15 min)
+1. Si una computadora anda lenta al abrir muchas pestañas del navegador a la vez, ¿qué componente suele estar saturado: la **ROM** o la **RAM**? Explicá por qué.
+2. ¿Por qué el modelo de Von Neumann de 1945 sigue explicando cómo funciona tu celular actual?
+
+---
+
+### EXPANSIÓN DIGITAL (Vía B) Y PRÁCTICA INTERACTIVA
+* **Laboratorio:** Abrí el *Administrador de Tareas* (Windows) o *Monitor del Sistema* (Huayra Linux) y observá en vivo el porcentaje de uso de CPU y RAM.
+* **En la plataforma:** Explorá cada bloque en **Actividades Interactivas → Módulo 1: Explorador de Von Neumann**.
 
 ---
 
 ## FICHA DE ACTIVIDADES N° 5 | Periféricos, Puertos y Unidades de Medida de la Información
-* **Módulo 1:** Alfabetización Informática-Computacional | **Clase:** 5
-* **Objetivo:** Clasificar periféricos y puertos de conexión físicos, dominar la escala de magnitudes digitales (bit, byte, KB, MB, GB, TB) y resolver problemas de capacidad de almacenamiento real.
+* **Módulo 1:** Alfabetización Informática-Computacional | **Clase:** 5 | **Duración:** 120 min
+* **Objetivo:** Clasificar periféricos y puertos de conexión, dominar la escala de magnitudes digitales (bit a TB) y resolver problemas reales de capacidad de almacenamiento.
 
 ---
 
-### ACTIVIDAD DESENCHUFADA (En Carpeta)
+### BLOQUE 1 · Disparador Inicial (15 min)
+> *“Querés copiar un juego que pesa 45 GB en un pendrive de 32 GB, y además un compañero te dice que tiene Internet de ‘100 megas’. ¿Entra el juego en el pendrive? ¿Es lo mismo megabits (Mbps) que megabytes (MB)?”*
+
+Respondé con tus conocimientos previos antes de pasar a la práctica.
+
+---
+
+### BLOQUE 2 · Práctica Guiada en Carpeta (45 min)
 
 #### 1. Clasificación Funcional de Periféricos y Puertos
-Clasificá los siguientes dispositivos según sean de **Entrada (E)**, **Salida (S)**, **Almacenamiento (A)** o **Mixtos/Comunicación (M)**, e indicá con qué puerto o conector físico suelen conectarse (*USB, HDMI, VGA, Jack 3.5mm, RJ-45, Bluetooth*):
+Clasificá cada dispositivo en **Entrada (E)**, **Salida (S)**, **Almacenamiento (A)** o **Mixto / Comunicación (M)** e indicá su puerto típico (*USB, HDMI, VGA, Jack 3.5mm, RJ-45, Bluetooth*):
 
 | Dispositivo | Clasificación (E / S / A / M) | Puerto o Conector Típico |
 | :--- | :---: | :--- |
 | Teclado y Mouse | | |
 | Monitor de alta definición | | |
-| Pendrive / Disco Externo | | |
+| Pendrive / Disco externo SSD | | |
 | Auriculares con micrófono | | |
 | Placa de Red Ethernet | | |
-| Proyector antiguo de aula | | |
+| Pantalla táctil del celular | | |
 | Impresora Multifunción | | |
 
-#### 2. Escala de Magnitudes y Tabla de Conversión
-Recordá la regla básica: $1 \text{ Byte} = 8 \text{ bits}$. Cada unidad superior equivale a $1.024$ unidades de la anterior ($2^{10}$):
+#### 2. Escala de Magnitudes Digitales
+Recordá: $1 \text{ Byte} = 8 \text{ bits}$, y cada unidad superior equivale a $1.024$ de la anterior ($2^{10}$):
+$$\text{Bit (b)} \longrightarrow \text{Byte (B)} \longrightarrow \text{KB} \longrightarrow \text{MB} \longrightarrow \text{GB} \longrightarrow \text{TB}$$
 
-$$\text{Bit (b)} \longrightarrow \text{Byte (B)} \longrightarrow \text{Kilobyte (KB)} \longrightarrow \text{Megabyte (MB)} \longrightarrow \text{Gigabyte (GB)} \longrightarrow \text{Terabyte (TB)}$$
-
-Resolvé los siguientes problemas prácticos:
-* **Problema 1 (Capacidad):** Tenés un pendrive de $16\text{ GB}$.
-  * ¿Cuántos Megabytes ($\text{MB}$) de capacidad teórica tiene aproximadamente?  
-    *Cálculo:* $16 \times 1.024 = $ ____________________ $\text{MB}$.
-  * Si cada tema de música en MP3 pesa en promedio $4\text{ MB}$, ¿cuántas canciones entran en ese pendrive?  
-    *Cálculo:* _____________________________________________________________________________
-* **Problema 2 (Comparación de formatos):** Ordená de menor a mayor peso según su tamaño promedio en disco:
-  * `[ ]` Un video en HD de 10 minutos en formato MP4 ($350\text{ MB}$).
-  * `[ ]` Un archivo de texto simple sin formato `.txt` de 2 páginas ($12\text{ KB}$).
-  * `[ ]` Una fotografía de celular de 48 megapíxeles en JPG ($6\text{ MB}$).
-  * `[ ]` Una instalación completa de sistema operativo en imagen ISO ($4,5\text{ GB}$).
-  * `[ ]` Un mensaje corto de WhatsApp con 5 palabras ($30\text{ Bytes}$).
-
-#### 3. El Caso del "Disco Lleno"
-* Un estudiante compra un celular que la caja dice que es de $64\text{ GB}$. Al encenderlo por primera vez, el sistema le informa que solo tiene $51\text{ GB}$ libres.
-* ¿Por qué faltan esos $13\text{ GB}$? ¿Lo estafaron o tiene una explicación técnica vinculada al Sistema Operativo y las aplicaciones preinstaladas?  
-  _________________________________________________________________________________________
+Ordená estos 5 archivos de **menor (1) a mayor (5)** peso real:
+* `[ ___ ]` Video HD de 10 minutos en MP4 ($350\text{ MB}$).
+* `[ ___ ]` Archivo de texto plano `.txt` de 2 páginas ($12\text{ KB}$).
+* `[ ___ ]` Fotografía de celular en JPG ($6\text{ MB}$).
+* `[ ___ ]` Imagen ISO de un sistema operativo completo ($4,5\text{ GB}$).
+* `[ ___ ]` Mensaje corto de WhatsApp de 5 palabras ($30\text{ Bytes}$).
 
 ---
 
-### EXPANSIÓN DIGITAL / LABORATORIO
-* En una computadora escolar o celular, hacé clic derecho en un archivo de texto, una foto y un video, y seleccioná **"Propiedades"**.
-* Compará el "Tamaño" con el "Tamaño en disco". Anotá las diferencias y explicá qué unidad de medida se utilizó en cada caso.
+### BLOQUE 3 · Desafío de Taller: Problemas Reales de Capacidad (45 min)
+Resolvé mostrando todos los pasos y operaciones en carpeta:
+
+1. **Problema 1 (Música en pendrive):** Tenés un pendrive de **$16\text{ GB}$** teóricos.
+   * ¿Cuántos Megabytes ($\text{MB}$) son? $16 \times 1.024 = $ ______________ $\text{MB}$.
+   * Si cada canción en MP3 pesa **$4\text{ MB}$**, ¿cuántas canciones entran? ___________________
+2. **Problema 2 (Fotos del viaje escolar):** Una tarjeta microSD tiene **$8\text{ GB}$** libres y cada foto pesa **$3\text{ MB}$**. ¿Cuántas fotos aproximadas podés sacar antes de que se llene?
+3. **Problema 3 (El misterio del "Disco Lleno"):** Un estudiante compra un celular de **$64\text{ GB}$**, pero al prenderlo por primera vez solo tiene **$51\text{ GB}$** disponibles. Explicá en 3 renglones qué ocupó esos $13\text{ GB}$ y por qué no es una estafa.
+
+---
+
+### BLOQUE 4 · Ticket de Salida / Cierre (15 min)
+1. ¿Cuántos **bits** hay en una palabra de **10 letras** (considerando $1\text{ letra} = 1\text{ Byte}$)?
+2. Mencioná un periférico **mixto (E/S)** y explicá por qué cumple ambas funciones.
+
+---
+
+### EXPANSIÓN DIGITAL (Vía B) Y PRÁCTICA INTERACTIVA
+* **Laboratorio:** Abrí *Propiedades* de una foto, un audio y un archivo de texto en la computadora y anotá su tamaño exacto.
+* **En la plataforma:** Practicá conversiones y desafíos en **Actividades Interactivas → Módulo 1: Calculadora de almacenamiento**.
 
 ---
 
 ## FICHA DE ACTIVIDADES N° 6 | El Sistema Binario y la Codificación de Caracteres (ASCII)
-* **Módulo 1:** Alfabetización Informática-Computacional | **Clase:** 6
-* **Objetivo:** Comprender por qué las computadoras utilizan el sistema binario ($0$ y $1$), convertir números decimales a binario mediante tarjetas desenchufadas y decodificar caracteres según la tabla ASCII internacional.
+* **Módulo 1:** Alfabetización Informática-Computacional | **Clase:** 6 | **Duración:** 120 min
+* **Objetivo:** Comprender por qué las computadoras representan toda la información en sistema binario ($0$ y $1$), convertir números con tarjetas desenchufadas y codificar/decodificar mensajes en código ASCII.
 
 ---
 
-### ACTIVIDAD DESENCHUFADA (En Carpeta)
+### BLOQUE 1 · Disparador Inicial (15 min)
+Imaginá una linterna o un interruptor de luz en la pared: solo tiene dos estados posibles: **Prendido (1)** o **Apagado (0)**.
+1. ¿Cómo podrías ponerte de acuerdo con un amigo al otro lado de la calle para transmitirle un número o la palabra `"HOLA"` usando únicamente prendidos y apagados?
+2. ¿Por qué las computadoras usan base 2 (binario) en vez de base 10 (decimal) como los humanos?
 
-#### 1. El Juego de los Puntos (CS Unplugged)
-El sistema binario se basa en potencias de 2. Cada bit representa una tarjeta que puede estar **boca arriba (1 = prendido)** o **boca abajo (0 = apagado)**:
+---
+
+### BLOQUE 2 · Práctica Guiada en Carpeta: El Juego de los Puntos (45 min)
+Cada bit representa una tarjeta de cartulina con potencias de 2 (**boca arriba = 1**, **boca abajo = 0**):
 
 | Tarjeta 5 ($2^4$) | Tarjeta 4 ($2^3$) | Tarjeta 3 ($2^2$) | Tarjeta 2 ($2^1$) | Tarjeta 1 ($2^0$) |
 | :---: | :---: | :---: | :---: | :---: |
 | **16 puntos** | **8 puntos** | **4 puntos** | **2 puntos** | **1 punto** |
 
-* Para representar el número **9**: Prendemos la tarjeta de 8 y la de 1 ($8 + 1 = 9$). Código: `0 1 0 0 1`.
-* Escribí el código binario de 5 bits para los siguientes números:
-  * Número **5:** Tarjetas prendidas: (___ + ___) $\longrightarrow$ Código binario: `_ _ _ _ _`
-  * Número **13:** Tarjetas prendidas: (___ + ___ + ___) $\longrightarrow$ Código binario: `_ _ _ _ _`
-  * Número **22:** Tarjetas prendidas: (___ + ___ + ___) $\longrightarrow$ Código binario: `_ _ _ _ _`
-  * Número **31:** Tarjetas prendidas: (todas prendidas) $\longrightarrow$ Código binario: `_ _ _ _ _`
+*Ejemplo:* Número **9** = tarjeta de 8 + tarjeta de 1 $\longrightarrow$ `0 1 0 0 1`.
 
-#### 2. La Tabla ASCII y la Transmisión de Palabras
-En computación, a cada tecla del teclado le corresponde un número decimal estándar (ASCII) que la máquina procesa en un byte (8 bits).
+#### 1. Conversión Decimal → Binario (5 bits)
+* Número **5:** Tarjetas prendidas (___ + ___) $\longrightarrow$ Código binario: `_ _ _ _ _`
+* Número **13:** Tarjetas prendidas (___ + ___ + ___) $\longrightarrow$ Código binario: `_ _ _ _ _`
+* Número **22:** Tarjetas prendidas (___ + ___ + ___) $\longrightarrow$ Código binario: `_ _ _ _ _`
+* Número **31:** Tarjetas prendidas (todas) $\longrightarrow$ Código binario: `_ _ _ _ _`
 
-**Fragmento de la tabla ASCII (Mayúsculas):**
-* `A = 65` | `B = 66` | `C = 67` | `D = 68` | `E = 69` | `F = 70` | `G = 71` | `H = 72` | `I = 73`
-* `L = 76` | `M = 77` | `N = 78` | `O = 79` | `P = 80` | `R = 82` | `S = 83` | `T = 84` | `U = 85`
-
-* **A. El Caso de la palabra "CASA":**
-  * `C = 67` $\longrightarrow$ En binario de 8 bits: `0 1 0 0 0 0 1 1` ($64 + 2 + 1$)
-  * `A = 65` $\longrightarrow$ En binario de 8 bits: `0 1 0 0 0 0 0 1` ($64 + 1$)
-  * `S = 83` $\longrightarrow$ En binario de 8 bits: `0 1 0 1 0 0 1 1` ($64 + 16 + 2 + 1$)
-  * `A = 65` $\longrightarrow$ En binario de 8 bits: `0 1 0 0 0 0 0 1` ($64 + 1$)
-  * *¿Cuántos bits en total ocupó transmitir la palabra "CASA"?*  
-    $4 \text{ letras} \times 8 \text{ bits} = $ ________ bits (es decir, ________ Bytes).
-
-* **B. Desafío Individual:** Codificá en código ASCII y luego en binario tu propio **primer nombre** (o las primeras 4 letras si es largo):
-  * Letra 1: ____ $\longrightarrow$ Valor ASCII: ____ $\longrightarrow$ Binario (8 bits): `_ _ _ _ _ _ _ _`
-  * Letra 2: ____ $\longrightarrow$ Valor ASCII: ____ $\longrightarrow$ Binario (8 bits): `_ _ _ _ _ _ _ _`
-  * Letra 3: ____ $\longrightarrow$ Valor ASCII: ____ $\longrightarrow$ Binario (8 bits): `_ _ _ _ _ _ _ _`
-  * Letra 4: ____ $\longrightarrow$ Valor ASCII: ____ $\longrightarrow$ Binario (8 bits): `_ _ _ _ _ _ _ _`
-
-#### 3. Pregunta Conceptual
-* ¿Por qué una computadora —por más potente y avanzada que sea— internamente solo puede entender ceros y unos ($0$ y $1$) y no letras o palabras en español directamente? (Pensá en los circuitos electrónicos y la presencia/ausencia de corriente eléctrica).  
-  _________________________________________________________________________________________
+#### 2. Conversión Inversa: Binario → Decimal
+* `0 0 1 1 0` = ________ | `1 0 0 0 1` = ________ | `1 1 0 1 0` = ________
 
 ---
 
-### EXPANSIÓN DIGITAL / LABORATORIO
-* En la computadora, abrí el Bloc de Notas (*Notepad* o *Mousepad* en Linux).
-* Mantené presionada la tecla `ALT` en el teclado numérico y escribí el número `64`. Al soltar, aparecerá el símbolo `@` (Arroba).
-* Probá combinaciones (`ALT + 164` para la `ñ`, `ALT + 168` para `¿`). Explicá por qué este atajo demuestra que detrás de cada carácter visible hay un código numérico binario.
+### BLOQUE 3 · Desafío de Taller: Criptograma y Mensajes en Código ASCII (45 min)
+En computación, cada tecla tiene un número decimal estándar (**ASCII**) que se transmite como **1 Byte (8 bits)**.
+
+**Fragmento de tabla ASCII (Mayúsculas):**  
+`A=65` | `B=66` | `C=67` | `D=68` | `E=69` | `F=70` | `G=71` | `H=72` | `I=73` | `J=74` | `K=75` | `L=76` | `M=77` | `N=78` | `O=79` | `P=80` | `R=82` | `S=83` | `T=84` | `U=85`
+
+1. **Caso guiado ("CASA"):**
+   * `C = 67` (`01000011`) · `A = 65` (`01000001`) · `S = 83` (`01010011`) · `A = 65` (`01000001`).
+   * *¿Cuántos bits y cuántos Bytes ocupa la palabra "CASA"?* $4 \times 8 = $ ____ bits = ____ Bytes.
+2. **Tu nombre en binario (4 primeras letras):**
+   * Letra 1: ____ $\longrightarrow$ ASCII: ____ $\longrightarrow$ Binario (8 bits): `_ _ _ _ _ _ _ _`
+   * Letra 2: ____ $\longrightarrow$ ASCII: ____ $\longrightarrow$ Binario (8 bits): `_ _ _ _ _ _ _ _`
+   * Letra 3: ____ $\longrightarrow$ ASCII: ____ $\longrightarrow$ Binario (8 bits): `_ _ _ _ _ _ _ _`
+   * Letra 4: ____ $\longrightarrow$ ASCII: ____ $\longrightarrow$ Binario (8 bits): `_ _ _ _ _ _ _ _`
+3. **Intercambio en parejas:** Escribí una palabra secreta de 3 letras solo en binario de 8 bits e intercambiala con tu compañero de banco para que la descifre.
 
 ---
 
-## FICHA DE ACTIVIDADES N° 7 | Sistemas Operativos: Propietario vs. Software Libre
-* **Módulo 1:** Alfabetización Informática-Computacional | **Clase:** 7
-* **Objetivo:** Comprender las funciones básicas de un Sistema Operativo, diferenciar software propietario de Software Libre (GNU/Linux - Huayra) y reflexionar sobre la soberanía tecnológica.
+### BLOQUE 4 · Ticket de Salida / Cierre (15 min)
+1. ¿Cuál es el número decimal más grande que se puede representar con **5 bits**? ¿Y qué necesitarías para representar el número **32**?
+2. Explicá en 2 renglones por qué un archivo de texto con 100 letras pesa aproximadamente 100 Bytes.
 
 ---
 
-### ACTIVIDAD DESENCHUFADA (En Carpeta)
-
-#### 1. ¿Qué hace un Sistema Operativo?
-Completá el mapa conceptual indicando las 3 funciones básicas de cualquier Sistema Operativo (Windows, GNU/Linux, Android, iOS):
-* **A. Administrar el hardware:** (gestionar procesador, memoria RAM, discos y periféricos).
-* **B. Brindar la interfaz de usuario:** (permitir que la persona interactúe mediante ventanas, iconos o comandos).
-* **C. Gestionar el sistema de archivos:** (organizar carpetas, permisos y almacenamiento de datos).
-
-#### 2. Las Cuatro Libertades del Software Libre (Richard Stallman / FSF)
-Leé atentamente los principios del Software Libre y respondé:
-* **Libertad 0:** Libertad de usar el programa con cualquier propósito.
-* **Libertad 1:** Libertad de estudiar cómo funciona el programa y modificarlo para adaptarlo a tus necesidades.
-* **Libertad 2:** Libertad de distribuir copias para ayudar a la comunidad.
-* **Libertad 3:** Libertad de mejorar el programa y publicar esas mejoras para beneficio de todos.
-
-**Cuadro Comparativo:**
-
-| Característica | Software Propietario (ej: Windows, MS Office) | Software Libre (ej: GNU/Linux Huayra, LibreOffice) |
-| :--- | :--- | :--- |
-| **Acceso al código fuente** | Cerrado y secreto; prohibido modificarlo. | Abierto y accesible para auditoría y aprendizaje. |
-| **Costo y licencias** | Requiere pago de licencia por máquina o abono. | Gratuito para descargar, usar y compartir. |
-| **Soberanía del usuario** | La empresa puede decidir discontinuar el soporte o recopilar datos. | El usuario y la comunidad tienen control total sobre sus datos. |
-
-#### 3. Debate Situado: ¿Por qué Conectar Igualdad eligió Huayra Linux?
-* El Estado argentino desarrolló su propia distribución de software libre (**Huayra GNU/Linux**) para las netbooks escolares entregadas a estudiantes secundarios.
-* ¿Qué ventajas tiene para una escuela pública bonaerense usar un sistema operativo libre en lugar de depender de licencias comerciales extranjeras que vencen o exigen pagos en dólares?  
-  _________________________________________________________________________________________
-  _________________________________________________________________________________________
+### EXPANSIÓN DIGITAL (Vía B) Y PRÁCTICA INTERACTIVA
+* **Laboratorio:** En el Bloc de Notas, mantené presionado `ALT` + `64` en el teclado numérico para ver `@` (probá también `ALT + 164` para `ñ`). Usá la calculadora en modo Programador.
+* **En la plataforma:** Practicá conversiones y descifrá mensajes en **Actividades Interactivas → Módulo 1: Conversor binario y ASCII**.
 
 ---
 
-### EXPANSIÓN DIGITAL / LABORATORIO
-* En la netbook o PC del laboratorio, iniciá sesión en Huayra GNU/Linux (o explorá un entorno Linux/LibreOffice).
-* Abrí la terminal de comandos (*Terminal*) y escribí `uname -a`. Observá la información sobre el kernel libre.
-* Creá un documento en LibreOffice Writer y guardalo en formato estándar abierto `.odt` (OpenDocument Text) en lugar de `.docx`. Explicá por qué los formatos abiertos garantizan que tus archivos se puedan abrir en el futuro sin pagar licencias.
+## FICHA DE ACTIVIDADES N° 7 | Sistemas Operativos: Software Propietario vs. Software Libre
+* **Módulo 1:** Alfabetización Informática-Computacional | **Clase:** 7 | **Duración:** 120 min
+* **Objetivo:** Comprender las funciones esenciales de un Sistema Operativo, diferenciar software propietario de Software Libre (GNU/Linux - Huayra) y debatir sobre la soberanía tecnológica educativa.
+
+---
+
+### BLOQUE 1 · Disparador Inicial (15 min)
+> *“Imaginá que comprás un auto, pero el capó viene soldado con candado: no podés ver el motor, no podés llevarlo a tu mecánico de confianza ni compartir trucos de reparación con amigos porque la fábrica te lo prohíbe.”*
+
+1. ¿Sentirías que ese auto es realmente tuyo?
+2. ¿Sabías que con muchos programas comerciales que usamos todos los días pasa exactamente lo mismo?
+
+---
+
+### BLOQUE 2 · Práctica Guiada en Carpeta (45 min)
+
+#### 1. Las 3 Funciones Esenciales de un Sistema Operativo
+Completá con un ejemplo cotidiano cada función del Sistema Operativo (Windows, Huayra Linux, Android):
+* **Administrar el hardware** (CPU, RAM, disco, periféricos): _________________________________
+* **Brindar la interfaz de usuario** (ventanas, íconos, terminal): __________________________
+* **Gestionar el sistema de archivos** (carpetas, permisos, guardado): ______________________
+
+#### 2. Las 4 Libertades del Software Libre (Metáfora de la Receta de Cocina)
+Explicá cada libertad de Richard Stallman comparándola con compartir una receta de empanadas:
+* **Libertad 0 (Usar):** ____________________________________________________________________
+* **Libertad 1 (Estudiar y modificar el código):** __________________________________________
+* **Libertad 2 (Compartir copias):** ________________________________________________________
+* **Libertad 3 (Mejorar y publicar mejoras):** ______________________________________________
+
+#### 3. Cuadro Comparativo
+Completá con **Propietario (P)** o **Libre (L)** según corresponda:
+* `[ ___ ]` El código fuente es abierto y auditable por cualquiera (ej.: Huayra GNU/Linux, LibreOffice).
+* `[ ___ ]` Exige pagar licencia por máquina o suscripción mensual (ej.: Windows, MS Office).
+* `[ ___ ]` Garantiza soberanía tecnológica y permite estudiar cómo funciona por dentro.
+
+---
+
+### BLOQUE 3 · Desafío Grupal: Debate "¿Por qué Huayra Linux en la Escuela Pública?" (45 min)
+En grupos de 4, analicen el caso de una escuela secundaria bonaerense con **300 netbooks** que debe renovar su sistema operativo y suite de oficina:
+1. Calculen los costos y límites si eligieran software propietario con licencias pagas en dólares frente a **Huayra GNU/Linux + LibreOffice**.
+2. Redacten en carpeta un **breve informe argumentativo (6 a 8 renglones)** explicando 3 ventajas educativas, económicas y éticas del Software Libre y de los formatos abiertos (`.odt`, `.ods`).
+3. Preparen 1 argumento para el plenario de cierre.
+
+---
+
+### BLOQUE 4 · Ticket de Salida / Cierre (15 min)
+1. ¿Es lo mismo **"software gratuito"** (como Instagram o un juego con anuncios) que **"Software Libre"**? Explicá la diferencia.
+2. ¿Por qué guardar un trabajo escolar en formato abierto `.odt` protege tu archivo a futuro?
+
+---
+
+### EXPANSIÓN DIGITAL (Vía B) Y PRÁCTICA INTERACTIVA
+* **Laboratorio:** En Huayra Linux o consola, probá los comandos básicos `uname -a`, `ls`, `mkdir practica` y guardá un texto en `.odt` con LibreOffice Writer.
+* **En la plataforma:** Combiná hardware y software en **Actividades Interactivas → Módulo 1: Rompecabezas de la computadora**.
 
 ---
 
 ## FICHA DE ACTIVIDADES N° 8 | Introducción a las Redes Informáticas y Medios de Transmisión
-* **Módulo 2:** Alfabetización en Redes Digitales de Información | **Clase:** 8
-* **Objetivo:** Definir qué es una red informática, diferenciar medios guiados de no guiados, y clasificar las redes según su alcance geográfico (PAN, LAN, MAN, WAN).
+* **Módulo 2:** Alfabetización en Redes Digitales de Información | **Clase:** 8 | **Duración:** 120 min
+* **Objetivo:** Conceptualizar qué es una red informática, clasificarlas según su alcance geográfico (PAN, LAN, MAN, WAN) y comparar los medios físicos de transmisión guiados e inalámbricos.
 
 ---
 
-### ACTIVIDAD DESENCHUFADA (En Carpeta)
-
-#### 1. Concepto y Finalidad de una Red
-* **Definición:** Una red informática es un conjunto de computadoras y dispositivos interconectados entre sí mediante medios físicos o inalámbricos con el objetivo de **compartir recursos, archivos, impresoras y servicios**.
-* Mencioná 3 ventajas concretas que tiene tener las computadoras de la escuela conectadas en red frente a tener máquinas aisladas que no se comunican entre sí:
-  1. ______________________________________________________________________________________
-  2. ______________________________________________________________________________________
-  3. ______________________________________________________________________________________
-
-#### 2. Clasificación por Alcance Geográfico
-Ubicá en el mapa de escala las siglas correspondientes: **PAN** (*Personal Area Network*), **LAN** (*Local Area Network*), **MAN** (*Metropolitan Area Network*) y **WAN** (*Wide Area Network*):
-
-| Tipo de Red | Alcance Típico | Ejemplo Cotidiano |
-| :---: | :--- | :--- |
-| **PAN** | 1 a 10 metros | Conectar auriculares Bluetooth al teléfono celular. |
-| **LAN** | Una habitación, aula o edificio | Red del laboratorio de la EES N° 33 o WiFi de tu casa. |
-| **MAN** | Una ciudad o municipio | Red interhospitalaria de José C. Paz o cámaras de seguridad urbanas. |
-| **WAN** | País, continente o el planeta entero | La red mundial **Internet**. |
-
-#### 3. Medios Guiados vs. No Guiados (La Infraestructura Invisible)
-* **Medios Guiados (Por cable):**
-  * *Cable de Par Trenzado (UTP - Conector RJ-45):* El cable de red clásico de las escuelas. Ventaja: económico y fácil de reparar. Limitación: alcance máximo de 100 metros sin repetidor.
-  * *Fibra Óptica:* Hilos de vidrio por donde viaja la información mediante pulsos de luz láser. Ventaja: velocidades altísimas y total inmunidad a tormentas eléctricas.
-* **Medios No Guiados (Inalámbricos):**
-  * *WiFi:* Ondas de radiofrecuencia de corto alcance.
-  * *Satelital:* Microondas enviadas a satélites geoestacionarios para zonas rurales sin tendido de cables.
-* **Pregunta de análisis:** ¿Por qué cuando hay tormenta eléctrica el WiFi de tu casa puede sufrir microcortes o interferencias, mientras que una conexión de fibra óptica subterránea permanece estable?  
-  _________________________________________________________________________________________
+### BLOQUE 1 · Disparador Inicial (15 min)
+Imaginá una oficina con **15 computadoras aisladas** (sin cables de red ni Wi-Fi) y **una sola impresora**:
+1. ¿Cómo tendrían que hacer los 15 empleados para imprimir sus documentos?
+2. Mencioná **3 ventajas concretas** que ganan esas computadoras al conectarse en red.
 
 ---
 
-### EXPANSIÓN DIGITAL / LABORATORIO
-* Inspeccioná los conectores y cables del laboratorio o de tu casa:
-  * Identificá un cable UTP y observá los 8 cables trenzados de colores dentro de la ficha transparente RJ-45.
-  * Observá la parte trasera del módem/router escolar y ubicá los puertos LAN (amarillos) y el puerto WAN/Internet (azul o conector de fibra).
+### BLOQUE 2 · Práctica Guiada en Carpeta (45 min)
+
+#### 1. Escalas Geográficas de Red (PAN, LAN, MAN, WAN)
+Completá la tabla ubicando el alcance y agregando un ejemplo propio de tu vida cotidiana en José C. Paz:
+
+| Sigla | Nombre completo | Alcance físico aproximado | Ejemplo concreto |
+| :---: | :--- | :--- | :--- |
+| **PAN** | Personal Area Network | 1 a 10 metros | |
+| **LAN** | Local Area Network | Un aula, casa o edificio | |
+| **MAN** | Metropolitan Area Network | Una ciudad o municipio | |
+| **WAN** | Wide Area Network | Países y continentes | |
+
+#### 2. Comparativa de Medios de Transmisión (Guiados vs. No Guiados)
+Completá con **UTP (Par trenzado)**, **Fibra Óptica**, **Wi-Fi**, **Bluetooth** o **Satelital**:
+* `[ _____________ ]` Hilos de vidrio por donde viajan **pulsos de luz**; inmune a interferencias eléctricas.
+* `[ _____________ ]` Cable de red escolar clásico con conector **RJ-45** (alcance máximo 100 metros).
+* `[ _____________ ]` Medio inalámbrico de corto alcance (hasta 10 m) para auriculares y parlantes.
+* `[ _____________ ]` Ideal para llevar conectividad a zonas rurales donde no llegan cables.
+* `[ _____________ ]` Ondas de radio en hogares y escuelas; puede debilitarse con paredes gruesas.
 
 ---
 
-## FICHA DE ACTIVIDADES N° 9 | Topologías de Red y Pautas de Convivencia Digital
-* **Módulo 2:** Alfabetización en Redes Digitales de Información | **Clase:** 9
-* **Objetivo:** Analizar las topologías físicas de red (Bus, Anillo, Estrella, Malla) comparando ventajas y tolerancias a fallos, y reflexionar sobre las normas de convivencia en redes compartidas.
+### BLOQUE 3 · Desafío Grupal: Diagnóstico de Conectividad (45 min)
+En parejas, resuelvan estos **3 problemas técnicos reales** justificando qué medio y qué tipo de red elegirían:
+
+1. **Caso 1 (Sala de informática EES N° 33):** Hay que conectar 25 computadoras fijas en un mismo salón con conexión estable y bajo presupuesto. ¿Qué tipo de red (PAN/LAN/MAN/WAN) y qué medio de transmisión recomiendan?
+2. **Caso 2 (Tormenta eléctrica):** ¿Por qué durante una tormenta intensa el Wi-Fi o la señal satelital pueden sufrir microcortes mientras una conexión de **fibra óptica** subterránea se mantiene estable?
+3. **Caso 3 (Mapa conceptual):** Dibujen en carpeta un mapa conceptual que una *Red Informática → Alcances (PAN/LAN/MAN/WAN) → Medios (Guiados / No guiados)*.
 
 ---
 
-### ACTIVIDAD DESENCHUFADA (En Carpeta)
+### BLOQUE 4 · Ticket de Salida / Cierre (15 min)
+1. ¿Por qué es falso decir que *"el Wi-Fi y Internet son exactamente lo mismo"*?
+2. ¿Qué conector físico lleva el cable de red UTP que se enchufa en la computadora o en el router?
 
-#### 1. Esquema Gráfico de Topologías
-Dibujá y completá el funcionamiento de cada topología de red:
+---
+
+### EXPANSIÓN DIGITAL (Vía B) Y PRÁCTICA INTERACTIVA
+* **Laboratorio:** Inspeccioná un cable UTP (ficha RJ-45) y ejecutá `ipconfig` (Windows) o `ip a` (Huayra Linux) en consola para ver tus adaptadores de red.
+* **En la plataforma:** Practicá conceptos de redes en **Actividades Interactivas → Módulo 2: Autoevaluación**.
+
+---
+
+## FICHA DE ACTIVIDADES N° 9 | Topologías de Red y Convivencia en Entornos Digitales
+* **Módulo 2:** Alfabetización en Redes Digitales de Información | **Clase:** 9 | **Duración:** 120 min
+* **Efeméride Obligatoria PBA:** **Semana de la Convivencia Escolar**
+* **Objetivo:** Analizar ventajas y tolerancia a fallas de las topologías de red (Bus, Anillo, Estrella, Malla) y construir colectivamente pautas de convivencia escolar para grupos y redes compartidas.
+
+---
+
+### BLOQUE 1 · Disparador Inicial: La Red Humana en el Aula (15 min)
+Después de formar un círculo tomados de las manos en el aula y simular que se "corta un cable":
+1. ¿Qué pasó con la circulación del mensaje cuando se rompió un solo enlace en el círculo?
+2. ¿Qué cambió cuando todos nos conectamos a un único "Switch central" en el medio del aula?
+
+---
+
+### BLOQUE 2 · Práctica Guiada en Carpeta (45 min)
+
+#### 1. Diagramas de Topologías de Red
+Copiá los esquemas en tu carpeta y agregá el dibujo de la **Topología en Malla**:
 
 ```
 TOPOLOGÍA EN BUS           TOPOLOGÍA EN ESTRELLA          TOPOLOGÍA EN ANILLO
 [PC]  [PC]  [PC]                 [PC]    [PC]                  [PC] ---> [PC]
  |     |     |                     \      /                     ^         |
-============== (Cable central)      [SWITCH]                    |         v
+============== (Troncal)           [SWITCH]                     |         v
  |     |     |                     /      \                    [PC] <--- [PC]
 [PC]  [PC]  [PC]                 [PC]    [PC]
 ```
 
 #### 2. Análisis de Fallos y Resiliencia
-Analizá qué ocurre en cada caso ante un problema técnico:
-* **Caso 1 (En red en Bus):** Si un estudiante tropieza con el cable central (*Backbone*) y lo corta a la mitad:  
-  * *¿Qué pasa con la comunicación de toda la red?*  
-    _________________________________________________________________________________________
-* **Caso 2 (En red en Estrella):** Si se rompe el cable de una sola computadora conectada al switch central:  
-  * *¿El resto de las computadoras del aula pueden seguir navegando y compartiendo archivos? Justificá.*  
-    _________________________________________________________________________________________
-* **Caso 3 (En red en Malla - como Internet):** Cada nodo está conectado con varios otros nodos simultáneamente.  
-  * *Si se corta una autopista de datos submarina, ¿por qué Internet no se cae por completo en todo el país?*  
-    _________________________________________________________________________________________
-
-#### 3. Convivencia en Redes: El Ancho de Banda es un Recurso Común
-* En la escuela, el ancho de banda del WiFi es compartido por cientos de celulares y netbooks.
-* Si un estudiante se pone a descargar un juego pesado de 15 GB o a reproducir videos en 4K durante la clase:
-  * ¿Cómo impacta esa acción individual en los compañeros que necesitan abrir un documento educativo?
-  * Proponé 2 normas comunitarias para cuidar la red escolar entre todos.  
-    1. ______________________________________________________________________________________  
-    2. ______________________________________________________________________________________
+Respondé qué ocurre en cada escenario técnico:
+* **Escenario 1 (Red en Bus):** Un estudiante tropieza y corta el cable troncal central. *¿Qué pasa con el resto de las computadoras?*  
+  _________________________________________________________________________________________
+* **Escenario 2 (Red en Estrella):** Se rompe el cable de la PC N° 4 conectada al switch. *¿Siguen trabajando las demás PCs? ¿Qué pasaría si en cambio se desenchufa el switch central?*  
+  _________________________________________________________________________________________
+* **Escenario 3 (Red en Malla — Internet):** Se corta un cable submarino de fibra óptica. *¿Por qué el país no queda completamente desconectado?*  
+  _________________________________________________________________________________________
 
 ---
 
-### EXPANSIÓN DIGITAL / LABORATORIO
-* Diseñá en el pizarrón o con la herramienta digital **LibreOffice Draw** el plano de la red del laboratorio de informática de la EES N° 33, indicando la ubicación del router, el switch y las computadoras en topología estrella.
+### BLOQUE 3 · Desafío Grupal: Semana de la Convivencia Digital (45 min)
+En grupos de 4, trasladen la idea de **red y nodos** a los espacios digitales cotidianos del curso:
+
+1. **El ancho de banda como recurso común:** Si en la escuela alguien usa el Wi-Fi compartido para descargar un juego de 15 GB mientras sus compañeros intentan abrir una ficha de estudio, ¿qué problema genera?
+2. **Nodos humanos en WhatsApp:** ¿Qué pasa en un grupo del curso cuando un compañero ("nodo") es agredido, burlado o excluido?
+3. **Decálogo de Convivencia Digital de 4° 1°:** Redacten **5 normas concretas y respetuosas** para los grupos de mensajería y el uso de la red escolar, para unificar luego en un afiche del aula.
 
 ---
 
-## FICHA DE ACTIVIDADES N° 10 | Modelos de Red: Cliente-Servidor, Redes P2P y Cloud Computing
-* **Módulo 2:** Alfabetización en Redes Digitales de Información | **Clase:** 10
-* **Objetivo:** Comparar la arquitectura centralizada Cliente-Servidor con las redes descentralizadas entre pares (P2P), y analizar el modelo de la "nube" (*Cloud Computing*).
+### BLOQUE 4 · Ticket de Salida / Cierre (15 min)
+1. ¿Qué topología conviene instalar en una sala de informática escolar y por qué?
+2. Escribí el compromiso personal del Decálogo que considerás más importante sostener todo el año.
 
 ---
 
-### ACTIVIDAD DESENCHUFADA (En Carpeta)
+### EXPANSIÓN DIGITAL (Vía B) Y PRÁCTICA INTERACTIVA
+* **Laboratorio:** Dibujá en **LibreOffice Draw** el plano de la sala de informática en topología estrella.
+* **En la plataforma:** Probá cortar cables y ver rutas en **Actividades Interactivas → Módulo 2: Simulador de topologías de red**.
 
-#### 1. Cuadro Comparativo: Cliente-Servidor vs. P2P (Peer-to-Peer)
-Completá el cuadro comparativo a partir de las analogías trabajadas en clase:
+---
 
-| Dimensión | Modelo Cliente-Servidor (ej: Web, Gmail, Instagram) | Redes P2P entre Pares (ej: BitTorrent, Blockchain) |
+## FICHA DE ACTIVIDADES N° 10 | Modelos de Red: Cliente-Servidor, P2P y Cloud Computing
+* **Módulo 2:** Alfabetización en Redes Digitales de Información | **Clase:** 10 | **Duración:** 120 min
+* **Objetivo:** Diferenciar el modelo centralizado Cliente-Servidor del modelo distribuido Peer-to-Peer (P2P), desmitificar el concepto de "La Nube" (*Cloud Computing*) y distinguir Intranet, Extranet e Internet.
+
+---
+
+### BLOQUE 1 · Disparador Inicial (15 min)
+> *“Cuando subís una foto a Instagram o guardás un trabajo práctico en Google Drive, ¿existe realmente una ‘nube’ flotando en el cielo donde quedan los archivos?”*
+
+Escribí tu hipótesis inicial en 2 renglones y comparala con la frase: *“No existe la nube; es simplemente la computadora de otra persona conectada a Internet.”*
+
+---
+
+### BLOQUE 2 · Práctica Guiada en Carpeta (45 min)
+
+#### 1. Cuadro Comparativo: Cliente-Servidor vs. Peer-to-Peer (P2P)
+Completá las diferencias clave después del juego de roles en clase:
+
+| Dimensión | Modelo Cliente-Servidor *(Web, Gmail, Instagram)* | Redes P2P *(BitTorrent, redes distribuidas)* |
 | :--- | :--- | :--- |
-| **Jerarquía** | Asimétrica: hay un servidor central que tiene los datos y clientes que los piden. | Simétrica y horizontal: todos los nodos son a la vez clientes y servidores. |
-| **Punto central de falla** | Si se cae el servidor central, ningún cliente puede acceder al servicio. | No hay servidor central: si un nodo se desconecta, la red sigue funcionando. |
-| **Velocidad al sumar usuarios** | Si millones entran al mismo tiempo, el servidor se satura o colapsa. | Cuantos más usuarios comparten un archivo, más rápida y distribuida es la descarga. |
+| **¿Quién tiene los datos?** | | |
+| **¿Qué pasa si cae un nodo central?** | | |
+| **¿Qué pasa si se conectan millones a la vez?** | | |
 
-#### 2. Desmitificando "La Nube" (*Cloud Computing*)
-Leé la siguiente frase célebre de los defensores del software libre:
-> *"No existe la nube; simplemente es la computadora de otra persona conectada a Internet."*
-
-* **A.** Cuando subís fotos a Google Drive o escuchás música en Spotify, ¿dónde están guardados físicamente esos archivos?  
-  _________________________________________________________________________________________
-* **B.** ¿Cuáles son las ventajas de la nube (ej: acceder desde cualquier lugar sin pendrive) y qué riesgos implica para la **privacidad y soberanía de nuestros datos**?  
-  _________________________________________________________________________________________
-
-#### 3. Intranet vs. Extranet vs. Internet
-* **Intranet:** Red privada interna a la que solo acceden los miembros de una organización (ej: el sistema interno de secretaría escolar de la escuela).
-* **Extranet:** Red privada que permite el acceso controlado a usuarios externos autorizados (ej: portal para que las familias vean boletines de notas).
-* **Internet:** La red pública global de alcance planetario.
-* Escribí un ejemplo de uso para cada una en el ámbito de una escuela secundaria bonaerense.
+#### 2. Intranet, Extranet e Internet en la Escuela
+Escribí un ejemplo concreto en la EES N° 33 para cada tipo de red:
+* **Intranet** *(red privada interna solo para personal/aula)*: ______________________________
+* **Extranet** *(acceso externo controlado para familias/estudiantes)*: _____________________
+* **Internet** *(red pública global)*: ______________________________________________________
 
 ---
 
-### EXPANSIÓN DIGITAL / LABORATORIO
-* En la computadora o celular, abrí el navegador y entrá a un servicio de almacenamiento en la nube (Google Drive / OneDrive / Nextcloud).
-* Subí un archivo de texto y compartilo mediante un enlace configurado con permisos de **"Solo lectura"** y luego con permisos de **"Editor"**.
-* Explicá la diferencia entre enviar un archivo adjunto por correo (crear una copia estática) y compartir un enlace a la nube (editar el mismo archivo en tiempo real).
+### BLOQUE 3 · Desafío Grupal: Radiografía Física de "La Nube" (45 min)
+En parejas o tríos, investiguen en el Módulo 2 del Manual y redacten un texto argumentativo breve (**8 a 10 renglones**) respondiendo estas tres preguntas:
+
+1. **Infraestructura real:** ¿Qué son los *data centers* (centros de datos) y qué rol cumplen los cables submarinos que ingresan por **Las Toninas (PBA)**?
+2. **Beneficios concretos:** Mencioná 2 ventajas claras de trabajar en la nube para estudiantes y docentes.
+3. **Riesgos y soberanía:** ¿Qué pasa si perdés la contraseña, se corta Internet o la empresa que guarda tus archivos cambia sus condiciones o cierra el servicio?
 
 ---
 
-## FICHA DE ACTIVIDADES N° 11 | El Protocolo TCP/IP y el Viaje de un Mensaje en Internet
-* **Módulo 2:** Alfabetización en Redes Digitales de Información | **Clase:** 11
-* **Objetivo:** Comprender cómo viaja la información en Internet mediante la conmutación de paquetes, el rol del protocolo TCP/IP, las direcciones IP y el sistema de nombres de dominio (DNS).
+### BLOQUE 4 · Ticket de Salida / Cierre (15 min)
+1. Si todos los estudiantes de una escuela intentan entrar al mismo segundo a una página web y el sitio "se cae", ¿qué modelo de red está saturado?
+2. ¿Cuál es la diferencia práctica entre mandar un archivo adjunto por mail y compartir un enlace en la nube?
 
 ---
 
-### ACTIVIDAD DESENCHUFADA (En Carpeta)
-
-#### 1. ¿Cómo Viaja un Mensaje en Internet? (La Carta Fragmentada)
-Imaginá que querés enviar una foto de $10\text{ MB}$ por WhatsApp desde José C. Paz a un familiar en Mar del Plata. Internet **no** envía un bloque sólido de 10 MB entero por el cable, sino que lo divide en miles de pequeños **paquetes de datos**.
-
-**Estructura de un Paquete de Datos:**
-Cada paquete lleva una "etiqueta" o cabecera que contiene:
-* `IP de Origen:` Quién lo manda (ej: `192.168.1.15`).
-* `IP de Destino:` A quién va dirigido (ej: `181.45.22.90`).
-* `Número de secuencia:` Paquete 1 de 500, Paquete 2 de 500, etc.
-* `Carga útil (Payload):` El pedacito de foto codificado en binario.
-* `Verificación de errores (Checksum):` Código para comprobar que no se rompió en el camino.
-
-**El Rol del Protocolo TCP/IP:**
-* **IP (Internet Protocol):** Se encarga de poner las direcciones y de que los enrutadores (*routers*) dirijan los paquetes por los caminos más rápidos de la red (incluso si toman rutas distintas).
-* **TCP (Transmission Control Protocol):** Se encarga de partir el archivo al salir, verificar que hayan llegado todos los paquetes sin errores en destino y reordenarlos en el orden exacto. Si falta un paquete, pide que se reenvíe.
-
-#### 2. Cuestionario de Aplicación
-* **A.** ¿Qué ventajas tiene dividir un archivo en paquetes pequeños en lugar de transmitirlo como un bloque continuo? (Pensá en qué pasaría si hay una interferencia en el cable en el 99% de la descarga).  
-  _________________________________________________________________________________________
-* **B.** ¿Qué es una **Dirección IP** y por qué cada dispositivo conectado a una red necesita tener una asignada?  
-  _________________________________________________________________________________________
-* **C.** ¿Qué función cumple el servidor **DNS (Domain Name System)** cuando en el navegador escribís `www.abc.gob.ar` en lugar de una seguidilla de números como `186.33.221.14`?  
-  _________________________________________________________________________________________
+### EXPANSIÓN DIGITAL (Vía B) Y PRÁCTICA INTERACTIVA
+* **Laboratorio:** Subí un archivo de prueba a Drive/Nextcloud y compará compartirlo con permiso **"Solo lectura"** frente a **"Editor"**.
+* **En la plataforma:** Repasá modelos de red en **Actividades Interactivas → Módulo 2: Autoevaluación**.
 
 ---
 
-### EXPANSIÓN DIGITAL / LABORATORIO
-* En una computadora con Windows o Huayra Linux, abrí la consola de comandos (**cmd** o **Terminal**).
-* Escribí `ping www.google.com.ar` y presioná Enter:
-  * Observá la dirección IP que te responde. Anotala: ____________________
-  * Observá el tiempo de respuesta (latencia en milisegundos): ________ ms
-* Escribí `traceroute www.google.com.ar` (o `tracert` en Windows) y observá todos los "saltos" (routers intermedios) que atraviesa tu señal hasta llegar al destino.
+## FICHA DE ACTIVIDADES N° 11 | Protocolo TCP/IP y el Viaje de un Mensaje en Internet
+* **Módulo 2:** Alfabetización en Redes Digitales de Información | **Clase:** 11 | **Duración:** 120 min
+* **Objetivo:** Comprender la conmutación de paquetes, el funcionamiento conjunto del protocolo TCP/IP, el enrutamiento mediante *routers* y el rol traductor del sistema DNS.
 
 ---
 
-## FICHA DE ACTIVIDADES N° 12 | Integración y Repaso General del 1° Trimestre
-* **Módulos 1 y 2:** Alfabetización Informática y Redes Digitales | **Clase:** 12
-* **Objetivo:** Integrar y afianzar los conceptos fundamentales del 1° Trimestre (hardware, Von Neumann, binario, unidades de medida, software libre, topologías y TCP/IP) para la Evaluación Integradora N° 1 y el informe RITE 1.
+### BLOQUE 1 · Disparador Inicial (15 min)
+> *“Querés mandar una novela de 100 páginas por correo postal, pero el buzón solo acepta sobres finitos de 1 página. ¿Cómo hacés para enviarla entera y asegurarte de que quien la recibe pueda armarla en el orden exacto sin perder ninguna hoja?”*
+
+Anotá tu estrategia en 3 pasos antes de conocer cómo lo resuelve Internet.
 
 ---
 
-### ACTIVIDAD DESENCHUFADA (En Carpeta - Guía de Estudio RITE)
+### BLOQUE 2 · Práctica Guiada en Carpeta (45 min)
 
-#### 1. Mapa Conceptual Integrador de Informática y Computación
-Completá los casilleros en blanco para reconstruir el sistema computacional:
+#### 1. Anatomía de un Paquete de Datos
+Al enviar una foto de $10\text{ MB}$, Internet la divide en miles de **paquetes**. Completá qué función cumple cada campo de la etiqueta del paquete:
+* **IP de Origen** (ej. `192.168.1.15`): ____________________________________________________
+* **IP de Destino** (ej. `181.45.22.90`): ___________________________________________________
+* **Número de secuencia** (ej. `Paquete 2 de 4`): ___________________________________________
+* **Carga útil (*Payload*)**: _______________________________________________________________
+* **Verificación de errores (*Checksum*)**: _________________________________________________
+
+#### 2. ¿Quién Hace Qué? (IP vs. TCP vs. Router vs. DNS)
+Uní cada concepto escribiendo la sigla correspondiente (`IP`, `TCP`, `Router`, `DNS`):
+* `[ ________ ]` Traduce un nombre legible (`abc.gob.ar`) a una dirección numérica.
+* `[ ________ ]` Divide el archivo en paquetes, reordena al llegar y pide reenvío si se pierde uno.
+* `[ ________ ]` Asigna la dirección única de origen y destino a cada paquete en la red.
+* `[ ________ ]` Lee el destino de cada paquete y decide por qué ruta menos congestionada enviarlo.
+
+---
+
+### BLOQUE 3 · Desafío de Taller: Simulación de Paquetes en el Aula (Sadosky Unplugged) (45 min)
+En grupos de 6 (1 Emisor, 1 Receptor y 4 *Routers* ubicados en esquinas del aula), dividan una frase de 4 palabras en **4 sobres/tarjetas numeradas** con IP origen, IP destino y número de secuencia:
+1. Envíen los 4 paquetes por caminos distintos entre los routers (simulen que el paquete `2/4` se "pierde" en un router congestionado).
+2. El Receptor debe detectar qué paquete falta, solicitar su **reenvío (protocolo TCP)** y reconstruir el mensaje final.
+3. **Registro en carpeta:** Dibujen el recorrido de los 4 paquetes y respondan: *¿Por qué dividir archivos en paquetes pequeños es mucho más eficiente que enviar un archivo entero sin cortar?*
+
+---
+
+### BLOQUE 4 · Ticket de Salida / Cierre (15 min)
+1. ¿Qué diferencia existe entre una **IP privada** (dentro de tu casa) y una **IP pública** (hacia Internet)?
+2. ¿Qué pasaría si escribieras `www.abc.gob.ar` pero el servidor **DNS** estuviera caído?
+
+---
+
+### EXPANSIÓN DIGITAL (Vía B) Y PRÁCTICA INTERACTIVA
+* **Laboratorio:** Abrí la terminal (`cmd` o Terminal Linux) y ejecutá `ping www.google.com.ar` y `tracert` / `traceroute` para ver la IP real, la latencia (ms) y los saltos de routers.
+* **En la plataforma:** Simulá pérdida y retransmisión en **Actividades Interactivas → Módulo 2: Viaje de un mensaje**.
+
+---
+
+## FICHA DE ACTIVIDADES N° 12 | Integración, Repaso y Cierre del 1° Trimestre (RITE 1)
+* **Módulos 1 y 2:** Alfabetización Informática y Redes Digitales | **Clase:** 12 | **Duración:** 120 min
+* **Objetivo:** Integrar y consolidar todos los saberes prioritarios del 1° Trimestre (Von Neumann, binario, unidades de medida, software libre, topologías y TCP/IP) para la Evaluación Integradora N° 1 y el balance RITE 1.
+
+---
+
+### BLOQUE 1 · Disparador Inicial: Autochequeo Rápido (15 min)
+Marcá con una cruz qué temas del 1° Trimestre sentís **dominados (✓)** y cuáles necesitás **repasar hoy (?)**:
+* `[ ]` Dato vs. Información vs. Conocimiento · `[ ]` Modelo Von Neumann (CPU/RAM/ROM)
+* `[ ]` Unidades de almacenamiento (KB/MB/GB/TB) · `[ ]` Sistema binario y código ASCII
+* `[ ]` Software Libre (4 libertades / Huayra) · `[ ]` Redes (PAN/LAN/MAN/WAN, Topologías y TCP/IP)
+
+---
+
+### BLOQUE 2 · Práctica Guiada en Carpeta: Mapa Integrador (35 min)
+Completá los espacios en blanco del esquema general del sistema computacional:
 
 ```
                           INFORMÁTICA
@@ -549,29 +691,32 @@ Completá los casilleros en blanco para reconstruir el sistema computacional:
 - ALU: ____     - ROM: _____      - Propietario: ___ - Navegadores
 ```
 
-#### 2. Batería de Problemas Rápidos de Examen
-* **Ejercicio A (Binario a Decimal):** Convertí el siguiente código binario de 5 bits a número decimal:  
-  `1 0 1 1 0` $\longrightarrow$ ($16 \times 1 + 8 \times 0 + 4 \times 1 + 2 \times 1 + 1 \times 0$) = ________
-* **Ejercicio B (Cálculo de Almacenamiento):** Un examen en PDF pesa $512\text{ KB}$.  
-  ¿Cuántos exámenes completos en PDF entran en un pendrive de $2\text{ GB}$?  
-  *Pistas:* $2\text{ GB} = 2.048\text{ MB} = 2.097.152\text{ KB}$.  
-  *Cálculo:* _____________________________________________________________________________
-* **Ejercicio C (Redes y Protocolos):** Explicá con tus palabras qué diferencia hay entre una red en **Estrella** y una red en **Bus**, y por qué en la escuela se utiliza la topología estrella con switches.  
-  _________________________________________________________________________________________
-  _________________________________________________________________________________________
-* **Ejercicio D (Software Libre):** Mencioná las 4 libertades esenciales del Software Libre y por qué usar Huayra Linux promueve la soberanía educativa.  
-  _________________________________________________________________________________________
+---
 
-#### 3. Autoevaluación de Trayectoria Educativa (RITE)
-Marcá con una cruz según tu propio balance del trimestre:
-* `[ ]` **TEA (Avanzada):** Entiendo los temas, tengo la carpeta al día y puedo explicar cómo funciona una computadora y una red.
-* `[ ]` **TEP (En Proceso):** Hay temas que me cuestan (como binario o unidades de medida) y necesito repasar las fichas.
-* `[ ]` **TED (Discontinua):** Tengo actividades incompletas y debo intensificar saberes antes del cierre.
+### BLOQUE 3 · Desafío de Integración: Batería Tipo Examen (55 min)
+Resolvé estos 5 ejercicios en carpeta sin consultar el celular (podés apoyarte en el Manual del Estudiante):
+
+1. **Binario ↔ Decimal:**
+   * Convertí `1 0 1 1 0` a decimal: ($16\times1 + 8\times0 + 4\times1 + 2\times1 + 1\times0$) = ________
+   * Convertí el número **19** a binario de 5 bits: `_ _ _ _ _`
+2. **Cálculo de Almacenamiento:** Un cuadernillo en PDF pesa **$512\text{ KB}$**. ¿Cuántos cuadernillos completos entran en un pendrive de **$2\text{ GB}$** teóricos? *(Pista: $2\text{ GB} = 2.048\text{ MB} = 2.097.152\text{ KB}$).*  
+   *Cálculo:* _____________________________________________________________________________
+3. **Arquitectura Von Neumann:** Explicá qué ocurre en la **RAM**, la **CPU** y el **SSD** desde que hacés doble clic en un procesador de texto hasta que guardás el archivo y apagás la computadora.
+4. **Software Libre:** Enumerá las **4 libertades del Software Libre** y explicá por qué la escuela pública utiliza **Huayra Linux**.
+5. **Redes y TCP/IP:** Explicá por qué una sala escolar usa **topología estrella** (y no bus), y qué hace **TCP** si un paquete se pierde durante el envío de una foto.
 
 ---
 
-### EXPANSIÓN DIGITAL / LABORATORIO
-* Revisión integral de la carpeta de trabajo y verificación de que las 12 fichas del 1° Trimestre estén firmadas y visadas por el docente para la acreditación formal.
+### BLOQUE 4 · Balance de Trayectoria RITE 1 y Visado de Carpetas (15 min)
+Marcá con sinceridad tu balance del 1° Trimestre y entregá la carpeta completa (Fichas 1 a 12) para visado:
+* `[ ]` **TEA (Avanzada):** Comprendo los temas, tengo la carpeta completa y puedo resolver los ejercicios con autonomía.
+* `[ ]` **TEP (En Proceso):** Necesito reforzar algún tema puntual (anotar cuál: _______________________).
+* `[ ]` **TED (Discontinua):** Tengo fichas adeudadas y debo acordar un plan de intensificación.
+
+---
+
+### EXPANSIÓN DIGITAL (Vía B) Y PRÁCTICA INTERACTIVA
+* **En la plataforma:** Practicá antes o después de la evaluación con **Actividades Interactivas → Autoevaluación del Módulo 1** y **Autoevaluación del Módulo 2**.
 
 ---
 

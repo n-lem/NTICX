@@ -5,41 +5,54 @@
 ---
 
 ## FICHA DE ACTIVIDADES N° 3 | Datos, Información y la Construcción de la Memoria Colectiva
-* **Módulo 1:** Alfabetización Informática-Computacional | **Clase:** 3
-* **Efeméride PBA:** Semana de la Memoria por la Verdad y la Justicia (24 de Marzo)
-* **Objetivo:** Diferenciar ontológica y computacionalmente dato, información y conocimiento, analizando el rol de las bases de datos y la digitalización en la preservación de la memoria histórica.
+* **Módulo 1:** Alfabetización Informática-Computacional | **Clase:** 3 | **Duración:** 120 min
+* **Efeméride Obligatoria PBA:** **Semana de la Memoria por la Verdad y la Justicia (24 de Marzo)**
+* **Objetivo:** Diferenciar dato, información y conocimiento en computación y en la vida social, analizando el rol de las bases de datos y la digitalización en la preservación de la memoria histórica y el derecho a la identidad.
 
 ---
 
-### ACTIVIDAD DESENCHUFADA (En Carpeta)
+### BLOQUE 1 · Disparador Inicial (15 min)
+Mirá estos cinco elementos sueltos escritos en el pizarrón: `1976` · `30.000` · `16/09` · `A+` · `137`.
+1. Así sueltos, sin título ni contexto, ¿podemos saber con certeza qué representan?
+2. ¿Qué les falta a esos elementos para transformarse en **información comprensible**?
 
-#### 1. Datos vs. Información: De los Sentidos a la Computadora
-Leé la siguiente comparación:
-> *En el cuerpo humano, los sentidos captan estímulos aislados (un sonido agudo, un olor a quemado, una luz roja). Esos estímulos son **datos** brutos. Cuando el cerebro los procesa y contextualiza, se convierten en **información** ("hay un incendio cerca"), lo que permite tomar una decisión o generar **conocimiento** ("debo evacuar"). En informática ocurre lo mismo: los datos son símbolos sin significado propio; la información es el dato procesado con sentido.*
+---
 
-Analizá la siguiente tabla con datos desordenados y respondé:
+### BLOQUE 2 · Práctica Guiada en Carpeta (45 min)
 
-| Registro | Campo A | Campo B | Campo C | Campo D |
+#### 1. De los Sentidos a la Computadora: Dato → Proceso → Información → Conocimiento
+> *Los sentidos captan estímulos aislados (olor a quemado, sonido agudo, luz roja): son **datos**. Al procesarlos en contexto obtenemos **información** ("hay un incendio"), que nos permite decidir y actuar con **conocimiento** ("debo evacuar"). En informática ocurre lo mismo: el dato es un símbolo aislado; la información es el dato organizado con sentido.*
+
+Analizá esta matriz informativa y respondé:
+
+| Registro | Fecha / Cifra | Lugar | Sujeto / Evento | Significado histórico |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | 16/09/1976 | La Plata | Estudiantes secundarios | Noche de los Lápices |
-| 2 | 30.000 | Argentina | 1976 - 1983 | Detenidos Desaparecidos |
-| 3 | 24/03/1976 | Buenos Aires | Golpe Cívico-Militar | Día Nacional de la Memoria |
+| 1 | 16/09/1976 | La Plata | Estudiantes secundarios | La Noche de los Lápices (nombre de nuestra escuela) |
+| 2 | 24/03/1976 | Argentina | Golpe cívico-militar | Día Nacional de la Memoria por la Verdad y la Justicia |
+| 3 | 1987 | Argentina | Creación del BNDG | Banco Nacional de Datos Genéticos (Ley 23.511) |
 
-* **A.** ¿Qué son los elementos aislados como `16/09/1976` o `30.000`? ¿Tienen significado completo por sí solos?  
+* **A.** ¿Qué diferencia existe entre un **dato** (ej. `16/09/1976`) y un **registro de información** completo?  
   _________________________________________________________________________________________
-* **B.** ¿Cuándo y cómo esos elementos se transforman en **información comprensible**?  
-  _________________________________________________________________________________________
-* **C.** ¿Qué diferencia hay entre **almacenar datos** (ej: guardar un archivo en un disco) y **construir conocimiento** (ej: comprender el valor de los derechos humanos y la democracia)?  
-  _________________________________________________________________________________________
-
-#### 2. La Digitalización y la Preservación de la Memoria
-* Durante la última dictadura cívico-militar en Argentina se quemaron libros, se destruyeron prontuarios y se falsificaron identidades de recién nacidos.
-* ¿De qué manera la informática actual, las **bases de datos genéticas** (como el Banco Nacional de Datos Genéticos - BNDG) y la **digitalización de archivos históricos** permitieron a las Abuelas de Plaza de Mayo restituir la identidad de más de 130 nietos apropiados?  
-  _________________________________________________________________________________________
+* **B.** ¿Qué diferencia hay entre **almacenar datos** en un disco rígido y **construir conocimiento** como comunidad?  
   _________________________________________________________________________________________
 
 ---
 
-### EXPANSIÓN DIGITAL / LABORATORIO
-* Accedé desde el navegador escolar o personal al sitio del **Archivo Nacional de la Memoria** o a la base digital de la **Comisión Provincial por la Memoria (CPM)**.
-* Identificá cómo está estructurada la ficha de búsqueda (campos de búsqueda: nombre, fecha, lugar, organismo). Explicá por qué una base de datos digital organizada es más eficiente y segura que un fichero de papel para preservar la historia de un pueblo.
+### BLOQUE 3 · Desafío Grupal: Bases de Datos, BNDG y Derecho a la Identidad (45 min)
+En grupos de 3 o 4, analicen cómo durante la última dictadura se quemaron libros, se destruyeron legajos y se falsificaron identidades de recién nacidos, y respondan en carpeta:
+
+1. **Ordenamiento de archivo:** Diseñen la estructura de una **ficha de base de datos histórica** (definiendo al menos 5 campos: *Nombre, Fecha, Lugar, Documento/Testimonio, Estado de verificación*) para preservar la memoria de la comunidad escolar de la EES N° 33.
+2. **El caso del Banco Nacional de Datos Genéticos (BNDG):** Expliquen en 4 renglones cómo el procesamiento sistemático de datos biológicos y archivos digitalizados permitió a las Abuelas de Plaza de Mayo restituir la identidad de más de 130 nietos apropiados.
+3. **Reflexión colectiva:** Comenten la frase *"El dato se procesa; la información otorga sentido; la memoria garantiza derechos."*
+
+---
+
+### BLOQUE 4 · Ticket de Salida / Cierre (15 min)
+1. Dibujá la pirámide **Dato → Información → Conocimiento** con un ejemplo cotidiano propio (del clima, del deporte o de la escuela).
+2. ¿Por qué digitalizar y respaldar archivos históricos en múltiples servidores protege la memoria frente a pérdidas o destrucción?
+
+---
+
+### EXPANSIÓN DIGITAL (Vía B) Y PRÁCTICA INTERACTIVA
+* **Laboratorio:** Explorá el portal **Memoria Abierta** o el **Archivo Nacional de la Memoria** observando qué campos de búsqueda utiliza su base de datos.
+* **En la plataforma:** Clasificá datos e información en **Actividades Interactivas → Módulo 1: Datos e información**.

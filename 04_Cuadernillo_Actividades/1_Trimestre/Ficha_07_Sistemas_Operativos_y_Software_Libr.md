@@ -4,44 +4,57 @@
 
 ---
 
-## FICHA DE ACTIVIDADES N° 7 | Sistemas Operativos: Propietario vs. Software Libre
-* **Módulo 1:** Alfabetización Informática-Computacional | **Clase:** 7
-* **Objetivo:** Comprender las funciones básicas de un Sistema Operativo, diferenciar software propietario de Software Libre (GNU/Linux - Huayra) y reflexionar sobre la soberanía tecnológica.
+## FICHA DE ACTIVIDADES N° 7 | Sistemas Operativos: Software Propietario vs. Software Libre
+* **Módulo 1:** Alfabetización Informática-Computacional | **Clase:** 7 | **Duración:** 120 min
+* **Objetivo:** Comprender las funciones esenciales de un Sistema Operativo, diferenciar software propietario de Software Libre (GNU/Linux - Huayra) y debatir sobre la soberanía tecnológica educativa.
 
 ---
 
-### ACTIVIDAD DESENCHUFADA (En Carpeta)
+### BLOQUE 1 · Disparador Inicial (15 min)
+> *“Imaginá que comprás un auto, pero el capó viene soldado con candado: no podés ver el motor, no podés llevarlo a tu mecánico de confianza ni compartir trucos de reparación con amigos porque la fábrica te lo prohíbe.”*
 
-#### 1. ¿Qué hace un Sistema Operativo?
-Completá el mapa conceptual indicando las 3 funciones básicas de cualquier Sistema Operativo (Windows, GNU/Linux, Android, iOS):
-* **A. Administrar el hardware:** (gestionar procesador, memoria RAM, discos y periféricos).
-* **B. Brindar la interfaz de usuario:** (permitir que la persona interactúe mediante ventanas, iconos o comandos).
-* **C. Gestionar el sistema de archivos:** (organizar carpetas, permisos y almacenamiento de datos).
-
-#### 2. Las Cuatro Libertades del Software Libre (Richard Stallman / FSF)
-Leé atentamente los principios del Software Libre y respondé:
-* **Libertad 0:** Libertad de usar el programa con cualquier propósito.
-* **Libertad 1:** Libertad de estudiar cómo funciona el programa y modificarlo para adaptarlo a tus necesidades.
-* **Libertad 2:** Libertad de distribuir copias para ayudar a la comunidad.
-* **Libertad 3:** Libertad de mejorar el programa y publicar esas mejoras para beneficio de todos.
-
-**Cuadro Comparativo:**
-
-| Característica | Software Propietario (ej: Windows, MS Office) | Software Libre (ej: GNU/Linux Huayra, LibreOffice) |
-| :--- | :--- | :--- |
-| **Acceso al código fuente** | Cerrado y secreto; prohibido modificarlo. | Abierto y accesible para auditoría y aprendizaje. |
-| **Costo y licencias** | Requiere pago de licencia por máquina o abono. | Gratuito para descargar, usar y compartir. |
-| **Soberanía del usuario** | La empresa puede decidir discontinuar el soporte o recopilar datos. | El usuario y la comunidad tienen control total sobre sus datos. |
-
-#### 3. Debate Situado: ¿Por qué Conectar Igualdad eligió Huayra Linux?
-* El Estado argentino desarrolló su propia distribución de software libre (**Huayra GNU/Linux**) para las netbooks escolares entregadas a estudiantes secundarios.
-* ¿Qué ventajas tiene para una escuela pública bonaerense usar un sistema operativo libre en lugar de depender de licencias comerciales extranjeras que vencen o exigen pagos en dólares?  
-  _________________________________________________________________________________________
-  _________________________________________________________________________________________
+1. ¿Sentirías que ese auto es realmente tuyo?
+2. ¿Sabías que con muchos programas comerciales que usamos todos los días pasa exactamente lo mismo?
 
 ---
 
-### EXPANSIÓN DIGITAL / LABORATORIO
-* En la netbook o PC del laboratorio, iniciá sesión en Huayra GNU/Linux (o explorá un entorno Linux/LibreOffice).
-* Abrí la terminal de comandos (*Terminal*) y escribí `uname -a`. Observá la información sobre el kernel libre.
-* Creá un documento en LibreOffice Writer y guardalo en formato estándar abierto `.odt` (OpenDocument Text) en lugar de `.docx`. Explicá por qué los formatos abiertos garantizan que tus archivos se puedan abrir en el futuro sin pagar licencias.
+### BLOQUE 2 · Práctica Guiada en Carpeta (45 min)
+
+#### 1. Las 3 Funciones Esenciales de un Sistema Operativo
+Completá con un ejemplo cotidiano cada función del Sistema Operativo (Windows, Huayra Linux, Android):
+* **Administrar el hardware** (CPU, RAM, disco, periféricos): _________________________________
+* **Brindar la interfaz de usuario** (ventanas, íconos, terminal): __________________________
+* **Gestionar el sistema de archivos** (carpetas, permisos, guardado): ______________________
+
+#### 2. Las 4 Libertades del Software Libre (Metáfora de la Receta de Cocina)
+Explicá cada libertad de Richard Stallman comparándola con compartir una receta de empanadas:
+* **Libertad 0 (Usar):** ____________________________________________________________________
+* **Libertad 1 (Estudiar y modificar el código):** __________________________________________
+* **Libertad 2 (Compartir copias):** ________________________________________________________
+* **Libertad 3 (Mejorar y publicar mejoras):** ______________________________________________
+
+#### 3. Cuadro Comparativo
+Completá con **Propietario (P)** o **Libre (L)** según corresponda:
+* `[ ___ ]` El código fuente es abierto y auditable por cualquiera (ej.: Huayra GNU/Linux, LibreOffice).
+* `[ ___ ]` Exige pagar licencia por máquina o suscripción mensual (ej.: Windows, MS Office).
+* `[ ___ ]` Garantiza soberanía tecnológica y permite estudiar cómo funciona por dentro.
+
+---
+
+### BLOQUE 3 · Desafío Grupal: Debate "¿Por qué Huayra Linux en la Escuela Pública?" (45 min)
+En grupos de 4, analicen el caso de una escuela secundaria bonaerense con **300 netbooks** que debe renovar su sistema operativo y suite de oficina:
+1. Calculen los costos y límites si eligieran software propietario con licencias pagas en dólares frente a **Huayra GNU/Linux + LibreOffice**.
+2. Redacten en carpeta un **breve informe argumentativo (6 a 8 renglones)** explicando 3 ventajas educativas, económicas y éticas del Software Libre y de los formatos abiertos (`.odt`, `.ods`).
+3. Preparen 1 argumento para el plenario de cierre.
+
+---
+
+### BLOQUE 4 · Ticket de Salida / Cierre (15 min)
+1. ¿Es lo mismo **"software gratuito"** (como Instagram o un juego con anuncios) que **"Software Libre"**? Explicá la diferencia.
+2. ¿Por qué guardar un trabajo escolar en formato abierto `.odt` protege tu archivo a futuro?
+
+---
+
+### EXPANSIÓN DIGITAL (Vía B) Y PRÁCTICA INTERACTIVA
+* **Laboratorio:** En Huayra Linux o consola, probá los comandos básicos `uname -a`, `ls`, `mkdir practica` y guardá un texto en `.odt` con LibreOffice Writer.
+* **En la plataforma:** Combiná hardware y software en **Actividades Interactivas → Módulo 1: Rompecabezas de la computadora**.

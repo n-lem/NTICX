@@ -4,41 +4,53 @@
 
 ---
 
-## FICHA DE ACTIVIDADES N° 10 | Modelos de Red: Cliente-Servidor, Redes P2P y Cloud Computing
-* **Módulo 2:** Alfabetización en Redes Digitales de Información | **Clase:** 10
-* **Objetivo:** Comparar la arquitectura centralizada Cliente-Servidor con las redes descentralizadas entre pares (P2P), y analizar el modelo de la "nube" (*Cloud Computing*).
+## FICHA DE ACTIVIDADES N° 10 | Modelos de Red: Cliente-Servidor, P2P y Cloud Computing
+* **Módulo 2:** Alfabetización en Redes Digitales de Información | **Clase:** 10 | **Duración:** 120 min
+* **Objetivo:** Diferenciar el modelo centralizado Cliente-Servidor del modelo distribuido Peer-to-Peer (P2P), desmitificar el concepto de "La Nube" (*Cloud Computing*) y distinguir Intranet, Extranet e Internet.
 
 ---
 
-### ACTIVIDAD DESENCHUFADA (En Carpeta)
+### BLOQUE 1 · Disparador Inicial (15 min)
+> *“Cuando subís una foto a Instagram o guardás un trabajo práctico en Google Drive, ¿existe realmente una ‘nube’ flotando en el cielo donde quedan los archivos?”*
 
-#### 1. Cuadro Comparativo: Cliente-Servidor vs. P2P (Peer-to-Peer)
-Completá el cuadro comparativo a partir de las analogías trabajadas en clase:
+Escribí tu hipótesis inicial en 2 renglones y comparala con la frase: *“No existe la nube; es simplemente la computadora de otra persona conectada a Internet.”*
 
-| Dimensión | Modelo Cliente-Servidor (ej: Web, Gmail, Instagram) | Redes P2P entre Pares (ej: BitTorrent, Blockchain) |
+---
+
+### BLOQUE 2 · Práctica Guiada en Carpeta (45 min)
+
+#### 1. Cuadro Comparativo: Cliente-Servidor vs. Peer-to-Peer (P2P)
+Completá las diferencias clave después del juego de roles en clase:
+
+| Dimensión | Modelo Cliente-Servidor *(Web, Gmail, Instagram)* | Redes P2P *(BitTorrent, redes distribuidas)* |
 | :--- | :--- | :--- |
-| **Jerarquía** | Asimétrica: hay un servidor central que tiene los datos y clientes que los piden. | Simétrica y horizontal: todos los nodos son a la vez clientes y servidores. |
-| **Punto central de falla** | Si se cae el servidor central, ningún cliente puede acceder al servicio. | No hay servidor central: si un nodo se desconecta, la red sigue funcionando. |
-| **Velocidad al sumar usuarios** | Si millones entran al mismo tiempo, el servidor se satura o colapsa. | Cuantos más usuarios comparten un archivo, más rápida y distribuida es la descarga. |
+| **¿Quién tiene los datos?** | | |
+| **¿Qué pasa si cae un nodo central?** | | |
+| **¿Qué pasa si se conectan millones a la vez?** | | |
 
-#### 2. Desmitificando "La Nube" (*Cloud Computing*)
-Leé la siguiente frase célebre de los defensores del software libre:
-> *"No existe la nube; simplemente es la computadora de otra persona conectada a Internet."*
-
-* **A.** Cuando subís fotos a Google Drive o escuchás música en Spotify, ¿dónde están guardados físicamente esos archivos?  
-  _________________________________________________________________________________________
-* **B.** ¿Cuáles son las ventajas de la nube (ej: acceder desde cualquier lugar sin pendrive) y qué riesgos implica para la **privacidad y soberanía de nuestros datos**?  
-  _________________________________________________________________________________________
-
-#### 3. Intranet vs. Extranet vs. Internet
-* **Intranet:** Red privada interna a la que solo acceden los miembros de una organización (ej: el sistema interno de secretaría escolar de la escuela).
-* **Extranet:** Red privada que permite el acceso controlado a usuarios externos autorizados (ej: portal para que las familias vean boletines de notas).
-* **Internet:** La red pública global de alcance planetario.
-* Escribí un ejemplo de uso para cada una en el ámbito de una escuela secundaria bonaerense.
+#### 2. Intranet, Extranet e Internet en la Escuela
+Escribí un ejemplo concreto en la EES N° 33 para cada tipo de red:
+* **Intranet** *(red privada interna solo para personal/aula)*: ______________________________
+* **Extranet** *(acceso externo controlado para familias/estudiantes)*: _____________________
+* **Internet** *(red pública global)*: ______________________________________________________
 
 ---
 
-### EXPANSIÓN DIGITAL / LABORATORIO
-* En la computadora o celular, abrí el navegador y entrá a un servicio de almacenamiento en la nube (Google Drive / OneDrive / Nextcloud).
-* Subí un archivo de texto y compartilo mediante un enlace configurado con permisos de **"Solo lectura"** y luego con permisos de **"Editor"**.
-* Explicá la diferencia entre enviar un archivo adjunto por correo (crear una copia estática) y compartir un enlace a la nube (editar el mismo archivo en tiempo real).
+### BLOQUE 3 · Desafío Grupal: Radiografía Física de "La Nube" (45 min)
+En parejas o tríos, investiguen en el Módulo 2 del Manual y redacten un texto argumentativo breve (**8 a 10 renglones**) respondiendo estas tres preguntas:
+
+1. **Infraestructura real:** ¿Qué son los *data centers* (centros de datos) y qué rol cumplen los cables submarinos que ingresan por **Las Toninas (PBA)**?
+2. **Beneficios concretos:** Mencioná 2 ventajas claras de trabajar en la nube para estudiantes y docentes.
+3. **Riesgos y soberanía:** ¿Qué pasa si perdés la contraseña, se corta Internet o la empresa que guarda tus archivos cambia sus condiciones o cierra el servicio?
+
+---
+
+### BLOQUE 4 · Ticket de Salida / Cierre (15 min)
+1. Si todos los estudiantes de una escuela intentan entrar al mismo segundo a una página web y el sitio "se cae", ¿qué modelo de red está saturado?
+2. ¿Cuál es la diferencia práctica entre mandar un archivo adjunto por mail y compartir un enlace en la nube?
+
+---
+
+### EXPANSIÓN DIGITAL (Vía B) Y PRÁCTICA INTERACTIVA
+* **Laboratorio:** Subí un archivo de prueba a Drive/Nextcloud y compará compartirlo con permiso **"Solo lectura"** frente a **"Editor"**.
+* **En la plataforma:** Repasá modelos de red en **Actividades Interactivas → Módulo 2: Autoevaluación**.
