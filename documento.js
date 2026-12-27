@@ -24,7 +24,13 @@ function formatoEnLinea(texto) {
     .replace(/`([^`]+)`/g, "<code>$1</code>")
     .replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>")
     .replace(/\*([^*]+)\*/g, "<em>$1</em>")
-    .replace(/\[([^\]]+)\]\(([^)]+)\)/g, '<a href="$2">$1</a>')
+    .replace(/\[([^\]]+)\]\(([^)]+)\)/g, (_, label, url) => {
+      const cleanUrl = url.trim();
+      if (/^javascript:/i.test(cleanUrl)) return label;
+      const isExternal = /^https?:\/\//i.test(cleanUrl);
+      const attrs = isExternal ? ' target="_blank" rel="noopener noreferrer"' : "";
+      return `<a href="${cleanUrl}"${attrs}>${label}</a>`;
+    })
     .replace("\u0000", "<br>");
 
   // Tareas / Checkboxes
@@ -190,7 +196,9 @@ function inicializarSelectorFuente() {
     if (!viewer) return;
     viewer.classList.remove("font-size-sm", "font-size-md", "font-size-lg", "font-size-xl");
     viewer.classList.add(`font-size-${tam}`);
-    if (location.protocol !== "file:") localStorage.setItem(STORAGE_KEY, tam);
+    if (location.protocol !== "file:") {
+      try { localStorage.setItem(STORAGE_KEY, tam); } catch (err) {}
+    }
 
     Object.keys(botones).forEach(k => {
       if (botones[k]) botones[k].classList.toggle("active", k === tam);
@@ -203,7 +211,10 @@ function inicializarSelectorFuente() {
     }
   });
 
-  const savedSize = location.protocol === "file:" ? "md" : localStorage.getItem(STORAGE_KEY) || "md";
+  let savedSize = "md";
+  if (location.protocol !== "file:") {
+    try { savedSize = localStorage.getItem(STORAGE_KEY) || "md"; } catch (err) {}
+  }
   cambiarFuente(savedSize);
 }
 
@@ -229,7 +240,7 @@ async function cargarDocumento() {
       <div style="text-align:center; padding: 40px 20px;">
         <h2>Documento no disponible</h2>
         <p style="color:var(--text-muted); margin: 12px 0 20px;">El material solicitado no es válido o ha sido movido.</p>
-        <a href="./" class="btn-icon">← Volver a la plataforma</a>
+        <a href="index.html" class="btn-icon">← Volver a la plataforma</a>
       </div>
     `;
     return;
@@ -285,7 +296,7 @@ async function cargarDocumento() {
       <div style="text-align:center; padding: 40px 20px;">
         <h2>Error al cargar el documento</h2>
         <p style="color:var(--text-muted); margin: 12px 0 20px;">${escapar(err.message)} Si abriste el sitio desde un pendrive, verificá que esté incluido <code>offline-documents.js</code>.</p>
-        <a href="./" class="btn-icon">← Volver a la plataforma</a>
+        <a href="index.html" class="btn-icon">← Volver a la plataforma</a>
       </div>
     `;
   }

@@ -10,7 +10,7 @@
   <meta property="og:description" content="38 clases, fichas de actividades, manual, evaluaciones y calendario anual para NTICx.">
   <meta property="og:type" content="website">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <script>document.documentElement.setAttribute('data-theme', location.protocol === 'file:' ? 'light' : (localStorage.getItem('nticx-theme') || 'light'));</script>
+  <script>try{document.documentElement.setAttribute('data-theme', location.protocol === 'file:' ? 'light' : (localStorage.getItem('nticx-theme') || 'light'));}catch(e){document.documentElement.setAttribute('data-theme','light');}</script>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -42,7 +42,7 @@
   <!-- HEADER UNIFICADO -->
   <header class="header-glass">
     <div class="header-container">
-      <a href="./" class="brand" aria-label="Plataforma NTICx - EES N° 33">
+      <a href="index.html" class="brand" aria-label="Plataforma NTICx - EES N° 33">
         <div class="brand-badge">NTICx</div>
         <div class="brand-info">
           <h1>EES N° 33 “16 de septiembre”</h1>
@@ -120,6 +120,9 @@
       <button class="tab-btn" type="button" role="tab" aria-selected="false" aria-controls="tab-cuadernillo" data-target="tab-cuadernillo">
         <span>📝</span> Fichas de Actividades
       </button>
+      <a class="tab-btn" href="actividades.html" style="text-decoration: none;">
+        <span>🎮</span> Actividades Interactivas
+      </a>
       <button class="tab-btn" type="button" role="tab" aria-selected="false" aria-controls="tab-manual" data-target="tab-manual">
         <span>📖</span> Manual del Estudiante
       </button>

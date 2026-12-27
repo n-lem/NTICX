@@ -16,7 +16,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const modeSwitchBtns = document.querySelectorAll(".mode-switch-btn");
 
   // Elementos de navegación por pestañas
-  const tabBtns = document.querySelectorAll(".tab-btn");
+  const tabBtns = document.querySelectorAll(".tab-btn[data-target]");
   const navTabLinks = document.querySelectorAll(".nav-tab-link");
   const tabContents = document.querySelectorAll(".tab-content");
 
@@ -38,7 +38,6 @@ document.addEventListener("DOMContentLoaded", () => {
   const authPasswordInput = document.getElementById("auth-password-input");
   const authTogglePwd = document.getElementById("auth-toggle-pwd");
   const authErrorMsg = document.getElementById("auth-error-msg");
-  const lockSessionBtn = document.getElementById("lock-session-btn");
   const AUTH_HASH = "0bcae3312f35706863a35699527d76706ad4223ee1905b188233f1d9a8e372fc";
 
   // Rutas canónicas a las 38 fichas
@@ -86,9 +85,16 @@ document.addEventListener("DOMContentLoaded", () => {
   ];
 
   // 1. AUTENTICACIÓN Y SEGURIDAD
+  function readSession(key) {
+    try { return sessionStorage.getItem(key); } catch (err) { return null; }
+  }
+  function writeSession(key, value) {
+    try { sessionStorage.setItem(key, value); } catch (err) {}
+  }
+
   if (isPortableCopy) {
     if (authGate) authGate.classList.add("unlocked");
-  } else if (sessionStorage.getItem("nticx_auth_token") === AUTH_HASH) {
+  } else if (readSession("nticx_auth_token") === AUTH_HASH) {
     if (authGate) authGate.classList.add("unlocked");
   } else {
     if (authPasswordInput) setTimeout(() => authPasswordInput.focus(), 150);
@@ -108,7 +114,7 @@ document.addEventListener("DOMContentLoaded", () => {
       } catch (err) {}
 
       if (entered === "nticx2026" || hash === AUTH_HASH) {
-        sessionStorage.setItem("nticx_auth_token", AUTH_HASH);
+        writeSession("nticx_auth_token", AUTH_HASH);
         if (authGate) authGate.classList.add("unlocked");
         if (authErrorMsg) authErrorMsg.textContent = "";
         authPasswordInput.value = "";
@@ -130,22 +136,6 @@ document.addEventListener("DOMContentLoaded", () => {
       const isPwd = authPasswordInput.type === "password";
       authPasswordInput.type = isPwd ? "text" : "password";
       authTogglePwd.textContent = isPwd ? "🙈" : "👁️";
-    });
-  }
-
-  if (lockSessionBtn) {
-    lockSessionBtn.addEventListener("click", () => {
-      if (isPortableCopy) {
-        if (authErrorMsg) authErrorMsg.textContent = "La copia USB es de acceso local y no ofrece protección de privacidad.";
-        return;
-      }
-      sessionStorage.removeItem("nticx_auth_token");
-      if (authGate) authGate.classList.remove("unlocked");
-      if (authPasswordInput) {
-        authPasswordInput.value = "";
-        authPasswordInput.focus();
-      }
-      if (authErrorMsg) authErrorMsg.textContent = "🔒 Plataforma bloqueada.";
     });
   }
 

@@ -7,7 +7,7 @@
   <meta name="theme-color" content="#2563eb">
   <title>Lector de Documentos | NTICx 4° Año • EES N° 33</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <script>document.documentElement.setAttribute('data-theme', location.protocol === 'file:' ? 'light' : (localStorage.getItem('nticx-theme') || 'light'));</script>
+  <script>try{document.documentElement.setAttribute('data-theme', location.protocol === 'file:' ? 'light' : (localStorage.getItem('nticx-theme') || 'light'));}catch(e){document.documentElement.setAttribute('data-theme','light');}</script>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -15,7 +15,7 @@
   <!-- HEADER UNIFICADO -->
   <header class="header-glass">
     <div class="header-container">
-      <a href="./" class="brand" aria-label="Volver a la plataforma NTICx">
+      <a href="index.html" class="brand" aria-label="Volver a la plataforma NTICx">
         <div class="brand-badge">NTICx</div>
         <div class="brand-info">
           <h1>EES N° 33 “16 de septiembre”</h1>
@@ -24,16 +24,19 @@
       </a>
 
       <nav class="header-nav" aria-label="Navegación principal">
-        <a href="./#tab-clases" class="nav-link">
+        <a href="index.html#tab-clases" class="nav-link">
           <span class="nav-icon">📅</span> <span class="nav-text">Clases</span>
         </a>
-        <a href="./#tab-cuadernillo" class="nav-link">
+        <a href="index.html#tab-cuadernillo" class="nav-link">
           <span class="nav-icon">📝</span> <span class="nav-text">Fichas</span>
         </a>
-        <a href="./#tab-manual" class="nav-link">
+        <a href="actividades.html" class="nav-link">
+          <span class="nav-icon">🎮</span> <span class="nav-text">Actividades</span>
+        </a>
+        <a href="index.html#tab-manual" class="nav-link">
           <span class="nav-icon">📖</span> <span class="nav-text">Manual</span>
         </a>
-        <a href="./#tab-calendario" class="nav-link">
+        <a href="index.html#tab-calendario" class="nav-link">
           <span class="nav-icon">🗓️</span> <span class="nav-text">Calendario</span>
         </a>
       </nav>
@@ -55,7 +58,7 @@
   <main class="main-container document-page">
     <!-- TOOLBAR DEL LECTOR -->
     <div class="reader-toolbar">
-      <a class="back-btn" href="./">← Volver a la plataforma</a>
+      <a class="back-btn" href="index.html">← Volver a la plataforma</a>
 
       <div class="reader-toolbar-actions">
         <div class="font-size-adjuster" title="Ajustar tamaño de texto para lectura">
