@@ -71,7 +71,22 @@
 
     <section class="activity-card" id="binario" aria-labelledby="binario-title">
       <h2 id="binario-title">🔢 Conversor binario y ASCII</h2>
-      <p>Convertí números y descubrí el valor de cada posición. <a href="documento.html?archivo=04_Cuadernillo_Actividades%2F1_Trimestre%2FFicha_06_El_Sistema_Binario_y_el_C_digo_ASCI.md">Ficha 6</a></p>
+      <p>Tocá las tarjetas para prender (1) o apagar (0) cada bit, o usá el conversor en vivo. <a href="documento.html?archivo=04_Cuadernillo_Actividades%2F1_Trimestre%2FFicha_06_El_Sistema_Binario_y_el_C_digo_ASCI.md">Ficha 6</a></p>
+      <div class="binary-playground" aria-label="Tarjetas binarias interactivas">
+        <div class="binary-cards-row" id="binary-cards">
+          <button type="button" class="binary-bit-card" data-bit-val="16" aria-pressed="false"><small>2⁴</small><strong>16</strong><span class="bit-state">0</span></button>
+          <button type="button" class="binary-bit-card" data-bit-val="8" aria-pressed="false"><small>2³</small><strong>8</strong><span class="bit-state">0</span></button>
+          <button type="button" class="binary-bit-card" data-bit-val="4" aria-pressed="false"><small>2²</small><strong>4</strong><span class="bit-state">0</span></button>
+          <button type="button" class="binary-bit-card" data-bit-val="2" aria-pressed="false"><small>2¹</small><strong>2</strong><span class="bit-state">0</span></button>
+          <button type="button" class="binary-bit-card" data-bit-val="1" aria-pressed="false"><small>2⁰</small><strong>1</strong><span class="bit-state">0</span></button>
+        </div>
+        <div class="binary-live-readout">
+          <span>Binario: <strong id="binary-cards-code">00000</strong></span>
+          <span>Decimal: <strong id="binary-cards-sum">0</strong></span>
+          <button type="button" id="binary-challenge-btn" class="btn-detail activity-button">🎯 Desafío aleatorio</button>
+        </div>
+        <p id="binary-challenge-status" class="activity-result" role="status" aria-live="polite"></p>
+      </div>
       <form id="binary-form" class="activity-form" novalidate>
         <label for="binary-direction">Conversión</label>
         <select id="binary-direction">
@@ -118,7 +133,10 @@
         </div>
       </div>
       <p class="activity-hint">Los buses conectan los componentes y transportan datos, direcciones y señales de control.</p>
-      <div id="component-result" class="activity-result" role="status" aria-live="polite">Elegí un componente para comenzar.</div>
+      <div class="activity-controls">
+        <button type="button" id="von-simulate-btn" class="btn-detail activity-button">▶ Simular ciclo (5 + 3)</button>
+      </div>
+      <div id="component-result" class="activity-result" role="status" aria-live="polite">Elegí un componente o iniciá la simulación del ciclo.</div>
     </section>
 
     <section class="activity-card" id="unidades" aria-labelledby="unidades-title">
@@ -243,7 +261,7 @@
         <button id="topology-restore" class="btn-detail activity-button" type="button">Reparar todos los cables</button>
       </div>
       <div id="topology-diagram" class="topology-diagram" role="img" aria-label="Diagrama de la red"></div>
-      <p class="activity-hint">Línea continua: cable conectado; línea punteada: cable cortado; línea resaltada: recorrido del mensaje.</p>
+      <p class="activity-hint">💡 <strong>Interactivo:</strong> hacé clic o tocá directamente cualquier cable del diagrama para cortarlo o repararlo. Línea resaltada animada: recorrido del mensaje.</p>
       <p id="topology-status" class="activity-result" role="status" aria-live="polite"></p>
       <form id="topology-send" class="activity-form">
         <div class="unit-selects">
@@ -588,8 +606,13 @@
       <p><strong>Usá solo una contraseña inventada para esta práctica. No escribas contraseñas reales.</strong> El texto se analiza en esta página y no se guarda ni se envía. <a href="documento.html?archivo=04_Cuadernillo_Actividades%2F3_Trimestre%2FFicha_31_Huella_Digital_Privacidad_y_Soberan.md">Ficha 31</a></p>
       <div class="activity-form">
         <label for="password-practice">Contraseña ficticia</label>
-        <input id="password-practice" type="password" maxlength="128" autocomplete="off" spellcheck="false">
-        <button type="button" class="btn-detail activity-button" id="password-clear">Borrar texto</button>
+        <div class="pwd-live-row">
+          <input id="password-practice" type="password" maxlength="128" autocomplete="off" spellcheck="false" placeholder="Ej.: M4t3-Dulce!Tarde#92">
+          <button type="button" class="btn-detail activity-button" id="password-toggle-vis" aria-pressed="false" title="Mostrar u ocultar texto">👁️ Ver</button>
+          <button type="button" class="btn-detail activity-button" id="password-clear">Borrar</button>
+        </div>
+        <div class="pwd-meter-track" aria-hidden="true"><div id="password-meter-fill" class="pwd-meter-fill"></div></div>
+        <div id="password-chips" class="pwd-chips" aria-live="polite"></div>
       </div>
       <div id="password-result" class="activity-result" role="status" aria-live="polite">Escribí un ejemplo ficticio para revisar sus características.</div>
       <p class="activity-hint">Cumplir estas características no garantiza seguridad ni detecta contraseñas conocidas o filtradas. En tus cuentas usá frases largas y únicas, un gestor de contraseñas y verificación en dos pasos cuando sea posible.</p>

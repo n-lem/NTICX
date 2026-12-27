@@ -43,6 +43,54 @@
 
   showModuleFromHash();
   window.addEventListener("hashchange", showModuleFromHash);
+  // Tarjetas binarias interactivas clickeables (16, 8, 4, 2, 1) + Modo Desafío
+  const binaryCards = [...document.querySelectorAll(".binary-bit-card")];
+  const binaryCardsCode = byId("binary-cards-code");
+  const binaryCardsSum = byId("binary-cards-sum");
+  const binaryChallengeBtn = byId("binary-challenge-btn");
+  const binaryChallengeStatus = byId("binary-challenge-status");
+  let binaryTarget = null;
+
+  function updateBinaryCards() {
+    if (!binaryCards.length) return;
+    let sum = 0;
+    const bits = binaryCards.map(card => {
+      const on = card.getAttribute("aria-pressed") === "true";
+      const val = Number(card.dataset.bitVal);
+      if (on) sum += val;
+      const stateEl = card.querySelector(".bit-state");
+      if (stateEl) stateEl.textContent = on ? "1" : "0";
+      return on ? "1" : "0";
+    }).join("");
+    if (binaryCardsCode) binaryCardsCode.textContent = bits;
+    if (binaryCardsSum) binaryCardsSum.textContent = String(sum);
+    if (binaryTarget !== null && binaryChallengeStatus) {
+      if (sum === binaryTarget) {
+        binaryChallengeStatus.textContent = `🎉 ¡Excelente! Formaste el número ${binaryTarget} (${bits} en binario). Tocá «Desafío aleatorio» para probar otro.`;
+        binaryChallengeStatus.classList.add("is-success-callout");
+      } else {
+        binaryChallengeStatus.textContent = `🎯 Objetivo: formá el número ${binaryTarget} tocando las tarjetas. Ahora sumás ${sum}.`;
+        binaryChallengeStatus.classList.remove("is-success-callout");
+      }
+    }
+  }
+
+  binaryCards.forEach(card => {
+    card.addEventListener("click", () => {
+      const next = card.getAttribute("aria-pressed") !== "true";
+      card.setAttribute("aria-pressed", String(next));
+      updateBinaryCards();
+    });
+  });
+
+  if (binaryChallengeBtn) {
+    binaryChallengeBtn.addEventListener("click", () => {
+      binaryCards.forEach(c => c.setAttribute("aria-pressed", "false"));
+      binaryTarget = Math.floor(Math.random() * 31) + 1;
+      updateBinaryCards();
+    });
+  }
+
   const binaryDirection = byId("binary-direction");
   const binaryInput = byId("binary-input");
 
@@ -109,6 +157,39 @@
       byId("component-result").textContent = `${name}: ${description}`;
     });
   });
+
+  // Simulación paso a paso del ciclo Von Neumann (5 + 3 = 8)
+  const vonSimulateBtn = byId("von-simulate-btn");
+  let vonTimer = null;
+  if (vonSimulateBtn) {
+    const steps = [
+      ["entrada", "Paso 1 (Entrada): el usuario ingresa los datos 5 y 3 desde el teclado."],
+      ["ram", "Paso 2 (Memoria RAM): los números 5 y 3 y la instrucción SUMAR se cargan temporalmente en RAM."],
+      ["uc", "Paso 3 (Unidad de Control): lee la instrucción de la RAM, la decodifica y le indica a la ALU que sume."],
+      ["alu", "Paso 4 (ALU): ejecuta el cálculo aritmético 5 + 3 = 8 y devuelve el resultado a la memoria."],
+      ["salida", "Paso 5 (Salida): el resultado 8 se envía al monitor para que el usuario lo vea."]
+    ];
+    vonSimulateBtn.addEventListener("click", () => {
+      if (vonTimer) clearInterval(vonTimer);
+      let idx = 0;
+      const runStep = () => {
+        const [comp, msg] = steps[idx];
+        document.querySelectorAll(".architecture button").forEach(b => {
+          b.setAttribute("aria-pressed", String(b.dataset.component === comp));
+        });
+        byId("component-result").textContent = msg;
+        idx++;
+        if (idx >= steps.length) {
+          clearInterval(vonTimer);
+          vonTimer = null;
+          vonSimulateBtn.textContent = "▶ Repetir ciclo (5 + 3)";
+        }
+      };
+      vonSimulateBtn.textContent = "⏳ Simulando…";
+      runStep();
+      vonTimer = setInterval(runStep, 1400);
+    });
+  }
 
   const units = [
     { name: "bit", bits: 1 },
@@ -229,9 +310,25 @@
       svg.appendChild(svgElement("line", attrs));
     };
 
+    const clickableCable = (x1, y1, x2, y2, id, isCut) => {
+      line(x1, y1, x2, y2, `cable${isCut ? " cable-cut" : ""}`);
+      const hit = svgElement("line", { x1, y1, x2, y2, class: "cable-hit", tabindex: "0", role: "button", "aria-label": `${isCut ? "Reparar" : "Cortar"} cable ${id}` });
+      const toggle = () => {
+        if (brokenCables.has(id)) brokenCables.delete(id);
+        else brokenCables.add(id);
+        topologyCable.value = id;
+        currentRoute = null;
+        topologyResult.textContent = "";
+        updateTopology();
+      };
+      hit.addEventListener("click", toggle);
+      hit.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); toggle(); } });
+      svg.appendChild(hit);
+    };
+
     if (type === "bus") {
       const xs = { A: 90, B: 230, C: 370, D: 510 };
-      line(60, 170, 540, 170, `cable${brokenCables.has("Troncal") ? " cable-cut" : ""}`);
+      clickableCable(60, 170, 540, 170, "Troncal", brokenCables.has("Troncal"));
       computers.forEach(node => line(xs[node], 80, xs[node], 170, "cable"));
       if (currentRoute) {
         const source = xs[currentRoute[0]];
@@ -244,12 +341,12 @@
         svg.appendChild(svgElement("circle", { cx: xs[node], cy: 80, r: 23, class: "node" }));
         svg.appendChild(svgElement("text", { x: xs[node], y: 86 }, node));
       });
-      svg.appendChild(svgElement("text", { x: 300, y: 212 }, "Cable troncal"));
+      svg.appendChild(svgElement("text", { x: 300, y: 212 }, "Cable troncal (tocá para cortar/reparar)"));
     } else {
       topology.edges.forEach(([id, a, b]) => {
         const [x1, y1] = positions[a];
         const [x2, y2] = positions[b];
-        line(x1, y1, x2, y2, `cable${brokenCables.has(id) ? " cable-cut" : ""}`);
+        clickableCable(x1, y1, x2, y2, id, brokenCables.has(id));
       });
       if (currentRoute) {
         currentRoute.slice(1).forEach((node, index) => {
@@ -513,20 +610,47 @@
 
   const practicePassword = byId("password-practice");
   const passwordResult = byId("password-result");
+  const passwordMeterFill = byId("password-meter-fill");
+  const passwordChips = byId("password-chips");
+  const passwordToggleVis = byId("password-toggle-vis");
+
+  if (passwordToggleVis && practicePassword) {
+    passwordToggleVis.addEventListener("click", () => {
+      const show = practicePassword.type === "password";
+      practicePassword.type = show ? "text" : "password";
+      passwordToggleVis.setAttribute("aria-pressed", String(show));
+      passwordToggleVis.textContent = show ? "🙈 Ocultar" : "👁️ Ver";
+    });
+  }
+
   function updatePasswordPractice() {
     const value = practicePassword.value;
     if (!value) {
-      passwordResult.textContent = "Escribí un ejemplo ficticio para revisar sus características.";
+      if (passwordMeterFill) { passwordMeterFill.style.width = "0%"; passwordMeterFill.dataset.level = "0"; }
+      if (passwordChips) passwordChips.innerHTML = "";
+      passwordResult.textContent = "Escribí un ejemplo ficticio para revisar sus características en vivo.";
       return;
     }
     const checks = [
-      [Array.from(value).length >= 16, "al menos 16 caracteres"],
-      [/\p{Ll}/u.test(value), "letras minúsculas"],
-      [/\p{Lu}/u.test(value), "letras mayúsculas"],
+      [Array.from(value).length >= 12, "12+ caracteres"],
+      [/\p{Ll}/u.test(value), "minúsculas"],
+      [/\p{Lu}/u.test(value), "mayúsculas"],
       [/[0-9]/.test(value), "números"],
       [/[^\p{L}\p{N}\s]/u.test(value), "símbolos"]
     ];
-    passwordResult.textContent = `Características del ejemplo: ${checks.map(([met, description]) => `${met ? "✓" : "✗"} ${description}`).join(" · ")}. Esto no determina si es segura.`;
+    const score = checks.filter(([met]) => met).length;
+    const pct = Math.round((score / checks.length) * 100);
+    if (passwordMeterFill) {
+      passwordMeterFill.style.width = `${pct}%`;
+      passwordMeterFill.dataset.level = String(score);
+    }
+    if (passwordChips) {
+      passwordChips.innerHTML = checks.map(([met, label]) =>
+        `<span class="pwd-chip${met ? " is-met" : ""}">${met ? "✓" : "○"} ${label}</span>`
+      ).join("");
+    }
+    const labels = ["Muy básica", "Básica", "Mejorable", "Intermedia", "Buena", "Muy completa"];
+    passwordResult.textContent = `Nivel del ejemplo: ${labels[score]} (${score}/5 criterios). Recordá no usar claves reales ni repetidas.`;
   }
   practicePassword.addEventListener("input", updatePasswordPractice);
   byId("password-clear").addEventListener("click", () => {
@@ -1005,14 +1129,21 @@
         const answer = answers[index];
         const feedback = feedbackElements[index];
         feedback.hidden = answer === null;
+        feedback.classList.remove("is-correct", "is-wrong");
         if (answer !== null) {
           answered++;
           const isCorrect = answer === question.correct;
           if (isCorrect) correct++;
-          feedback.textContent = `${isCorrect ? "¡Correcto!" : `Todavía no. Respuesta correcta: ${question.options[question.correct]}.`} ${question.explanation}`;
+          feedback.classList.add(isCorrect ? "is-correct" : "is-wrong");
+          feedback.textContent = `${isCorrect ? "✅ ¡Correcto!" : `❌ Todavía no. Respuesta correcta: ${question.options[question.correct]}.`} ${question.explanation}`;
         }
       });
-      byId(`quiz-score${suffix}`).textContent = `Respondidas: ${answered} de ${questions.length}. Correctas: ${correct} de ${questions.length}.`;
+      const pct = questions.length ? Math.round((correct / questions.length) * 100) : 0;
+      const badge = answered === questions.length && correct === questions.length ? " 🏆 ¡Módulo dominado!" : "";
+      byId(`quiz-score${suffix}`).innerHTML = `
+        <span>Respondidas: <strong>${answered}/${questions.length}</strong> · Correctas: <strong>${correct}/${questions.length} (${pct}%)</strong>${badge}</span>
+        <div class="quiz-score-bar"><div class="quiz-score-fill" style="width:${pct}%"></div></div>
+      `;
     }
 
     byId(`quiz-reset${suffix}`).addEventListener("click", () => {
