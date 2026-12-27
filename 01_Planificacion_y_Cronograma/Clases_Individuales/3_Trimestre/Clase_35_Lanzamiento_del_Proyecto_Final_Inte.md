@@ -18,5 +18,24 @@
       Completado en carpeta de la "Ficha de Formulación de Proyecto": Justificación del problema, público destinatario, formato del producto (Podcast sonoro, Fanzine mural impreso, Campaña audiovisual, o Folleto interactivo) y cronograma de tareas con responsables.
     * **Vía B - Digital:** Creación del plan de proyecto en planilla o documento colaborativo digital.
   * **Cierre (30 min):** Aprobación y visado docente de los planes de proyecto de cada equipo.
-
 ---
+
+### Articulación de Recursos de la Plataforma
+* **Ficha de Actividades:** Ficha N° 35 (Lanzamiento del Proyecto Final Integrador Comunitario — ABP) (4 bloques cronometrados para 120 min).
+* **Lectura Teórica:** Módulos 1 a 7 (consulta transversal según línea temática elegida).
+* **Práctica Interactiva Offline:** `Repaso libre en actividades.html según temática del equipo`.
+
+### Guion Docente y Preguntas Mediadoras
+* ¿Qué problemática digital concreta de José C. Paz queremos ayudar a prevenir o visibilizar con nuestro proyecto?
+* ¿Cómo aseguramos que cada integrante tenga un rol claro y que el producto pueda terminarse aunque falte conectividad?
+* ¿Qué dos fuentes oficiales o leyes argentinas van a respaldar nuestra campaña?
+
+### Errores Frecuentes / Mitos a Desarmar en el Aula
+* **Elegir un proyecto gigante e irrealizable en 2 clases:** acotar el alcance a un artefacto concreto (fanzine de 4 carillas, micro-podcast de 90s o video corto con storyboard).
+* **Dejar indefinidos los materiales para la Clase 36:** cerrar la clase con la lista nominal de qué trae cada integrante.
+
+### Evaluación Formativa (RITE) y Plan B sin Conectividad
+* **Evidencia en carpeta:** Acta de Lanzamiento del Proyecto Final visada (línea temática, roles equitativos, formato elegido, fuentes y licencia CC).
+* **Indicador TEA (Avanzada):** Planifica con autonomía una campaña sociocomunitaria viable, fundamentada y con distribución justa de tareas.
+* **Acompañamiento TEP / TED:** Presenta plan incompleto o sin fuentes verificables; recibe orientación docente inmediata antes del taller.
+* **Plan B garantizado:** La secuencia completa puede ejecutarse con pizarrón, Manual impreso/offline y la Ficha N° 35 en carpeta sin depender de Internet ni dispositivos individuales.

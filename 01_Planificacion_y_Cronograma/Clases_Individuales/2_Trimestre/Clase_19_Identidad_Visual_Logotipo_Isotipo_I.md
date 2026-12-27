@@ -17,5 +17,24 @@
       Actividad de taller: Bocetar en lápiz y papel el imagotipo o isologo para un proyecto escolar o un emprendimiento comunitario de José C. Paz.
     * **Vía B - Digital:** Vectorización o diseño digital del boceto utilizando herramientas gráficas (Inkscape, Canva o software de dibujo local).
   * **Cierre (30 min):** Galería de bocetos en el aula: exposición en el pizarrón y votación formativa de las propuestas.
-
 ---
+
+### Articulación de Recursos de la Plataforma
+* **Ficha de Actividades:** Ficha N° 19 (Identidad Visual: Logotipo, Isotipo, Imagotipo e Isologo) (4 bloques cronometrados para 120 min).
+* **Lectura Teórica:** Módulo 4 · Sección 4.3 (Identificadores Visuales y 4 Reglas de Diseño).
+* **Práctica Interactiva Offline:** `actividades.html#marcas (Clasificador de marcas)`.
+
+### Guion Docente y Preguntas Mediadoras
+* ¿Qué diferencia exacta permite distinguir un imagotipo (Spotify/Adidas) de un isologo (Burger King/Ford)?
+* ¿Por qué una buena marca debe probarse en tamaño miniatura (3x3 cm) y en blanco y negro?
+* ¿Qué elementos visuales representan mejor la identidad de un proyecto escolar o barrial?
+
+### Errores Frecuentes / Mitos a Desarmar en el Aula
+* **Llamar logotipo a cualquier dibujo de marca:** precisar que logotipo es solo tipografía/texto (Google, Coca-Cola) e isotipo es solo símbolo (manzana de Apple).
+* **Recargar el boceto con demasiados colores o letras finísimas:** hacer la prueba práctica de reducción en blanco y negro.
+
+### Evaluación Formativa (RITE) y Plan B sin Conectividad
+* **Evidencia en carpeta:** Tabla de 8 marcas clasificadas, diagnóstico de errores de diseño y boceto propio a color + versión reducida en blanco y negro.
+* **Indicador TEA (Avanzada):** Clasifica los 4 identificadores con precisión técnica y diseña una marca legible, simple y adaptable.
+* **Acompañamiento TEP / TED:** Confunde imagotipo con isologo o presenta un boceto sin justificación ni versión monocromática.
+* **Plan B garantizado:** La clase completa se desarrolla con el pizarrón, el Manual impreso/offline y la Ficha N° 19 en carpeta sin depender de conectividad ni equipamiento individual.

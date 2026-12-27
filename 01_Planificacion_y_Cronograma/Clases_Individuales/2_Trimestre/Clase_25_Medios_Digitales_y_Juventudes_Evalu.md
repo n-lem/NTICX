@@ -18,5 +18,24 @@
 
 
 ### Ejes: Multimedia, Ciudadanía Digital, Inteligencia Artificial y Proyecto Final
-
 ---
+
+### Articulación de Recursos de la Plataforma
+* **Ficha de Actividades:** Ficha N° 25 (Fanzine Escolar 16 de Septiembre — Evaluación 2° Trimestre) (4 bloques cronometrados para 120 min).
+* **Lectura Teórica:** Módulos 3, 4 y 5 del Manual del Estudiante.
+* **Práctica Interactiva Offline:** `actividades.html#cuestionario-imagen y actividades.html#cuestionario-medios`.
+
+### Guion Docente y Preguntas Mediadoras
+* ¿Por qué nuestra escuela lleva el nombre 16 de septiembre y cómo dialoga esa memoria con los medios digitales actuales?
+* ¿Cómo integramos en las 4 carillas del fanzine la marca gráfica, las fuentes verificadas y el análisis semiótico?
+* ¿Qué criterios de la rúbrica RITE 2 vamos a revisar antes de entregar?
+
+### Errores Frecuentes / Mitos a Desarmar en el Aula
+* **Dedicar toda la clase a decorar la tapa y dejar vacía la nota central o la autopsia visual:** distribuir roles claros desde el Bloque 2.
+* **Copiar textos sin citar fuentes ni incluir licencia:** verificar el checklist del Bloque 4 antes de la entrega.
+
+### Evaluación Formativa (RITE) y Plan B sin Conectividad
+* **Evidencia en carpeta:** Fanzine / Revista Mural de 4 carillas (tapa con marca, nota con fuentes, autopsia visual y contratapa con decálogo y licencia CC) + carpeta visada RITE 2.
+* **Indicador TEA (Avanzada):** Integra creativamente los saberes de los Módulos 3, 4 y 5 con rigor conceptual, diseño legible y trabajo grupal equitativo.
+* **Acompañamiento TEP / TED:** Entrega producción incompleta o con análisis semiótico/fuentes débiles; recibe devolución para completar en instancia de intensificación.
+* **Plan B garantizado:** La clase completa se desarrolla con el pizarrón, el Manual impreso/offline y la Ficha N° 25 en carpeta sin depender de conectividad ni equipamiento individual.

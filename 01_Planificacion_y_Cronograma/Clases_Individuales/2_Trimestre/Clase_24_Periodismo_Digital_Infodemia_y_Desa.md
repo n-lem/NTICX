@@ -17,5 +17,24 @@
       5. Búsqueda de fuentes alternativas. Clasificación justificada en carpeta.
     * **Vía B - Digital:** Práctica de búsqueda inversa de imágenes en buscadores para rastrear el origen real de fotos descontextualizadas.
   * **Cierre (30 min):** Síntesis: El rol del ciudadano digital como filtro responsable para no reenviar información sin verificar.
-
 ---
+
+### Articulación de Recursos de la Plataforma
+* **Ficha de Actividades:** Ficha N° 24 (Periodismo Digital, Infodemia y Desarmado de Fake News) (4 bloques cronometrados para 120 min).
+* **Lectura Teórica:** Módulo 5 · Sección 5.5 (Infodemia, Clickbait y Guía de 5 Pasos).
+* **Práctica Interactiva Offline:** `actividades.html#verificacion (Laboratorio de verificación)`.
+
+### Guion Docente y Preguntas Mediadoras
+* ¿Por qué una noticia falsa circula mucho más rápido que una noticia verificada?
+* ¿Qué diferencia hay entre una noticia falsa, una foto vieja sacada de contexto y un titular clickbait?
+* ¿Qué podemos responder con respeto cuando un familiar reenvía una cadena falsa en un grupo de WhatsApp?
+
+### Errores Frecuentes / Mitos a Desarmar en el Aula
+* **Creer que si lo mandó un conocido o tiene miles de compartidos es verdadero:** mostrar que la viralidad mide emoción, no veracidad.
+* **Quedarse solo en el titular sin leer el cuerpo ni chequear la fecha:** practicar el contraste en la Pieza 3 y la Pieza 4.
+
+### Evaluación Formativa (RITE) y Plan B sin Conectividad
+* **Evidencia en carpeta:** Tabla de los 5 pasos de fact-checking y dictamen justificado de las 4 piezas informativas del Laboratorio de Verificación.
+* **Indicador TEA (Avanzada):** Aplica sistemáticamente los 5 pasos de verificación, distingue clickbait de desinformación y fundamenta sus dictámenes.
+* **Acompañamiento TEP / TED:** Emite veredictos intuitivos (me parece falsa) sin aplicar criterios de fuente, fecha o contraste.
+* **Plan B garantizado:** La clase completa se desarrolla con el pizarrón, el Manual impreso/offline y la Ficha N° 24 en carpeta sin depender de conectividad ni equipamiento individual.
