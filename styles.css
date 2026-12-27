@@ -2173,3 +2173,222 @@ body {
     display: none !important;
   }
 }
+
+
+/* ILUSTRACIONES Y ANIMACIONES SVG POR CLASE (1 A 38) */
+.class-visual-card {
+  margin: 0 0 18px;
+  padding: 14px 16px;
+  background: var(--bg-card-alt);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+}
+
+.class-visual-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+  font-size: 0.95rem;
+  color: var(--primary);
+}
+
+.class-visual-caption {
+  margin-top: 8px;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  line-height: 1.45;
+}
+
+.nticx-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 250px;
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+}
+
+.nticx-svg .svg-panel {
+  fill: var(--bg-card-alt);
+  stroke: var(--border-color);
+  stroke-width: 1.8;
+}
+
+.nticx-svg .svg-panel-accent {
+  fill: var(--primary-light);
+  stroke: var(--primary);
+  stroke-width: 1.8;
+}
+
+.nticx-svg .svg-node {
+  fill: var(--bg-card);
+  stroke: var(--primary);
+  stroke-width: 2.2;
+}
+
+.nticx-svg .svg-node-primary {
+  fill: var(--primary);
+  stroke: var(--primary-hover);
+  stroke-width: 1.5;
+}
+
+.nticx-svg .svg-node-accent {
+  fill: var(--accent);
+  stroke: var(--accent);
+  stroke-width: 1.5;
+}
+
+.nticx-svg .svg-pill-ok {
+  fill: var(--success);
+}
+
+.nticx-svg .svg-pill-accent {
+  fill: var(--accent);
+}
+
+.nticx-svg .svg-pill-danger {
+  fill: var(--danger);
+}
+
+.nticx-svg .svg-venn {
+  fill: var(--bg-card-alt);
+  fill-opacity: 0.65;
+  stroke: var(--primary);
+  stroke-width: 2;
+}
+
+.nticx-svg .svg-venn-active {
+  fill: var(--primary);
+  fill-opacity: 0.35;
+  stroke: var(--primary);
+  stroke-width: 2;
+}
+
+.nticx-svg .svg-fill-primary { fill: var(--primary); }
+.nticx-svg .svg-fill-accent { fill: var(--accent); }
+
+.nticx-svg .svg-wire-primary {
+  stroke: var(--primary);
+  stroke-width: 2.5;
+  stroke-linecap: round;
+}
+
+.nticx-svg .svg-wire-muted {
+  stroke: var(--border-color);
+  stroke-width: 2;
+}
+
+.nticx-svg .svg-wire-danger {
+  stroke: var(--danger);
+  stroke-width: 2.5;
+  stroke-dasharray: 5 4;
+}
+
+.nticx-svg .svg-wire-dash {
+  stroke: var(--primary);
+  stroke-width: 3;
+  stroke-dasharray: 8 6;
+  stroke-linecap: round;
+}
+
+.nticx-svg .svg-title {
+  fill: var(--primary);
+  font-size: 13.5px;
+  font-weight: 800;
+}
+
+.nticx-svg .svg-bold {
+  fill: var(--text-main);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.nticx-svg .svg-text {
+  fill: var(--text-main);
+  font-size: 12.5px;
+  font-weight: 500;
+}
+
+.nticx-svg .svg-small {
+  fill: var(--text-muted);
+  font-size: 11.5px;
+  font-weight: 600;
+}
+
+.nticx-svg .svg-big {
+  fill: var(--text-main);
+  font-size: 24px;
+  font-weight: 800;
+}
+
+.nticx-svg .svg-node-text-inv,
+.nticx-svg .svg-pill-text {
+  fill: #ffffff;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.nticx-svg .svg-small-inv {
+  fill: #e2e8f0;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.nticx-svg .svg-big-inv {
+  fill: #ffffff;
+  font-size: 22px;
+  font-weight: 800;
+}
+
+@keyframes svgFlow {
+  from { stroke-dashoffset: 28; }
+  to { stroke-dashoffset: 0; }
+}
+
+@keyframes svgPulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.72; }
+}
+
+.svg-anim-flow {
+  animation: svgFlow 1.6s linear infinite;
+}
+
+.svg-anim-pulse {
+  animation: svgPulse 2.4s ease-in-out infinite;
+}
+
+/* Adaptación al Modo Proyección oscuro */
+.proj-visual-card {
+  background: #131c31;
+  border-color: #334155;
+}
+
+.proj-visual-card .class-visual-header {
+  color: #93c5fd;
+}
+
+.proj-visual-card .class-visual-caption {
+  color: #cbd5e1;
+}
+
+.proj-visual-card .nticx-svg {
+  max-height: 320px;
+  background: #0f172a;
+  border-color: #334155;
+  --bg-card: #0f172a;
+  --bg-card-alt: #1e293b;
+  --border-color: #334155;
+  --text-main: #f8fafc;
+  --text-muted: #cbd5e1;
+  --primary-light: #1e3a5f;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .svg-anim-flow,
+  .svg-anim-pulse {
+    animation: none;
+  }
+}

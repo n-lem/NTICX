@@ -25,6 +25,7 @@ APP_SHELL = (
     "actividades.css",
     "app.js",
     "data.js",
+    "ilustraciones.js",
     "theme.js",
     "actividades.js",
     "misiones.js",

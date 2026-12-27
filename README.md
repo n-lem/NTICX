@@ -21,6 +21,7 @@ El proyecto está diseñado bajo el enfoque de **Alfabetización Digital-Informa
 ```
 NTICX/
 ├── 📄 index.html                                        # Plataforma web principal
+├── 📄 ilustraciones.js                                  # 38 esquemas y animaciones SVG didácticas por clase (offline)
 ├── 📄 README.md                                          # Presentación general y documentación del proyecto
 ├── 📄 offline-documents.js                               # Documentos integrados para lectura directa desde USB
 ├── 📄 offline-manifest.js                                 # Recursos incluidos en el caché offline del navegador
@@ -71,6 +72,8 @@ La plataforma web fue construida con tecnologías web estándar (HTML5, Vanilla 
 * **Conmutador de Doble Vía:** Selector para alternar en vivo entre *"Ambas Vías"*, *"Solo Desenchufada"* o *"Solo Digital"*.
 * **Buscador y Filtros:** Búsqueda en tiempo real de clases, temas, efemérides y términos de glosario.
 * **Actividades interactivas:** Desde el inicio se accede a prácticas por módulo: binario, arquitectura, almacenamiento, armado de computadora y datos (1); topologías y paquetes (2); evolución de la Web, búsqueda booleana y HTML (3); marcas, colores y diseño visual (4); verificación de información (5); storyboard (6); y contraseñas ficticias y detección de estafas (7). Elegí un módulo y una tarjeta para abrir una actividad a la vez; usá los enlaces para volver a las actividades o al selector. Los siete módulos incluyen un cuestionario de autoevaluación.
+* **Ilustraciones y animaciones SVG por clase:** Cada una de las 38 clases cuenta con su propio esquema SVG didáctico (con animaciones suaves que respetan `prefers-reduced-motion`), visible en el detalle de la clase y en el **Modo Proyección / Pizarrón** para explicar en el aula sin conexión.
+* **Herramientas de aula y trayectorias:** Incluye barra de progreso local de clases completadas, temporizador de bloques de 120 minutos (Inicio 20m / Desarrollo 70m / Cierre 30m), vínculos directos desde cada clase a su práctica interactiva y **Guías de Intensificación (TEP / TED)**.
 * **Progreso local:** Las respuestas de cada cuestionario se guardan por separado en el navegador de ese dispositivo, sin registro ni envío de datos. Se pueden borrar con «Reiniciar cuestionario». El storyboard se conserva únicamente al elegir «Guardar storyboard» y se puede eliminar con «Reiniciar storyboard». Si el navegador bloquea el almacenamiento, se puede practicar sin guardar. El estado de las demás actividades no se guarda. No ingreses datos personales y, en la práctica de contraseñas, usá únicamente ejemplos ficticios.
 * **Misiones visuales:** El rompecabezas de computadora permite colocar componentes, periféricos y programas, quitarlos al pulsarlos y explorar qué se puede hacer con la selección. Es un esquema didáctico simplificado, no un equipo completo ni una prueba de compatibilidad. El recorrido de paquetes muestra una pérdida y retransmisión animadas; el storyboard permite ordenar viñetas con botones o arrastrando el asa con el mouse. La animación respeta la preferencia del dispositivo de reducir movimiento.
 * **Modo offline en el navegador:** Al abrir el sitio con conexión, se guarda la aplicación, las fichas y los documentos; luego se puede continuar sin Internet en el mismo navegador y dispositivo.

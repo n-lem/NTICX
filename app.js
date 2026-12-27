@@ -407,7 +407,7 @@ document.addEventListener("DOMContentLoaded", () => {
           <div class="class-actions">
             ${interactiveAct ? `<a class="btn-detail btn-interactive-link" href="actividades.html${interactiveAct.hash}" title="${interactiveAct.label}">🎮 Practicar</a>` : ''}
             ${fichaPath ? `<a class="btn-detail" href="documento.html?archivo=${encodeURIComponent(fichaPath)}">📄 Ficha N° ${clase.numero}</a>` : ''}
-            <button class="btn-detail" type="button" data-id="${clase.numero}">Ver detalle</button>
+            <button class="btn-detail" type="button" data-id="${clase.numero}">🎨 Esquema y detalle</button>
           </div>
         </div>
       `;
@@ -738,12 +738,20 @@ document.addEventListener("DOMContentLoaded", () => {
   function openProjection(clase) {
     if (!projectionOverlay || !projectionBody) return;
     closeModal();
+    const visual = window.NTICX_VISUALS ? window.NTICX_VISUALS.get(clase.numero) : null;
     if (projectionMeta) {
       projectionMeta.textContent = `CLASE ${clase.numero} • ${clase.trimestre}° TRIMESTRE • ${clase.modulo} • ${clase.duracion}`;
     }
     projectionBody.innerHTML = `
       <h1 class="proj-title">${clase.titulo}</h1>
       ${clase.efemeride ? `<div class="proj-efemeride">🎗️ ${clase.efemeride}</div>` : ''}
+      ${visual ? `
+        <figure class="class-visual-card proj-visual-card">
+          <div class="class-visual-header"><span>🎨</span> <strong>${visual.titulo}</strong></div>
+          ${visual.svg}
+          <figcaption class="class-visual-caption">${visual.desc}</figcaption>
+        </figure>
+      ` : ''}
       <div class="proj-block proj-objective">
         <h2>🎯 Objetivo de hoy</h2>
         <p>${clase.objetivo}</p>
@@ -795,6 +803,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const moduloData = NTICX_DATA.modulos.find(m => m.id === modId);
     const recursosPath = moduloData ? moduloData.recursosPath : "";
     const interactiveAct = classActivityMap[clase.numero] || null;
+    const visual = window.NTICX_VISUALS ? window.NTICX_VISUALS.get(clase.numero) : null;
 
     modalBody.innerHTML = `
       <div style="display: flex; gap: 8px; align-items: center; margin-bottom: 12px; flex-wrap: wrap;">
@@ -811,10 +820,18 @@ document.addEventListener("DOMContentLoaded", () => {
         </div>
       ` : ''}
 
-      <div style="background: var(--bg-card-alt); padding: 14px; border-radius: var(--radius-sm); margin-bottom: 20px;">
+      <div style="background: var(--bg-card-alt); padding: 14px; border-radius: var(--radius-sm); margin-bottom: 18px;">
         <strong>🎯 Objetivo de Aprendizaje:</strong>
         <p style="margin-top: 4px; font-size: 0.95rem;">${clase.objetivo}</p>
       </div>
+
+      ${visual ? `
+        <figure class="class-visual-card">
+          <div class="class-visual-header"><span>🎨</span> <strong>${visual.titulo}</strong></div>
+          ${visual.svg}
+          <figcaption class="class-visual-caption">${visual.desc}</figcaption>
+        </figure>
+      ` : ''}
 
       <div style="display: flex; flex-direction: column; gap: 16px; margin-bottom: 20px;">
         <div class="activity-box unplugged-style">
